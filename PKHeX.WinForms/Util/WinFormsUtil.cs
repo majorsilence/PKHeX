@@ -620,7 +620,7 @@ public static class WinFormsUtil
         Thread.CurrentThread.CurrentCulture = Thread.CurrentThread.CurrentUICulture = ci;
     }
 
-    public static void InvertToolStripIcons(MenuItemCollection collection)
+    public static void InvertToolStripIcons(ToolStripItemCollection collection)
     {
         foreach (var o in collection)
         {
