@@ -1,6 +1,7 @@
 using System.ComponentModel;
 using System.Diagnostics.CodeAnalysis;
 using System.Drawing;
+using SystemColors = Majorsilence.Forms.SystemColors;
 using System.Text.Json.Serialization;
 using PKHeX.Core;
 

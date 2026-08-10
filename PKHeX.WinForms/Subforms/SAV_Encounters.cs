@@ -7,11 +7,12 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using System.Linq;
 using System.Runtime.CompilerServices;
 using System.Threading;
 using System.Threading.Tasks;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using static PKHeX.Core.MessageStrings;
 
 namespace PKHeX.WinForms;

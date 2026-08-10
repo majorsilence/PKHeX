@@ -1,7 +1,7 @@
 using System;
 using System.Diagnostics.CodeAnalysis;
 using System.IO;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 
 namespace PKHeX.WinForms;

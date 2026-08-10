@@ -1,6 +1,6 @@
 using System;
 using System.Diagnostics;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 using PKHeX.Core;
 using PKHeX.WinForms.Controls;
@@ -59,8 +59,10 @@ public sealed partial class SAV_BoxList : Form
                 Name = $"BE_Box{i:00}",
                 Margin = new Padding(1),
                 Editor = new BoxEdit(sav),
-                Parent = this,
             };
+            // Control.Parent is typed Control, and Majorsilence.Forms.Form is not one; adding through
+            // the collection is what the Parent setter does anyway.
+            Controls.Add(boxEditor);
             boxEditor.Setup(m);
             boxEditor.InitializeGrid();
             boxEditor.Reset();

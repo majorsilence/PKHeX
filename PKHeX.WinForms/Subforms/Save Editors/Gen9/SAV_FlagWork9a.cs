@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Runtime.CompilerServices;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 namespace PKHeX.WinForms;
 

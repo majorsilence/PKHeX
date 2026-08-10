@@ -31,78 +31,78 @@ namespace PKHeX.WinForms
         private void InitializeComponent()
         {
             TB_OTName = new PKHeX.WinForms.Controls.RenderedString();
-            L_TrainerName = new System.Windows.Forms.Label();
-            MT_Money = new System.Windows.Forms.MaskedTextBox();
-            L_Coupons = new System.Windows.Forms.Label();
-            B_MaxCash = new System.Windows.Forms.Button();
-            B_Save = new System.Windows.Forms.Button();
-            B_Cancel = new System.Windows.Forms.Button();
-            GB_Profile = new System.Windows.Forms.GroupBox();
-            TB_BirthDay = new System.Windows.Forms.TextBox();
-            TB_BirthMonth = new System.Windows.Forms.TextBox();
-            L_BirthDay = new System.Windows.Forms.Label();
-            L_BirthMonth = new System.Windows.Forms.Label();
-            L_SelfIntroduction = new System.Windows.Forms.Label();
-            TB_SelfIntroduction = new System.Windows.Forms.TextBox();
-            MT_PlayerID = new System.Windows.Forms.MaskedTextBox();
-            L_PlayerID = new System.Windows.Forms.Label();
-            L_Language = new System.Windows.Forms.Label();
-            CB_Language = new System.Windows.Forms.ComboBox();
-            L_Country = new System.Windows.Forms.Label();
-            CB_Country = new System.Windows.Forms.ComboBox();
-            L_Region = new System.Windows.Forms.Label();
-            CB_Region = new System.Windows.Forms.ComboBox();
-            MT_SID = new System.Windows.Forms.MaskedTextBox();
-            MT_TID = new System.Windows.Forms.MaskedTextBox();
-            L_SID = new System.Windows.Forms.Label();
-            L_TID = new System.Windows.Forms.Label();
-            GB_Records = new System.Windows.Forms.GroupBox();
-            MT_Seconds = new System.Windows.Forms.MaskedTextBox();
-            MT_Hours = new System.Windows.Forms.MaskedTextBox();
-            L_Seconds = new System.Windows.Forms.Label();
-            L_Hours = new System.Windows.Forms.Label();
-            MT_Minutes = new System.Windows.Forms.MaskedTextBox();
-            L_Minutes = new System.Windows.Forms.Label();
-            NUD_RecordStargazerColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordStargazerColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordCourtyardColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordCourtyardColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordSunsetColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordSunsetColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordTotalBattles = new System.Windows.Forms.NumericUpDown();
-            NUD_RecordSunnyParkColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordSunnyParkColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordNeonColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordNeonColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordMagmaColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordMagmaColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordCrystalColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordCrystalColosseumClears = new System.Windows.Forms.Label();
-            L_RecordTotalBattles = new System.Windows.Forms.Label();
-            NUD_RecordWaterfallColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordWaterfallColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordMainStreetColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordMainStreetColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordFreeBattles = new System.Windows.Forms.NumericUpDown();
-            L_RecordFreeBattles = new System.Windows.Forms.Label();
-            NUD_RecordGatewayColosseumClears = new System.Windows.Forms.NumericUpDown();
-            L_RecordGatewayColosseumClears = new System.Windows.Forms.Label();
-            NUD_RecordWiFiBattles = new System.Windows.Forms.NumericUpDown();
-            L_RecordWiFiBattles = new System.Windows.Forms.Label();
-            NUD_RecordColosseumBattles = new System.Windows.Forms.NumericUpDown();
-            L_RecordColosseumBattles = new System.Windows.Forms.Label();
-            GB_Colosseums = new System.Windows.Forms.GroupBox();
-            CHK_PostGame = new System.Windows.Forms.CheckBox();
-            CHK_10 = new System.Windows.Forms.CheckBox();
-            CHK_1 = new System.Windows.Forms.CheckBox();
-            CHK_9 = new System.Windows.Forms.CheckBox();
-            CHK_2 = new System.Windows.Forms.CheckBox();
-            CHK_8 = new System.Windows.Forms.CheckBox();
-            CHK_6 = new System.Windows.Forms.CheckBox();
-            CHK_3 = new System.Windows.Forms.CheckBox();
-            CHK_5 = new System.Windows.Forms.CheckBox();
-            CHK_7 = new System.Windows.Forms.CheckBox();
-            CHK_4 = new System.Windows.Forms.CheckBox();
+            L_TrainerName = new Majorsilence.Forms.Label();
+            MT_Money = new Majorsilence.Forms.MaskedTextBox();
+            L_Coupons = new Majorsilence.Forms.Label();
+            B_MaxCash = new Majorsilence.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
+            B_Cancel = new Majorsilence.Forms.Button();
+            GB_Profile = new Majorsilence.Forms.GroupBox();
+            TB_BirthDay = new Majorsilence.Forms.TextBox();
+            TB_BirthMonth = new Majorsilence.Forms.TextBox();
+            L_BirthDay = new Majorsilence.Forms.Label();
+            L_BirthMonth = new Majorsilence.Forms.Label();
+            L_SelfIntroduction = new Majorsilence.Forms.Label();
+            TB_SelfIntroduction = new Majorsilence.Forms.TextBox();
+            MT_PlayerID = new Majorsilence.Forms.MaskedTextBox();
+            L_PlayerID = new Majorsilence.Forms.Label();
+            L_Language = new Majorsilence.Forms.Label();
+            CB_Language = new Majorsilence.Forms.ComboBox();
+            L_Country = new Majorsilence.Forms.Label();
+            CB_Country = new Majorsilence.Forms.ComboBox();
+            L_Region = new Majorsilence.Forms.Label();
+            CB_Region = new Majorsilence.Forms.ComboBox();
+            MT_SID = new Majorsilence.Forms.MaskedTextBox();
+            MT_TID = new Majorsilence.Forms.MaskedTextBox();
+            L_SID = new Majorsilence.Forms.Label();
+            L_TID = new Majorsilence.Forms.Label();
+            GB_Records = new Majorsilence.Forms.GroupBox();
+            MT_Seconds = new Majorsilence.Forms.MaskedTextBox();
+            MT_Hours = new Majorsilence.Forms.MaskedTextBox();
+            L_Seconds = new Majorsilence.Forms.Label();
+            L_Hours = new Majorsilence.Forms.Label();
+            MT_Minutes = new Majorsilence.Forms.MaskedTextBox();
+            L_Minutes = new Majorsilence.Forms.Label();
+            NUD_RecordStargazerColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordStargazerColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordCourtyardColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordCourtyardColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordSunsetColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordSunsetColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordTotalBattles = new Majorsilence.Forms.NumericUpDown();
+            NUD_RecordSunnyParkColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordSunnyParkColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordNeonColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordNeonColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordMagmaColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordMagmaColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordCrystalColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordCrystalColosseumClears = new Majorsilence.Forms.Label();
+            L_RecordTotalBattles = new Majorsilence.Forms.Label();
+            NUD_RecordWaterfallColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordWaterfallColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordMainStreetColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordMainStreetColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordFreeBattles = new Majorsilence.Forms.NumericUpDown();
+            L_RecordFreeBattles = new Majorsilence.Forms.Label();
+            NUD_RecordGatewayColosseumClears = new Majorsilence.Forms.NumericUpDown();
+            L_RecordGatewayColosseumClears = new Majorsilence.Forms.Label();
+            NUD_RecordWiFiBattles = new Majorsilence.Forms.NumericUpDown();
+            L_RecordWiFiBattles = new Majorsilence.Forms.Label();
+            NUD_RecordColosseumBattles = new Majorsilence.Forms.NumericUpDown();
+            L_RecordColosseumBattles = new Majorsilence.Forms.Label();
+            GB_Colosseums = new Majorsilence.Forms.GroupBox();
+            CHK_PostGame = new Majorsilence.Forms.CheckBox();
+            CHK_10 = new Majorsilence.Forms.CheckBox();
+            CHK_1 = new Majorsilence.Forms.CheckBox();
+            CHK_9 = new Majorsilence.Forms.CheckBox();
+            CHK_2 = new Majorsilence.Forms.CheckBox();
+            CHK_8 = new Majorsilence.Forms.CheckBox();
+            CHK_6 = new Majorsilence.Forms.CheckBox();
+            CHK_3 = new Majorsilence.Forms.CheckBox();
+            CHK_5 = new Majorsilence.Forms.CheckBox();
+            CHK_7 = new Majorsilence.Forms.CheckBox();
+            CHK_4 = new Majorsilence.Forms.CheckBox();
             GB_Profile.SuspendLayout();
             GB_Records.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)NUD_RecordStargazerColosseumClears).BeginInit();
@@ -126,7 +126,7 @@ namespace PKHeX.WinForms
             // 
             TB_OTName.DisplayContext = EntityContext.Gen4;
             TB_OTName.Location = new System.Drawing.Point(115, 13);
-            TB_OTName.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            TB_OTName.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             TB_OTName.MaxLength = 7;
             TB_OTName.Name = "TB_OTName";
             TB_OTName.Size = new System.Drawing.Size(187, 23);
@@ -136,37 +136,37 @@ namespace PKHeX.WinForms
             // L_TrainerName
             // 
             L_TrainerName.Location = new System.Drawing.Point(8, 15);
-            L_TrainerName.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_TrainerName.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_TrainerName.Name = "L_TrainerName";
             L_TrainerName.Size = new System.Drawing.Size(102, 18);
             L_TrainerName.TabIndex = 0;
             L_TrainerName.Text = "Name:";
-            L_TrainerName.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_TrainerName.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // MT_Money
             // 
             MT_Money.Location = new System.Drawing.Point(413, 19);
-            MT_Money.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            MT_Money.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MT_Money.Mask = "000000";
             MT_Money.Name = "MT_Money";
             MT_Money.Size = new System.Drawing.Size(60, 23);
             MT_Money.TabIndex = 7;
-            MT_Money.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            MT_Money.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
             // 
             // L_Coupons
             // 
             L_Coupons.Location = new System.Drawing.Point(257, 19);
-            L_Coupons.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Coupons.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Coupons.Name = "L_Coupons";
             L_Coupons.Size = new System.Drawing.Size(150, 23);
             L_Coupons.TabIndex = 6;
             L_Coupons.Text = "Poké Coupons:";
-            L_Coupons.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_Coupons.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // B_MaxCash
             // 
             B_MaxCash.Location = new System.Drawing.Point(475, 19);
-            B_MaxCash.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_MaxCash.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_MaxCash.Name = "B_MaxCash";
             B_MaxCash.Size = new System.Drawing.Size(23, 23);
             B_MaxCash.TabIndex = 8;
@@ -175,9 +175,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(430, 451);
-            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 0;
@@ -187,9 +187,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(335, 451);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 1;
@@ -216,9 +216,9 @@ namespace PKHeX.WinForms
             GB_Profile.Controls.Add(TB_OTName);
             GB_Profile.Controls.Add(L_TrainerName);
             GB_Profile.Location = new System.Drawing.Point(13, 14);
-            GB_Profile.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_Profile.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_Profile.Name = "GB_Profile";
-            GB_Profile.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_Profile.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_Profile.Size = new System.Drawing.Size(506, 154);
             GB_Profile.TabIndex = 2;
             GB_Profile.TabStop = false;
@@ -226,7 +226,7 @@ namespace PKHeX.WinForms
             // 
             // TB_BirthDay
             // 
-            TB_BirthDay.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            TB_BirthDay.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             TB_BirthDay.Location = new System.Drawing.Point(447, 37);
             TB_BirthDay.MaxLength = 4;
             TB_BirthDay.Name = "TB_BirthDay";
@@ -235,7 +235,7 @@ namespace PKHeX.WinForms
             // 
             // TB_BirthMonth
             // 
-            TB_BirthMonth.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            TB_BirthMonth.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             TB_BirthMonth.Location = new System.Drawing.Point(447, 13);
             TB_BirthMonth.MaxLength = 4;
             TB_BirthMonth.Name = "TB_BirthMonth";
@@ -244,25 +244,25 @@ namespace PKHeX.WinForms
             // 
             // L_BirthDay
             // 
-            L_BirthDay.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            L_BirthDay.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             L_BirthDay.Location = new System.Drawing.Point(316, 37);
-            L_BirthDay.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_BirthDay.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_BirthDay.Name = "L_BirthDay";
             L_BirthDay.Size = new System.Drawing.Size(125, 23);
             L_BirthDay.TabIndex = 4;
             L_BirthDay.Text = "Birth Day:";
-            L_BirthDay.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_BirthDay.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_BirthMonth
             // 
-            L_BirthMonth.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            L_BirthMonth.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             L_BirthMonth.Location = new System.Drawing.Point(316, 13);
-            L_BirthMonth.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_BirthMonth.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_BirthMonth.Name = "L_BirthMonth";
             L_BirthMonth.Size = new System.Drawing.Size(125, 23);
             L_BirthMonth.TabIndex = 2;
             L_BirthMonth.Text = "Birth Month:";
-            L_BirthMonth.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_BirthMonth.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_SelfIntroduction
             // 
@@ -271,7 +271,7 @@ namespace PKHeX.WinForms
             L_SelfIntroduction.Size = new System.Drawing.Size(100, 38);
             L_SelfIntroduction.TabIndex = 10;
             L_SelfIntroduction.Text = "Self-Introduction:";
-            L_SelfIntroduction.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_SelfIntroduction.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // TB_SelfIntroduction
             // 
@@ -288,16 +288,16 @@ namespace PKHeX.WinForms
             // 
             // MT_PlayerID
             // 
-            MT_PlayerID.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            MT_PlayerID.Font = new System.Drawing.Font("Courier New", 10F);
+            MT_PlayerID.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            MT_PlayerID.Font = new Majorsilence.Forms.Drawing.Font("Courier New", 10F);
             MT_PlayerID.Location = new System.Drawing.Point(115, 124);
-            MT_PlayerID.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            MT_PlayerID.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MT_PlayerID.Mask = "AAAAAAAAAAAAAAAA";
             MT_PlayerID.Name = "MT_PlayerID";
             MT_PlayerID.Size = new System.Drawing.Size(148, 23);
             MT_PlayerID.TabIndex = 13;
             MT_PlayerID.Text = "0123456789ABCDEF";
-            MT_PlayerID.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            MT_PlayerID.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
             MT_PlayerID.Validating += ValidatePlayerID;
             // 
             // L_PlayerID
@@ -307,27 +307,27 @@ namespace PKHeX.WinForms
             L_PlayerID.Size = new System.Drawing.Size(100, 23);
             L_PlayerID.TabIndex = 12;
             L_PlayerID.Text = "Player ID:";
-            L_PlayerID.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_PlayerID.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_Language
             // 
             L_Language.Location = new System.Drawing.Point(271, 124);
-            L_Language.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Language.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Language.Name = "L_Language";
             L_Language.Size = new System.Drawing.Size(112, 23);
             L_Language.TabIndex = 14;
             L_Language.Text = "Language:";
-            L_Language.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_Language.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // CB_Language
             // 
-            CB_Language.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            CB_Language.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
-            CB_Language.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
+            CB_Language.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            CB_Language.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.SuggestAppend;
+            CB_Language.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
             CB_Language.DropDownWidth = 180;
             CB_Language.FormattingEnabled = true;
             CB_Language.Location = new System.Drawing.Point(391, 124);
-            CB_Language.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_Language.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_Language.Name = "CB_Language";
             CB_Language.Size = new System.Drawing.Size(108, 23);
             CB_Language.TabIndex = 15;
@@ -336,21 +336,21 @@ namespace PKHeX.WinForms
             // L_Country
             // 
             L_Country.Location = new System.Drawing.Point(8, 37);
-            L_Country.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Country.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Country.Name = "L_Country";
             L_Country.Size = new System.Drawing.Size(102, 23);
             L_Country.TabIndex = 6;
             L_Country.Text = "Country:";
-            L_Country.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_Country.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // CB_Country
             // 
-            CB_Country.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
-            CB_Country.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
+            CB_Country.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.SuggestAppend;
+            CB_Country.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
             CB_Country.DropDownWidth = 180;
             CB_Country.FormattingEnabled = true;
             CB_Country.Location = new System.Drawing.Point(115, 37);
-            CB_Country.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_Country.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_Country.Name = "CB_Country";
             CB_Country.Size = new System.Drawing.Size(187, 23);
             CB_Country.TabIndex = 7;
@@ -359,21 +359,21 @@ namespace PKHeX.WinForms
             // L_Region
             // 
             L_Region.Location = new System.Drawing.Point(8, 61);
-            L_Region.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Region.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Region.Name = "L_Region";
             L_Region.Size = new System.Drawing.Size(102, 23);
             L_Region.TabIndex = 8;
             L_Region.Text = "Sub Region:";
-            L_Region.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_Region.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // CB_Region
             // 
-            CB_Region.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
-            CB_Region.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
+            CB_Region.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.SuggestAppend;
+            CB_Region.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
             CB_Region.DropDownWidth = 180;
             CB_Region.FormattingEnabled = true;
             CB_Region.Location = new System.Drawing.Point(115, 61);
-            CB_Region.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_Region.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_Region.Name = "CB_Region";
             CB_Region.Size = new System.Drawing.Size(187, 23);
             CB_Region.TabIndex = 9;
@@ -381,23 +381,23 @@ namespace PKHeX.WinForms
             // MT_SID
             // 
             MT_SID.Location = new System.Drawing.Point(413, 43);
-            MT_SID.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            MT_SID.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MT_SID.Mask = "00000";
             MT_SID.Name = "MT_SID";
             MT_SID.Size = new System.Drawing.Size(85, 23);
             MT_SID.TabIndex = 12;
-            MT_SID.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            MT_SID.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
             MT_SID.TextChanged += ChangeFFFF;
             // 
             // MT_TID
             // 
             MT_TID.Location = new System.Drawing.Point(166, 43);
-            MT_TID.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            MT_TID.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MT_TID.Mask = "00000";
             MT_TID.Name = "MT_TID";
             MT_TID.Size = new System.Drawing.Size(85, 23);
             MT_TID.TabIndex = 10;
-            MT_TID.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            MT_TID.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
             MT_TID.TextChanged += ChangeFFFF;
             // 
             // L_SID
@@ -407,7 +407,7 @@ namespace PKHeX.WinForms
             L_SID.Size = new System.Drawing.Size(150, 23);
             L_SID.TabIndex = 11;
             L_SID.Text = "Nintendo DS SID:";
-            L_SID.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_SID.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_TID
             // 
@@ -416,7 +416,7 @@ namespace PKHeX.WinForms
             L_TID.Size = new System.Drawing.Size(150, 23);
             L_TID.TabIndex = 9;
             L_TID.Text = "Nintendo DS TID:";
-            L_TID.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_TID.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // GB_Records
             // 
@@ -471,28 +471,28 @@ namespace PKHeX.WinForms
             // MT_Seconds
             // 
             MT_Seconds.Location = new System.Drawing.Point(226, 19);
-            MT_Seconds.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            MT_Seconds.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MT_Seconds.Mask = "00";
             MT_Seconds.Name = "MT_Seconds";
             MT_Seconds.Size = new System.Drawing.Size(25, 23);
             MT_Seconds.TabIndex = 5;
-            MT_Seconds.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            MT_Seconds.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
             // 
             // MT_Hours
             // 
             MT_Hours.Location = new System.Drawing.Point(83, 19);
-            MT_Hours.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            MT_Hours.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MT_Hours.Mask = "00000";
             MT_Hours.Name = "MT_Hours";
             MT_Hours.Size = new System.Drawing.Size(44, 23);
             MT_Hours.TabIndex = 1;
-            MT_Hours.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            MT_Hours.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
             // 
             // L_Seconds
             // 
             L_Seconds.AutoSize = true;
             L_Seconds.Location = new System.Drawing.Point(191, 22);
-            L_Seconds.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Seconds.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Seconds.Name = "L_Seconds";
             L_Seconds.Size = new System.Drawing.Size(28, 15);
             L_Seconds.TabIndex = 4;
@@ -502,7 +502,7 @@ namespace PKHeX.WinForms
             // 
             L_Hours.AutoSize = true;
             L_Hours.Location = new System.Drawing.Point(46, 22);
-            L_Hours.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Hours.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Hours.Name = "L_Hours";
             L_Hours.Size = new System.Drawing.Size(28, 15);
             L_Hours.TabIndex = 0;
@@ -511,18 +511,18 @@ namespace PKHeX.WinForms
             // MT_Minutes
             // 
             MT_Minutes.Location = new System.Drawing.Point(162, 19);
-            MT_Minutes.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            MT_Minutes.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MT_Minutes.Mask = "00";
             MT_Minutes.Name = "MT_Minutes";
             MT_Minutes.Size = new System.Drawing.Size(25, 23);
             MT_Minutes.TabIndex = 3;
-            MT_Minutes.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
+            MT_Minutes.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
             // 
             // L_Minutes
             // 
             L_Minutes.AutoSize = true;
             L_Minutes.Location = new System.Drawing.Point(130, 22);
-            L_Minutes.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Minutes.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Minutes.Name = "L_Minutes";
             L_Minutes.Size = new System.Drawing.Size(31, 15);
             L_Minutes.TabIndex = 2;
@@ -544,7 +544,7 @@ namespace PKHeX.WinForms
             L_RecordStargazerColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordStargazerColosseumClears.TabIndex = 39;
             L_RecordStargazerColosseumClears.Text = "Stargazer Colosseum:";
-            L_RecordStargazerColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordStargazerColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordCourtyardColosseumClears
             // 
@@ -562,7 +562,7 @@ namespace PKHeX.WinForms
             L_RecordCourtyardColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordCourtyardColosseumClears.TabIndex = 37;
             L_RecordCourtyardColosseumClears.Text = "Courtyard Colosseum:";
-            L_RecordCourtyardColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordCourtyardColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordSunsetColosseumClears
             // 
@@ -580,7 +580,7 @@ namespace PKHeX.WinForms
             L_RecordSunsetColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordSunsetColosseumClears.TabIndex = 35;
             L_RecordSunsetColosseumClears.Text = "Sunset Colosseum:";
-            L_RecordSunsetColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordSunsetColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordTotalBattles
             // 
@@ -607,7 +607,7 @@ namespace PKHeX.WinForms
             L_RecordSunnyParkColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordSunnyParkColosseumClears.TabIndex = 31;
             L_RecordSunnyParkColosseumClears.Text = "Sunny Park Colosseum:";
-            L_RecordSunnyParkColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordSunnyParkColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordNeonColosseumClears
             // 
@@ -625,7 +625,7 @@ namespace PKHeX.WinForms
             L_RecordNeonColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordNeonColosseumClears.TabIndex = 27;
             L_RecordNeonColosseumClears.Text = "Neon Colosseum:";
-            L_RecordNeonColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordNeonColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordMagmaColosseumClears
             // 
@@ -643,7 +643,7 @@ namespace PKHeX.WinForms
             L_RecordMagmaColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordMagmaColosseumClears.TabIndex = 33;
             L_RecordMagmaColosseumClears.Text = "Magma Colosseum:";
-            L_RecordMagmaColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordMagmaColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordCrystalColosseumClears
             // 
@@ -661,7 +661,7 @@ namespace PKHeX.WinForms
             L_RecordCrystalColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordCrystalColosseumClears.TabIndex = 29;
             L_RecordCrystalColosseumClears.Text = "Crystal Colosseum:";
-            L_RecordCrystalColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordCrystalColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_RecordTotalBattles
             // 
@@ -670,7 +670,7 @@ namespace PKHeX.WinForms
             L_RecordTotalBattles.Size = new System.Drawing.Size(150, 23);
             L_RecordTotalBattles.TabIndex = 13;
             L_RecordTotalBattles.Text = "Total Battles:";
-            L_RecordTotalBattles.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordTotalBattles.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordWaterfallColosseumClears
             // 
@@ -688,7 +688,7 @@ namespace PKHeX.WinForms
             L_RecordWaterfallColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordWaterfallColosseumClears.TabIndex = 25;
             L_RecordWaterfallColosseumClears.Text = "Waterfall Colosseum:";
-            L_RecordWaterfallColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordWaterfallColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordMainStreetColosseumClears
             // 
@@ -706,7 +706,7 @@ namespace PKHeX.WinForms
             L_RecordMainStreetColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordMainStreetColosseumClears.TabIndex = 23;
             L_RecordMainStreetColosseumClears.Text = "Main Street Colosseum:";
-            L_RecordMainStreetColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordMainStreetColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordFreeBattles
             // 
@@ -724,7 +724,7 @@ namespace PKHeX.WinForms
             L_RecordFreeBattles.Size = new System.Drawing.Size(150, 23);
             L_RecordFreeBattles.TabIndex = 17;
             L_RecordFreeBattles.Text = "Free Battles:";
-            L_RecordFreeBattles.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordFreeBattles.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordGatewayColosseumClears
             // 
@@ -742,7 +742,7 @@ namespace PKHeX.WinForms
             L_RecordGatewayColosseumClears.Size = new System.Drawing.Size(150, 23);
             L_RecordGatewayColosseumClears.TabIndex = 21;
             L_RecordGatewayColosseumClears.Text = "Gateway Colosseum:";
-            L_RecordGatewayColosseumClears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordGatewayColosseumClears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordWiFiBattles
             // 
@@ -760,7 +760,7 @@ namespace PKHeX.WinForms
             L_RecordWiFiBattles.Size = new System.Drawing.Size(150, 23);
             L_RecordWiFiBattles.TabIndex = 19;
             L_RecordWiFiBattles.Text = "Wi-Fi Battles:";
-            L_RecordWiFiBattles.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordWiFiBattles.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_RecordColosseumBattles
             // 
@@ -778,7 +778,7 @@ namespace PKHeX.WinForms
             L_RecordColosseumBattles.Size = new System.Drawing.Size(150, 23);
             L_RecordColosseumBattles.TabIndex = 15;
             L_RecordColosseumBattles.Text = "Colosseum Battles:";
-            L_RecordColosseumBattles.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_RecordColosseumBattles.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // GB_Colosseums
             // 
@@ -794,9 +794,9 @@ namespace PKHeX.WinForms
             GB_Colosseums.Controls.Add(CHK_7);
             GB_Colosseums.Controls.Add(CHK_4);
             GB_Colosseums.Location = new System.Drawing.Point(13, 425);
-            GB_Colosseums.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_Colosseums.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_Colosseums.Name = "GB_Colosseums";
-            GB_Colosseums.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_Colosseums.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_Colosseums.Size = new System.Drawing.Size(314, 50);
             GB_Colosseums.TabIndex = 4;
             GB_Colosseums.TabStop = false;
@@ -806,7 +806,7 @@ namespace PKHeX.WinForms
             // 
             CHK_PostGame.AutoSize = true;
             CHK_PostGame.Location = new System.Drawing.Point(207, 20);
-            CHK_PostGame.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_PostGame.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_PostGame.Name = "CHK_PostGame";
             CHK_PostGame.Size = new System.Drawing.Size(85, 19);
             CHK_PostGame.TabIndex = 10;
@@ -817,7 +817,7 @@ namespace PKHeX.WinForms
             // 
             CHK_10.AutoSize = true;
             CHK_10.Location = new System.Drawing.Point(187, 22);
-            CHK_10.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_10.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_10.Name = "CHK_10";
             CHK_10.Size = new System.Drawing.Size(15, 14);
             CHK_10.TabIndex = 9;
@@ -827,7 +827,7 @@ namespace PKHeX.WinForms
             // 
             CHK_1.AutoSize = true;
             CHK_1.Location = new System.Drawing.Point(8, 22);
-            CHK_1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_1.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_1.Name = "CHK_1";
             CHK_1.Size = new System.Drawing.Size(15, 14);
             CHK_1.TabIndex = 0;
@@ -837,7 +837,7 @@ namespace PKHeX.WinForms
             // 
             CHK_9.AutoSize = true;
             CHK_9.Location = new System.Drawing.Point(167, 22);
-            CHK_9.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_9.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_9.Name = "CHK_9";
             CHK_9.Size = new System.Drawing.Size(15, 14);
             CHK_9.TabIndex = 8;
@@ -847,7 +847,7 @@ namespace PKHeX.WinForms
             // 
             CHK_2.AutoSize = true;
             CHK_2.Location = new System.Drawing.Point(28, 22);
-            CHK_2.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_2.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_2.Name = "CHK_2";
             CHK_2.Size = new System.Drawing.Size(15, 14);
             CHK_2.TabIndex = 1;
@@ -857,7 +857,7 @@ namespace PKHeX.WinForms
             // 
             CHK_8.AutoSize = true;
             CHK_8.Location = new System.Drawing.Point(147, 22);
-            CHK_8.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_8.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_8.Name = "CHK_8";
             CHK_8.Size = new System.Drawing.Size(15, 14);
             CHK_8.TabIndex = 7;
@@ -867,7 +867,7 @@ namespace PKHeX.WinForms
             // 
             CHK_6.AutoSize = true;
             CHK_6.Location = new System.Drawing.Point(107, 22);
-            CHK_6.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_6.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_6.Name = "CHK_6";
             CHK_6.Size = new System.Drawing.Size(15, 14);
             CHK_6.TabIndex = 5;
@@ -877,7 +877,7 @@ namespace PKHeX.WinForms
             // 
             CHK_3.AutoSize = true;
             CHK_3.Location = new System.Drawing.Point(47, 22);
-            CHK_3.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_3.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_3.Name = "CHK_3";
             CHK_3.Size = new System.Drawing.Size(15, 14);
             CHK_3.TabIndex = 2;
@@ -887,7 +887,7 @@ namespace PKHeX.WinForms
             // 
             CHK_5.AutoSize = true;
             CHK_5.Location = new System.Drawing.Point(87, 22);
-            CHK_5.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_5.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_5.Name = "CHK_5";
             CHK_5.Size = new System.Drawing.Size(15, 14);
             CHK_5.TabIndex = 4;
@@ -897,7 +897,7 @@ namespace PKHeX.WinForms
             // 
             CHK_7.AutoSize = true;
             CHK_7.Location = new System.Drawing.Point(127, 22);
-            CHK_7.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_7.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_7.Name = "CHK_7";
             CHK_7.Size = new System.Drawing.Size(15, 14);
             CHK_7.TabIndex = 6;
@@ -907,7 +907,7 @@ namespace PKHeX.WinForms
             // 
             CHK_4.AutoSize = true;
             CHK_4.Location = new System.Drawing.Point(67, 22);
-            CHK_4.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CHK_4.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CHK_4.Name = "CHK_4";
             CHK_4.Size = new System.Drawing.Size(15, 14);
             CHK_4.TabIndex = 3;
@@ -915,20 +915,20 @@ namespace PKHeX.WinForms
             // 
             // SAV_Trainer4BR
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(530, 491);
             Controls.Add(GB_Colosseums);
             Controls.Add(GB_Records);
             Controls.Add(GB_Profile);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
-            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_Trainer4BR";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Trainer Data Editor";
             GB_Profile.ResumeLayout(false);
             GB_Profile.PerformLayout();
@@ -955,77 +955,77 @@ namespace PKHeX.WinForms
 
         #endregion
         private PKHeX.WinForms.Controls.RenderedString TB_OTName;
-        private System.Windows.Forms.Label L_TrainerName;
-        private System.Windows.Forms.MaskedTextBox MT_Money;
-        private System.Windows.Forms.Label L_Coupons;
-        private System.Windows.Forms.Button B_MaxCash;
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.GroupBox GB_Profile;
-        private System.Windows.Forms.GroupBox GB_Records;
-        private System.Windows.Forms.NumericUpDown NUD_RecordStargazerColosseumClears;
-        private System.Windows.Forms.Label L_RecordStargazerColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordCourtyardColosseumClears;
-        private System.Windows.Forms.Label L_RecordCourtyardColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordSunsetColosseumClears;
-        private System.Windows.Forms.Label L_RecordSunsetColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordTotalBattles;
-        private System.Windows.Forms.NumericUpDown NUD_RecordSunnyParkColosseumClears;
-        private System.Windows.Forms.Label L_RecordSunnyParkColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordNeonColosseumClears;
-        private System.Windows.Forms.Label L_RecordNeonColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordMagmaColosseumClears;
-        private System.Windows.Forms.Label L_RecordMagmaColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordCrystalColosseumClears;
-        private System.Windows.Forms.Label L_RecordCrystalColosseumClears;
-        private System.Windows.Forms.Label L_RecordTotalBattles;
-        private System.Windows.Forms.NumericUpDown NUD_RecordWaterfallColosseumClears;
-        private System.Windows.Forms.Label L_RecordWaterfallColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordMainStreetColosseumClears;
-        private System.Windows.Forms.Label L_RecordMainStreetColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordFreeBattles;
-        private System.Windows.Forms.Label L_RecordFreeBattles;
-        private System.Windows.Forms.NumericUpDown NUD_RecordGatewayColosseumClears;
-        private System.Windows.Forms.Label L_RecordGatewayColosseumClears;
-        private System.Windows.Forms.NumericUpDown NUD_RecordWiFiBattles;
-        private System.Windows.Forms.Label L_RecordWiFiBattles;
-        private System.Windows.Forms.NumericUpDown NUD_RecordColosseumBattles;
-        private System.Windows.Forms.Label L_RecordColosseumBattles;
-        private System.Windows.Forms.MaskedTextBox MT_SID;
-        private System.Windows.Forms.MaskedTextBox MT_TID;
-        private System.Windows.Forms.Label L_SID;
-        private System.Windows.Forms.Label L_TID;
-        private System.Windows.Forms.MaskedTextBox MT_Seconds;
-        private System.Windows.Forms.MaskedTextBox MT_Hours;
-        private System.Windows.Forms.Label L_Seconds;
-        private System.Windows.Forms.Label L_Hours;
-        private System.Windows.Forms.MaskedTextBox MT_Minutes;
-        private System.Windows.Forms.Label L_Minutes;
-        private System.Windows.Forms.Label L_Country;
-        private System.Windows.Forms.ComboBox CB_Country;
-        private System.Windows.Forms.Label L_Region;
-        private System.Windows.Forms.ComboBox CB_Region;
-        private System.Windows.Forms.Label L_SelfIntroduction;
-        private System.Windows.Forms.TextBox TB_SelfIntroduction;
-        private System.Windows.Forms.MaskedTextBox MT_PlayerID;
-        private System.Windows.Forms.Label L_PlayerID;
-        private System.Windows.Forms.Label L_Language;
-        private System.Windows.Forms.ComboBox CB_Language;
-        private System.Windows.Forms.TextBox TB_BirthDay;
-        private System.Windows.Forms.TextBox TB_BirthMonth;
-        private System.Windows.Forms.Label L_BirthDay;
-        private System.Windows.Forms.Label L_BirthMonth;
-        private System.Windows.Forms.GroupBox GB_Colosseums;
-        private System.Windows.Forms.CheckBox CHK_10;
-        private System.Windows.Forms.CheckBox CHK_1;
-        private System.Windows.Forms.CheckBox CHK_9;
-        private System.Windows.Forms.CheckBox CHK_2;
-        private System.Windows.Forms.CheckBox CHK_8;
-        private System.Windows.Forms.CheckBox CHK_6;
-        private System.Windows.Forms.CheckBox CHK_3;
-        private System.Windows.Forms.CheckBox CHK_5;
-        private System.Windows.Forms.CheckBox CHK_7;
-        private System.Windows.Forms.CheckBox CHK_4;
-        private System.Windows.Forms.CheckBox CHK_PostGame;
+        private Majorsilence.Forms.Label L_TrainerName;
+        private Majorsilence.Forms.MaskedTextBox MT_Money;
+        private Majorsilence.Forms.Label L_Coupons;
+        private Majorsilence.Forms.Button B_MaxCash;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.GroupBox GB_Profile;
+        private Majorsilence.Forms.GroupBox GB_Records;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordStargazerColosseumClears;
+        private Majorsilence.Forms.Label L_RecordStargazerColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordCourtyardColosseumClears;
+        private Majorsilence.Forms.Label L_RecordCourtyardColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordSunsetColosseumClears;
+        private Majorsilence.Forms.Label L_RecordSunsetColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordTotalBattles;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordSunnyParkColosseumClears;
+        private Majorsilence.Forms.Label L_RecordSunnyParkColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordNeonColosseumClears;
+        private Majorsilence.Forms.Label L_RecordNeonColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordMagmaColosseumClears;
+        private Majorsilence.Forms.Label L_RecordMagmaColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordCrystalColosseumClears;
+        private Majorsilence.Forms.Label L_RecordCrystalColosseumClears;
+        private Majorsilence.Forms.Label L_RecordTotalBattles;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordWaterfallColosseumClears;
+        private Majorsilence.Forms.Label L_RecordWaterfallColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordMainStreetColosseumClears;
+        private Majorsilence.Forms.Label L_RecordMainStreetColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordFreeBattles;
+        private Majorsilence.Forms.Label L_RecordFreeBattles;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordGatewayColosseumClears;
+        private Majorsilence.Forms.Label L_RecordGatewayColosseumClears;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordWiFiBattles;
+        private Majorsilence.Forms.Label L_RecordWiFiBattles;
+        private Majorsilence.Forms.NumericUpDown NUD_RecordColosseumBattles;
+        private Majorsilence.Forms.Label L_RecordColosseumBattles;
+        private Majorsilence.Forms.MaskedTextBox MT_SID;
+        private Majorsilence.Forms.MaskedTextBox MT_TID;
+        private Majorsilence.Forms.Label L_SID;
+        private Majorsilence.Forms.Label L_TID;
+        private Majorsilence.Forms.MaskedTextBox MT_Seconds;
+        private Majorsilence.Forms.MaskedTextBox MT_Hours;
+        private Majorsilence.Forms.Label L_Seconds;
+        private Majorsilence.Forms.Label L_Hours;
+        private Majorsilence.Forms.MaskedTextBox MT_Minutes;
+        private Majorsilence.Forms.Label L_Minutes;
+        private Majorsilence.Forms.Label L_Country;
+        private Majorsilence.Forms.ComboBox CB_Country;
+        private Majorsilence.Forms.Label L_Region;
+        private Majorsilence.Forms.ComboBox CB_Region;
+        private Majorsilence.Forms.Label L_SelfIntroduction;
+        private Majorsilence.Forms.TextBox TB_SelfIntroduction;
+        private Majorsilence.Forms.MaskedTextBox MT_PlayerID;
+        private Majorsilence.Forms.Label L_PlayerID;
+        private Majorsilence.Forms.Label L_Language;
+        private Majorsilence.Forms.ComboBox CB_Language;
+        private Majorsilence.Forms.TextBox TB_BirthDay;
+        private Majorsilence.Forms.TextBox TB_BirthMonth;
+        private Majorsilence.Forms.Label L_BirthDay;
+        private Majorsilence.Forms.Label L_BirthMonth;
+        private Majorsilence.Forms.GroupBox GB_Colosseums;
+        private Majorsilence.Forms.CheckBox CHK_10;
+        private Majorsilence.Forms.CheckBox CHK_1;
+        private Majorsilence.Forms.CheckBox CHK_9;
+        private Majorsilence.Forms.CheckBox CHK_2;
+        private Majorsilence.Forms.CheckBox CHK_8;
+        private Majorsilence.Forms.CheckBox CHK_6;
+        private Majorsilence.Forms.CheckBox CHK_3;
+        private Majorsilence.Forms.CheckBox CHK_5;
+        private Majorsilence.Forms.CheckBox CHK_7;
+        private Majorsilence.Forms.CheckBox CHK_4;
+        private Majorsilence.Forms.CheckBox CHK_PostGame;
     }
 }

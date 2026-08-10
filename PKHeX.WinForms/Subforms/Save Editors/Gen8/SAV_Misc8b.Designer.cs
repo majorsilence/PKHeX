@@ -28,29 +28,29 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Cancel = new System.Windows.Forms.Button();
-            B_Save = new System.Windows.Forms.Button();
-            TC_Misc = new System.Windows.Forms.TabControl();
-            TAB_Main = new System.Windows.Forms.TabPage();
-            B_Fashion = new System.Windows.Forms.Button();
-            B_Arceus = new System.Windows.Forms.Button();
-            B_Zones = new System.Windows.Forms.Button();
-            B_RebattleEyecatch = new System.Windows.Forms.Button();
-            B_DefeatEyecatch = new System.Windows.Forms.Button();
-            B_Roamer = new System.Windows.Forms.Button();
-            B_DialgaPalkia = new System.Windows.Forms.Button();
-            B_Darkrai = new System.Windows.Forms.Button();
-            B_Shaymin = new System.Windows.Forms.Button();
-            B_Spiritomb = new System.Windows.Forms.Button();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
+            TC_Misc = new Majorsilence.Forms.TabControl();
+            TAB_Main = new Majorsilence.Forms.TabPage();
+            B_Fashion = new Majorsilence.Forms.Button();
+            B_Arceus = new Majorsilence.Forms.Button();
+            B_Zones = new Majorsilence.Forms.Button();
+            B_RebattleEyecatch = new Majorsilence.Forms.Button();
+            B_DefeatEyecatch = new Majorsilence.Forms.Button();
+            B_Roamer = new Majorsilence.Forms.Button();
+            B_DialgaPalkia = new Majorsilence.Forms.Button();
+            B_Darkrai = new Majorsilence.Forms.Button();
+            B_Shaymin = new Majorsilence.Forms.Button();
+            B_Spiritomb = new Majorsilence.Forms.Button();
             TC_Misc.SuspendLayout();
             TAB_Main.SuspendLayout();
             SuspendLayout();
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(226, 436);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 29);
             B_Cancel.TabIndex = 1;
@@ -60,9 +60,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(321, 436);
-            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 29);
             B_Save.TabIndex = 2;
@@ -72,10 +72,10 @@ namespace PKHeX.WinForms
             // 
             // TC_Misc
             // 
-            TC_Misc.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            TC_Misc.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             TC_Misc.Controls.Add(TAB_Main);
             TC_Misc.Location = new System.Drawing.Point(10, 10);
-            TC_Misc.Margin = new System.Windows.Forms.Padding(0);
+            TC_Misc.Margin = new Majorsilence.Forms.Padding(0);
             TC_Misc.Name = "TC_Misc";
             TC_Misc.SelectedIndex = 0;
             TC_Misc.Size = new System.Drawing.Size(401, 419);
@@ -94,9 +94,9 @@ namespace PKHeX.WinForms
             TAB_Main.Controls.Add(B_Shaymin);
             TAB_Main.Controls.Add(B_Spiritomb);
             TAB_Main.Location = new System.Drawing.Point(4, 24);
-            TAB_Main.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            TAB_Main.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             TAB_Main.Name = "TAB_Main";
-            TAB_Main.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            TAB_Main.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             TAB_Main.Size = new System.Drawing.Size(393, 391);
             TAB_Main.TabIndex = 0;
             TAB_Main.Text = "Main";
@@ -105,7 +105,7 @@ namespace PKHeX.WinForms
             // B_Fashion
             // 
             B_Fashion.Location = new System.Drawing.Point(159, 302);
-            B_Fashion.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Fashion.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Fashion.Name = "B_Fashion";
             B_Fashion.Size = new System.Drawing.Size(145, 67);
             B_Fashion.TabIndex = 9;
@@ -116,7 +116,7 @@ namespace PKHeX.WinForms
             // B_Arceus
             // 
             B_Arceus.Location = new System.Drawing.Point(7, 228);
-            B_Arceus.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Arceus.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Arceus.Name = "B_Arceus";
             B_Arceus.Size = new System.Drawing.Size(145, 67);
             B_Arceus.TabIndex = 8;
@@ -127,7 +127,7 @@ namespace PKHeX.WinForms
             // B_Zones
             // 
             B_Zones.Location = new System.Drawing.Point(7, 302);
-            B_Zones.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Zones.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Zones.Name = "B_Zones";
             B_Zones.Size = new System.Drawing.Size(145, 67);
             B_Zones.TabIndex = 7;
@@ -138,7 +138,7 @@ namespace PKHeX.WinForms
             // B_RebattleEyecatch
             // 
             B_RebattleEyecatch.Location = new System.Drawing.Point(159, 228);
-            B_RebattleEyecatch.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_RebattleEyecatch.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_RebattleEyecatch.Name = "B_RebattleEyecatch";
             B_RebattleEyecatch.Size = new System.Drawing.Size(145, 67);
             B_RebattleEyecatch.TabIndex = 6;
@@ -149,7 +149,7 @@ namespace PKHeX.WinForms
             // B_DefeatEyecatch
             // 
             B_DefeatEyecatch.Location = new System.Drawing.Point(159, 155);
-            B_DefeatEyecatch.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_DefeatEyecatch.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_DefeatEyecatch.Name = "B_DefeatEyecatch";
             B_DefeatEyecatch.Size = new System.Drawing.Size(145, 67);
             B_DefeatEyecatch.TabIndex = 5;
@@ -160,7 +160,7 @@ namespace PKHeX.WinForms
             // B_Roamer
             // 
             B_Roamer.Location = new System.Drawing.Point(159, 81);
-            B_Roamer.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Roamer.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Roamer.Name = "B_Roamer";
             B_Roamer.Size = new System.Drawing.Size(145, 67);
             B_Roamer.TabIndex = 4;
@@ -171,7 +171,7 @@ namespace PKHeX.WinForms
             // B_DialgaPalkia
             // 
             B_DialgaPalkia.Location = new System.Drawing.Point(159, 7);
-            B_DialgaPalkia.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_DialgaPalkia.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_DialgaPalkia.Name = "B_DialgaPalkia";
             B_DialgaPalkia.Size = new System.Drawing.Size(145, 67);
             B_DialgaPalkia.TabIndex = 3;
@@ -182,7 +182,7 @@ namespace PKHeX.WinForms
             // B_Darkrai
             // 
             B_Darkrai.Location = new System.Drawing.Point(7, 155);
-            B_Darkrai.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Darkrai.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Darkrai.Name = "B_Darkrai";
             B_Darkrai.Size = new System.Drawing.Size(145, 67);
             B_Darkrai.TabIndex = 2;
@@ -193,7 +193,7 @@ namespace PKHeX.WinForms
             // B_Shaymin
             // 
             B_Shaymin.Location = new System.Drawing.Point(7, 81);
-            B_Shaymin.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Shaymin.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Shaymin.Name = "B_Shaymin";
             B_Shaymin.Size = new System.Drawing.Size(145, 67);
             B_Shaymin.TabIndex = 1;
@@ -204,7 +204,7 @@ namespace PKHeX.WinForms
             // B_Spiritomb
             // 
             B_Spiritomb.Location = new System.Drawing.Point(7, 7);
-            B_Spiritomb.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Spiritomb.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Spiritomb.Name = "B_Spiritomb";
             B_Spiritomb.Size = new System.Drawing.Size(145, 67);
             B_Spiritomb.TabIndex = 0;
@@ -214,16 +214,16 @@ namespace PKHeX.WinForms
             // 
             // SAV_Misc8b
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(422, 475);
             Controls.Add(TC_Misc);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MinimumSize = new System.Drawing.Size(438, 468);
             Name = "SAV_Misc8b";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Misc Editor";
             TC_Misc.ResumeLayout(false);
             TAB_Main.ResumeLayout(false);
@@ -232,19 +232,19 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.TabControl TC_Misc;
-        private System.Windows.Forms.TabPage TAB_Main;
-        private System.Windows.Forms.Button B_Darkrai;
-        private System.Windows.Forms.Button B_Shaymin;
-        private System.Windows.Forms.Button B_Spiritomb;
-        private System.Windows.Forms.Button B_DialgaPalkia;
-        private System.Windows.Forms.Button B_Roamer;
-        private System.Windows.Forms.Button B_DefeatEyecatch;
-        private System.Windows.Forms.Button B_RebattleEyecatch;
-        private System.Windows.Forms.Button B_Zones;
-        private System.Windows.Forms.Button B_Arceus;
-        private System.Windows.Forms.Button B_Fashion;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.TabControl TC_Misc;
+        private Majorsilence.Forms.TabPage TAB_Main;
+        private Majorsilence.Forms.Button B_Darkrai;
+        private Majorsilence.Forms.Button B_Shaymin;
+        private Majorsilence.Forms.Button B_Spiritomb;
+        private Majorsilence.Forms.Button B_DialgaPalkia;
+        private Majorsilence.Forms.Button B_Roamer;
+        private Majorsilence.Forms.Button B_DefeatEyecatch;
+        private Majorsilence.Forms.Button B_RebattleEyecatch;
+        private Majorsilence.Forms.Button B_Zones;
+        private Majorsilence.Forms.Button B_Arceus;
+        private Majorsilence.Forms.Button B_Fashion;
     }
 }

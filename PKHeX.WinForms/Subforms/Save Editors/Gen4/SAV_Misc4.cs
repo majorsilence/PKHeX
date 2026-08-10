@@ -1,9 +1,10 @@
 using System;
 using System.Drawing;
-using System.Drawing.Imaging;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Imaging;
 using System.Globalization;
 using System.Linq;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using static System.Buffers.Binary.BinaryPrimitives;
 using static PKHeX.WinForms.PoketchDotMatrix;

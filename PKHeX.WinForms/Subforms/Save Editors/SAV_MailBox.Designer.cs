@@ -28,72 +28,72 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Cancel = new System.Windows.Forms.Button();
-            B_Save = new System.Windows.Forms.Button();
-            LB_PartyHeld = new System.Windows.Forms.ListBox();
-            LB_PCBOX = new System.Windows.Forms.ListBox();
-            B_Delete = new System.Windows.Forms.Button();
-            L_BoxSize = new System.Windows.Forms.Label();
-            TB_MessageBody21 = new System.Windows.Forms.TextBox();
-            TB_MessageBody22 = new System.Windows.Forms.TextBox();
-            TB_AuthorName = new System.Windows.Forms.TextBox();
-            NUD_AuthorTID = new System.Windows.Forms.NumericUpDown();
-            CB_AppearPKM1 = new System.Windows.Forms.ComboBox();
-            CB_MailType = new System.Windows.Forms.ComboBox();
-            NUD_AuthorSID = new System.Windows.Forms.NumericUpDown();
-            NUD_BoxSize = new System.Windows.Forms.NumericUpDown();
-            GB_MessageTB = new System.Windows.Forms.GroupBox();
-            GB_MessageNUD = new System.Windows.Forms.GroupBox();
-            NUD_MessageEnding = new System.Windows.Forms.NumericUpDown();
-            NUD_Message23 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message13 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message03 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message22 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message21 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message20 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message12 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message11 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message10 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message02 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message01 = new System.Windows.Forms.NumericUpDown();
-            NUD_Message00 = new System.Windows.Forms.NumericUpDown();
-            GB_Author = new System.Windows.Forms.GroupBox();
-            CHK_UserEntered = new System.Windows.Forms.CheckBox();
-            CB_AuthorVersion = new System.Windows.Forms.ComboBox();
-            CB_AuthorLang = new System.Windows.Forms.ComboBox();
-            L_MailType = new System.Windows.Forms.Label();
-            L_AppearPKM = new System.Windows.Forms.Label();
-            GB_PKM = new System.Windows.Forms.GroupBox();
-            L_HeldItem6 = new System.Windows.Forms.Label();
-            NUD_MailID6 = new System.Windows.Forms.NumericUpDown();
-            L_PKM6 = new System.Windows.Forms.Label();
-            L_HeldItem5 = new System.Windows.Forms.Label();
-            NUD_MailID5 = new System.Windows.Forms.NumericUpDown();
-            L_PKM5 = new System.Windows.Forms.Label();
-            L_HeldItem4 = new System.Windows.Forms.Label();
-            NUD_MailID4 = new System.Windows.Forms.NumericUpDown();
-            L_PKM4 = new System.Windows.Forms.Label();
-            L_HeldItem3 = new System.Windows.Forms.Label();
-            NUD_MailID3 = new System.Windows.Forms.NumericUpDown();
-            L_PKM3 = new System.Windows.Forms.Label();
-            L_HeldItem2 = new System.Windows.Forms.Label();
-            NUD_MailID2 = new System.Windows.Forms.NumericUpDown();
-            L_PKM2 = new System.Windows.Forms.Label();
-            L_HeldItem1 = new System.Windows.Forms.Label();
-            NUD_MailID1 = new System.Windows.Forms.NumericUpDown();
-            L_PKM1 = new System.Windows.Forms.Label();
-            L_PartyHeld = new System.Windows.Forms.Label();
-            L_PCBOX = new System.Windows.Forms.Label();
-            CB_AppearPKM2 = new System.Windows.Forms.ComboBox();
-            CB_AppearPKM3 = new System.Windows.Forms.ComboBox();
-            L_MiscValue = new System.Windows.Forms.Label();
-            NUD_Misc1 = new System.Windows.Forms.NumericUpDown();
-            NUD_Misc2 = new System.Windows.Forms.NumericUpDown();
-            NUD_Misc3 = new System.Windows.Forms.NumericUpDown();
-            B_PartyUp = new System.Windows.Forms.Button();
-            B_PartyDown = new System.Windows.Forms.Button();
-            B_BoxDown = new System.Windows.Forms.Button();
-            B_BoxUp = new System.Windows.Forms.Button();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
+            LB_PartyHeld = new Majorsilence.Forms.ListBox();
+            LB_PCBOX = new Majorsilence.Forms.ListBox();
+            B_Delete = new Majorsilence.Forms.Button();
+            L_BoxSize = new Majorsilence.Forms.Label();
+            TB_MessageBody21 = new Majorsilence.Forms.TextBox();
+            TB_MessageBody22 = new Majorsilence.Forms.TextBox();
+            TB_AuthorName = new Majorsilence.Forms.TextBox();
+            NUD_AuthorTID = new Majorsilence.Forms.NumericUpDown();
+            CB_AppearPKM1 = new Majorsilence.Forms.ComboBox();
+            CB_MailType = new Majorsilence.Forms.ComboBox();
+            NUD_AuthorSID = new Majorsilence.Forms.NumericUpDown();
+            NUD_BoxSize = new Majorsilence.Forms.NumericUpDown();
+            GB_MessageTB = new Majorsilence.Forms.GroupBox();
+            GB_MessageNUD = new Majorsilence.Forms.GroupBox();
+            NUD_MessageEnding = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message23 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message13 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message03 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message22 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message21 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message20 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message12 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message11 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message10 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message02 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message01 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Message00 = new Majorsilence.Forms.NumericUpDown();
+            GB_Author = new Majorsilence.Forms.GroupBox();
+            CHK_UserEntered = new Majorsilence.Forms.CheckBox();
+            CB_AuthorVersion = new Majorsilence.Forms.ComboBox();
+            CB_AuthorLang = new Majorsilence.Forms.ComboBox();
+            L_MailType = new Majorsilence.Forms.Label();
+            L_AppearPKM = new Majorsilence.Forms.Label();
+            GB_PKM = new Majorsilence.Forms.GroupBox();
+            L_HeldItem6 = new Majorsilence.Forms.Label();
+            NUD_MailID6 = new Majorsilence.Forms.NumericUpDown();
+            L_PKM6 = new Majorsilence.Forms.Label();
+            L_HeldItem5 = new Majorsilence.Forms.Label();
+            NUD_MailID5 = new Majorsilence.Forms.NumericUpDown();
+            L_PKM5 = new Majorsilence.Forms.Label();
+            L_HeldItem4 = new Majorsilence.Forms.Label();
+            NUD_MailID4 = new Majorsilence.Forms.NumericUpDown();
+            L_PKM4 = new Majorsilence.Forms.Label();
+            L_HeldItem3 = new Majorsilence.Forms.Label();
+            NUD_MailID3 = new Majorsilence.Forms.NumericUpDown();
+            L_PKM3 = new Majorsilence.Forms.Label();
+            L_HeldItem2 = new Majorsilence.Forms.Label();
+            NUD_MailID2 = new Majorsilence.Forms.NumericUpDown();
+            L_PKM2 = new Majorsilence.Forms.Label();
+            L_HeldItem1 = new Majorsilence.Forms.Label();
+            NUD_MailID1 = new Majorsilence.Forms.NumericUpDown();
+            L_PKM1 = new Majorsilence.Forms.Label();
+            L_PartyHeld = new Majorsilence.Forms.Label();
+            L_PCBOX = new Majorsilence.Forms.Label();
+            CB_AppearPKM2 = new Majorsilence.Forms.ComboBox();
+            CB_AppearPKM3 = new Majorsilence.Forms.ComboBox();
+            L_MiscValue = new Majorsilence.Forms.Label();
+            NUD_Misc1 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Misc2 = new Majorsilence.Forms.NumericUpDown();
+            NUD_Misc3 = new Majorsilence.Forms.NumericUpDown();
+            B_PartyUp = new Majorsilence.Forms.Button();
+            B_PartyDown = new Majorsilence.Forms.Button();
+            B_BoxDown = new Majorsilence.Forms.Button();
+            B_BoxUp = new Majorsilence.Forms.Button();
             GT_AuthorGender = new PKHeX.WinForms.Controls.GenderToggle();
             ((System.ComponentModel.ISupportInitialize)NUD_AuthorTID).BeginInit();
             ((System.ComponentModel.ISupportInitialize)NUD_AuthorSID).BeginInit();
@@ -128,9 +128,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(556, 464);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 29);
             B_Cancel.TabIndex = 0;
@@ -140,9 +140,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(654, 464);
-            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 29);
             B_Save.TabIndex = 1;
@@ -155,7 +155,7 @@ namespace PKHeX.WinForms
             LB_PartyHeld.FormattingEnabled = true;
             LB_PartyHeld.IntegralHeight = false;
             LB_PartyHeld.Location = new System.Drawing.Point(18, 45);
-            LB_PartyHeld.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            LB_PartyHeld.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             LB_PartyHeld.Name = "LB_PartyHeld";
             LB_PartyHeld.Size = new System.Drawing.Size(139, 101);
             LB_PartyHeld.TabIndex = 2;
@@ -163,11 +163,11 @@ namespace PKHeX.WinForms
             // 
             // LB_PCBOX
             // 
-            LB_PCBOX.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            LB_PCBOX.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             LB_PCBOX.FormattingEnabled = true;
             LB_PCBOX.IntegralHeight = false;
             LB_PCBOX.Location = new System.Drawing.Point(18, 193);
-            LB_PCBOX.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            LB_PCBOX.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             LB_PCBOX.Name = "LB_PCBOX";
             LB_PCBOX.Size = new System.Drawing.Size(139, 237);
             LB_PCBOX.TabIndex = 3;
@@ -176,7 +176,7 @@ namespace PKHeX.WinForms
             // B_Delete
             // 
             B_Delete.Location = new System.Drawing.Point(447, 18);
-            B_Delete.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Delete.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Delete.Name = "B_Delete";
             B_Delete.Size = new System.Drawing.Size(88, 29);
             B_Delete.TabIndex = 4;
@@ -186,19 +186,19 @@ namespace PKHeX.WinForms
             // 
             // L_BoxSize
             // 
-            L_BoxSize.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            L_BoxSize.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             L_BoxSize.Location = new System.Drawing.Point(14, 437);
-            L_BoxSize.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_BoxSize.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_BoxSize.Name = "L_BoxSize";
             L_BoxSize.Size = new System.Drawing.Size(150, 23);
             L_BoxSize.TabIndex = 5;
             L_BoxSize.Text = "MailBox (PC) Served:";
-            L_BoxSize.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            L_BoxSize.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // TB_MessageBody21
             // 
             TB_MessageBody21.Location = new System.Drawing.Point(10, 27);
-            TB_MessageBody21.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            TB_MessageBody21.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             TB_MessageBody21.MaxLength = 32;
             TB_MessageBody21.Name = "TB_MessageBody21";
             TB_MessageBody21.Size = new System.Drawing.Size(216, 25);
@@ -208,7 +208,7 @@ namespace PKHeX.WinForms
             // TB_MessageBody22
             // 
             TB_MessageBody22.Location = new System.Drawing.Point(10, 61);
-            TB_MessageBody22.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            TB_MessageBody22.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             TB_MessageBody22.MaxLength = 32;
             TB_MessageBody22.Name = "TB_MessageBody22";
             TB_MessageBody22.Size = new System.Drawing.Size(216, 25);
@@ -218,7 +218,7 @@ namespace PKHeX.WinForms
             // TB_AuthorName
             // 
             TB_AuthorName.Location = new System.Drawing.Point(10, 27);
-            TB_AuthorName.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            TB_AuthorName.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             TB_AuthorName.MaxLength = 7;
             TB_AuthorName.Name = "TB_AuthorName";
             TB_AuthorName.Size = new System.Drawing.Size(96, 25);
@@ -228,7 +228,7 @@ namespace PKHeX.WinForms
             // NUD_AuthorTID
             // 
             NUD_AuthorTID.Location = new System.Drawing.Point(10, 61);
-            NUD_AuthorTID.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_AuthorTID.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_AuthorTID.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_AuthorTID.Name = "NUD_AuthorTID";
             NUD_AuthorTID.Size = new System.Drawing.Size(63, 25);
@@ -237,20 +237,20 @@ namespace PKHeX.WinForms
             // 
             // CB_AppearPKM1
             // 
-            CB_AppearPKM1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_AppearPKM1.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_AppearPKM1.FormattingEnabled = true;
             CB_AppearPKM1.Location = new System.Drawing.Point(274, 380);
-            CB_AppearPKM1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_AppearPKM1.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_AppearPKM1.Name = "CB_AppearPKM1";
             CB_AppearPKM1.Size = new System.Drawing.Size(124, 25);
             CB_AppearPKM1.TabIndex = 11;
             // 
             // CB_MailType
             // 
-            CB_MailType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_MailType.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_MailType.FormattingEnabled = true;
             CB_MailType.Location = new System.Drawing.Point(274, 344);
-            CB_MailType.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_MailType.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_MailType.Name = "CB_MailType";
             CB_MailType.Size = new System.Drawing.Size(124, 25);
             CB_MailType.TabIndex = 12;
@@ -258,7 +258,7 @@ namespace PKHeX.WinForms
             // NUD_AuthorSID
             // 
             NUD_AuthorSID.Location = new System.Drawing.Point(84, 61);
-            NUD_AuthorSID.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_AuthorSID.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_AuthorSID.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_AuthorSID.Name = "NUD_AuthorSID";
             NUD_AuthorSID.Size = new System.Drawing.Size(63, 25);
@@ -267,9 +267,9 @@ namespace PKHeX.WinForms
             // 
             // NUD_BoxSize
             // 
-            NUD_BoxSize.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            NUD_BoxSize.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             NUD_BoxSize.Location = new System.Drawing.Point(105, 464);
-            NUD_BoxSize.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_BoxSize.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_BoxSize.Maximum = new decimal(new int[] { 50, 0, 0, 0 });
             NUD_BoxSize.Name = "NUD_BoxSize";
             NUD_BoxSize.Size = new System.Drawing.Size(43, 25);
@@ -282,9 +282,9 @@ namespace PKHeX.WinForms
             GB_MessageTB.Controls.Add(TB_MessageBody21);
             GB_MessageTB.Controls.Add(TB_MessageBody22);
             GB_MessageTB.Location = new System.Drawing.Point(189, 59);
-            GB_MessageTB.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_MessageTB.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_MessageTB.Name = "GB_MessageTB";
-            GB_MessageTB.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_MessageTB.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_MessageTB.Size = new System.Drawing.Size(238, 96);
             GB_MessageTB.TabIndex = 15;
             GB_MessageTB.TabStop = false;
@@ -306,9 +306,9 @@ namespace PKHeX.WinForms
             GB_MessageNUD.Controls.Add(NUD_Message01);
             GB_MessageNUD.Controls.Add(NUD_Message00);
             GB_MessageNUD.Location = new System.Drawing.Point(189, 59);
-            GB_MessageNUD.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_MessageNUD.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_MessageNUD.Name = "GB_MessageNUD";
-            GB_MessageNUD.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_MessageNUD.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_MessageNUD.Size = new System.Drawing.Size(304, 166);
             GB_MessageNUD.TabIndex = 16;
             GB_MessageNUD.TabStop = false;
@@ -317,7 +317,7 @@ namespace PKHeX.WinForms
             // NUD_MessageEnding
             // 
             NUD_MessageEnding.Location = new System.Drawing.Point(10, 132);
-            NUD_MessageEnding.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_MessageEnding.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_MessageEnding.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_MessageEnding.Name = "NUD_MessageEnding";
             NUD_MessageEnding.Size = new System.Drawing.Size(63, 25);
@@ -327,7 +327,7 @@ namespace PKHeX.WinForms
             // NUD_Message23
             // 
             NUD_Message23.Location = new System.Drawing.Point(231, 96);
-            NUD_Message23.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message23.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message23.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message23.Name = "NUD_Message23";
             NUD_Message23.Size = new System.Drawing.Size(63, 25);
@@ -337,7 +337,7 @@ namespace PKHeX.WinForms
             // NUD_Message13
             // 
             NUD_Message13.Location = new System.Drawing.Point(231, 61);
-            NUD_Message13.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message13.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message13.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message13.Name = "NUD_Message13";
             NUD_Message13.Size = new System.Drawing.Size(63, 25);
@@ -347,7 +347,7 @@ namespace PKHeX.WinForms
             // NUD_Message03
             // 
             NUD_Message03.Location = new System.Drawing.Point(231, 27);
-            NUD_Message03.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message03.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message03.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message03.Name = "NUD_Message03";
             NUD_Message03.Size = new System.Drawing.Size(63, 25);
@@ -357,7 +357,7 @@ namespace PKHeX.WinForms
             // NUD_Message22
             // 
             NUD_Message22.Location = new System.Drawing.Point(158, 96);
-            NUD_Message22.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message22.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message22.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message22.Name = "NUD_Message22";
             NUD_Message22.Size = new System.Drawing.Size(63, 25);
@@ -367,7 +367,7 @@ namespace PKHeX.WinForms
             // NUD_Message21
             // 
             NUD_Message21.Location = new System.Drawing.Point(84, 96);
-            NUD_Message21.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message21.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message21.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message21.Name = "NUD_Message21";
             NUD_Message21.Size = new System.Drawing.Size(63, 25);
@@ -377,7 +377,7 @@ namespace PKHeX.WinForms
             // NUD_Message20
             // 
             NUD_Message20.Location = new System.Drawing.Point(10, 96);
-            NUD_Message20.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message20.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message20.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message20.Name = "NUD_Message20";
             NUD_Message20.Size = new System.Drawing.Size(63, 25);
@@ -387,7 +387,7 @@ namespace PKHeX.WinForms
             // NUD_Message12
             // 
             NUD_Message12.Location = new System.Drawing.Point(158, 61);
-            NUD_Message12.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message12.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message12.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message12.Name = "NUD_Message12";
             NUD_Message12.Size = new System.Drawing.Size(63, 25);
@@ -397,7 +397,7 @@ namespace PKHeX.WinForms
             // NUD_Message11
             // 
             NUD_Message11.Location = new System.Drawing.Point(84, 61);
-            NUD_Message11.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message11.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message11.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message11.Name = "NUD_Message11";
             NUD_Message11.Size = new System.Drawing.Size(63, 25);
@@ -407,7 +407,7 @@ namespace PKHeX.WinForms
             // NUD_Message10
             // 
             NUD_Message10.Location = new System.Drawing.Point(10, 61);
-            NUD_Message10.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message10.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message10.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message10.Name = "NUD_Message10";
             NUD_Message10.Size = new System.Drawing.Size(63, 25);
@@ -417,7 +417,7 @@ namespace PKHeX.WinForms
             // NUD_Message02
             // 
             NUD_Message02.Location = new System.Drawing.Point(158, 27);
-            NUD_Message02.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message02.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message02.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message02.Name = "NUD_Message02";
             NUD_Message02.Size = new System.Drawing.Size(63, 25);
@@ -427,7 +427,7 @@ namespace PKHeX.WinForms
             // NUD_Message01
             // 
             NUD_Message01.Location = new System.Drawing.Point(84, 27);
-            NUD_Message01.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message01.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message01.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message01.Name = "NUD_Message01";
             NUD_Message01.Size = new System.Drawing.Size(63, 25);
@@ -437,7 +437,7 @@ namespace PKHeX.WinForms
             // NUD_Message00
             // 
             NUD_Message00.Location = new System.Drawing.Point(10, 27);
-            NUD_Message00.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Message00.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Message00.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Message00.Name = "NUD_Message00";
             NUD_Message00.Size = new System.Drawing.Size(63, 25);
@@ -454,9 +454,9 @@ namespace PKHeX.WinForms
             GB_Author.Controls.Add(NUD_AuthorTID);
             GB_Author.Controls.Add(NUD_AuthorSID);
             GB_Author.Location = new System.Drawing.Point(189, 237);
-            GB_Author.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_Author.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_Author.Name = "GB_Author";
-            GB_Author.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_Author.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_Author.Size = new System.Drawing.Size(304, 96);
             GB_Author.TabIndex = 17;
             GB_Author.TabStop = false;
@@ -474,20 +474,20 @@ namespace PKHeX.WinForms
             // 
             // CB_AuthorVersion
             // 
-            CB_AuthorVersion.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_AuthorVersion.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_AuthorVersion.FormattingEnabled = true;
             CB_AuthorVersion.Location = new System.Drawing.Point(158, 60);
-            CB_AuthorVersion.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_AuthorVersion.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_AuthorVersion.Name = "CB_AuthorVersion";
             CB_AuthorVersion.Size = new System.Drawing.Size(136, 25);
             CB_AuthorVersion.TabIndex = 60;
             // 
             // CB_AuthorLang
             // 
-            CB_AuthorLang.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_AuthorLang.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_AuthorLang.FormattingEnabled = true;
             CB_AuthorLang.Location = new System.Drawing.Point(158, 24);
-            CB_AuthorLang.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_AuthorLang.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_AuthorLang.Name = "CB_AuthorLang";
             CB_AuthorLang.Size = new System.Drawing.Size(136, 25);
             CB_AuthorLang.TabIndex = 59;
@@ -495,26 +495,26 @@ namespace PKHeX.WinForms
             // L_MailType
             // 
             L_MailType.Location = new System.Drawing.Point(183, 344);
-            L_MailType.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_MailType.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_MailType.Name = "L_MailType";
             L_MailType.Size = new System.Drawing.Size(84, 23);
             L_MailType.TabIndex = 18;
             L_MailType.Text = "Mail Type:";
-            L_MailType.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_MailType.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_AppearPKM
             // 
             L_AppearPKM.Location = new System.Drawing.Point(168, 380);
-            L_AppearPKM.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_AppearPKM.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_AppearPKM.Name = "L_AppearPKM";
             L_AppearPKM.Size = new System.Drawing.Size(99, 23);
             L_AppearPKM.TabIndex = 19;
             L_AppearPKM.Text = "Appear PKM:";
-            L_AppearPKM.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_AppearPKM.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // GB_PKM
             // 
-            GB_PKM.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            GB_PKM.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             GB_PKM.Controls.Add(L_HeldItem6);
             GB_PKM.Controls.Add(NUD_MailID6);
             GB_PKM.Controls.Add(L_PKM6);
@@ -534,9 +534,9 @@ namespace PKHeX.WinForms
             GB_PKM.Controls.Add(NUD_MailID1);
             GB_PKM.Controls.Add(L_PKM1);
             GB_PKM.Location = new System.Drawing.Point(544, 18);
-            GB_PKM.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_PKM.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_PKM.Name = "GB_PKM";
-            GB_PKM.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_PKM.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_PKM.Size = new System.Drawing.Size(198, 302);
             GB_PKM.TabIndex = 20;
             GB_PKM.TabStop = false;
@@ -545,17 +545,17 @@ namespace PKHeX.WinForms
             // L_HeldItem6
             // 
             L_HeldItem6.Location = new System.Drawing.Point(10, 272);
-            L_HeldItem6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_HeldItem6.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_HeldItem6.Name = "L_HeldItem6";
             L_HeldItem6.Size = new System.Drawing.Size(117, 23);
             L_HeldItem6.TabIndex = 17;
             L_HeldItem6.Text = "(Mail)";
-            L_HeldItem6.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            L_HeldItem6.TextAlign = Majorsilence.Forms.ContentAlignment.TopRight;
             // 
             // NUD_MailID6
             // 
             NUD_MailID6.Location = new System.Drawing.Point(138, 252);
-            NUD_MailID6.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_MailID6.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_MailID6.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             NUD_MailID6.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             NUD_MailID6.Name = "NUD_MailID6";
@@ -567,27 +567,27 @@ namespace PKHeX.WinForms
             // L_PKM6
             // 
             L_PKM6.Location = new System.Drawing.Point(10, 250);
-            L_PKM6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PKM6.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PKM6.Name = "L_PKM6";
             L_PKM6.Size = new System.Drawing.Size(117, 23);
             L_PKM6.TabIndex = 15;
             L_PKM6.Text = "Bulbasaur:";
-            L_PKM6.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_PKM6.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_HeldItem5
             // 
             L_HeldItem5.Location = new System.Drawing.Point(10, 227);
-            L_HeldItem5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_HeldItem5.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_HeldItem5.Name = "L_HeldItem5";
             L_HeldItem5.Size = new System.Drawing.Size(117, 23);
             L_HeldItem5.TabIndex = 14;
             L_HeldItem5.Text = "(Mail)";
-            L_HeldItem5.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            L_HeldItem5.TextAlign = Majorsilence.Forms.ContentAlignment.TopRight;
             // 
             // NUD_MailID5
             // 
             NUD_MailID5.Location = new System.Drawing.Point(138, 207);
-            NUD_MailID5.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_MailID5.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_MailID5.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             NUD_MailID5.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             NUD_MailID5.Name = "NUD_MailID5";
@@ -599,27 +599,27 @@ namespace PKHeX.WinForms
             // L_PKM5
             // 
             L_PKM5.Location = new System.Drawing.Point(10, 205);
-            L_PKM5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PKM5.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PKM5.Name = "L_PKM5";
             L_PKM5.Size = new System.Drawing.Size(117, 23);
             L_PKM5.TabIndex = 12;
             L_PKM5.Text = "Bulbasaur:";
-            L_PKM5.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_PKM5.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_HeldItem4
             // 
             L_HeldItem4.Location = new System.Drawing.Point(10, 182);
-            L_HeldItem4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_HeldItem4.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_HeldItem4.Name = "L_HeldItem4";
             L_HeldItem4.Size = new System.Drawing.Size(117, 23);
             L_HeldItem4.TabIndex = 11;
             L_HeldItem4.Text = "(Mail)";
-            L_HeldItem4.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            L_HeldItem4.TextAlign = Majorsilence.Forms.ContentAlignment.TopRight;
             // 
             // NUD_MailID4
             // 
             NUD_MailID4.Location = new System.Drawing.Point(138, 162);
-            NUD_MailID4.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_MailID4.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_MailID4.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             NUD_MailID4.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             NUD_MailID4.Name = "NUD_MailID4";
@@ -631,27 +631,27 @@ namespace PKHeX.WinForms
             // L_PKM4
             // 
             L_PKM4.Location = new System.Drawing.Point(10, 160);
-            L_PKM4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PKM4.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PKM4.Name = "L_PKM4";
             L_PKM4.Size = new System.Drawing.Size(117, 23);
             L_PKM4.TabIndex = 9;
             L_PKM4.Text = "Bulbasaur:";
-            L_PKM4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_PKM4.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_HeldItem3
             // 
             L_HeldItem3.Location = new System.Drawing.Point(10, 137);
-            L_HeldItem3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_HeldItem3.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_HeldItem3.Name = "L_HeldItem3";
             L_HeldItem3.Size = new System.Drawing.Size(117, 23);
             L_HeldItem3.TabIndex = 8;
             L_HeldItem3.Text = "(Mail)";
-            L_HeldItem3.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            L_HeldItem3.TextAlign = Majorsilence.Forms.ContentAlignment.TopRight;
             // 
             // NUD_MailID3
             // 
             NUD_MailID3.Location = new System.Drawing.Point(138, 117);
-            NUD_MailID3.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_MailID3.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_MailID3.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             NUD_MailID3.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             NUD_MailID3.Name = "NUD_MailID3";
@@ -663,27 +663,27 @@ namespace PKHeX.WinForms
             // L_PKM3
             // 
             L_PKM3.Location = new System.Drawing.Point(10, 115);
-            L_PKM3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PKM3.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PKM3.Name = "L_PKM3";
             L_PKM3.Size = new System.Drawing.Size(117, 23);
             L_PKM3.TabIndex = 6;
             L_PKM3.Text = "Bulbasaur:";
-            L_PKM3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_PKM3.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_HeldItem2
             // 
             L_HeldItem2.Location = new System.Drawing.Point(10, 92);
-            L_HeldItem2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_HeldItem2.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_HeldItem2.Name = "L_HeldItem2";
             L_HeldItem2.Size = new System.Drawing.Size(117, 23);
             L_HeldItem2.TabIndex = 5;
             L_HeldItem2.Text = "(Mail)";
-            L_HeldItem2.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            L_HeldItem2.TextAlign = Majorsilence.Forms.ContentAlignment.TopRight;
             // 
             // NUD_MailID2
             // 
             NUD_MailID2.Location = new System.Drawing.Point(138, 72);
-            NUD_MailID2.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_MailID2.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_MailID2.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             NUD_MailID2.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             NUD_MailID2.Name = "NUD_MailID2";
@@ -695,27 +695,27 @@ namespace PKHeX.WinForms
             // L_PKM2
             // 
             L_PKM2.Location = new System.Drawing.Point(10, 70);
-            L_PKM2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PKM2.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PKM2.Name = "L_PKM2";
             L_PKM2.Size = new System.Drawing.Size(117, 23);
             L_PKM2.TabIndex = 3;
             L_PKM2.Text = "Bulbasaur:";
-            L_PKM2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_PKM2.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_HeldItem1
             // 
             L_HeldItem1.Location = new System.Drawing.Point(10, 47);
-            L_HeldItem1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_HeldItem1.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_HeldItem1.Name = "L_HeldItem1";
             L_HeldItem1.Size = new System.Drawing.Size(117, 23);
             L_HeldItem1.TabIndex = 2;
             L_HeldItem1.Text = "(Mail)";
-            L_HeldItem1.TextAlign = System.Drawing.ContentAlignment.TopRight;
+            L_HeldItem1.TextAlign = Majorsilence.Forms.ContentAlignment.TopRight;
             // 
             // NUD_MailID1
             // 
             NUD_MailID1.Location = new System.Drawing.Point(138, 27);
-            NUD_MailID1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_MailID1.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_MailID1.Maximum = new decimal(new int[] { 5, 0, 0, 0 });
             NUD_MailID1.Minimum = new decimal(new int[] { 1, 0, 0, int.MinValue });
             NUD_MailID1.Name = "NUD_MailID1";
@@ -727,49 +727,49 @@ namespace PKHeX.WinForms
             // L_PKM1
             // 
             L_PKM1.Location = new System.Drawing.Point(10, 25);
-            L_PKM1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PKM1.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PKM1.Name = "L_PKM1";
             L_PKM1.Size = new System.Drawing.Size(117, 23);
             L_PKM1.TabIndex = 0;
             L_PKM1.Text = "Bulbasaur:";
-            L_PKM1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_PKM1.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_PartyHeld
             // 
             L_PartyHeld.Location = new System.Drawing.Point(18, 15);
-            L_PartyHeld.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PartyHeld.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PartyHeld.Name = "L_PartyHeld";
             L_PartyHeld.Size = new System.Drawing.Size(117, 23);
             L_PartyHeld.TabIndex = 21;
             L_PartyHeld.Text = "MailBox (Party)";
-            L_PartyHeld.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            L_PartyHeld.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // L_PCBOX
             // 
             L_PCBOX.Location = new System.Drawing.Point(18, 163);
-            L_PCBOX.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PCBOX.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PCBOX.Name = "L_PCBOX";
             L_PCBOX.Size = new System.Drawing.Size(103, 23);
             L_PCBOX.TabIndex = 22;
             L_PCBOX.Text = "MailBox (PC)";
-            L_PCBOX.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            L_PCBOX.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // CB_AppearPKM2
             // 
-            CB_AppearPKM2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_AppearPKM2.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_AppearPKM2.FormattingEnabled = true;
             CB_AppearPKM2.Location = new System.Drawing.Point(410, 380);
-            CB_AppearPKM2.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_AppearPKM2.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_AppearPKM2.Name = "CB_AppearPKM2";
             CB_AppearPKM2.Size = new System.Drawing.Size(124, 25);
             CB_AppearPKM2.TabIndex = 23;
             // 
             // CB_AppearPKM3
             // 
-            CB_AppearPKM3.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_AppearPKM3.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_AppearPKM3.FormattingEnabled = true;
             CB_AppearPKM3.Location = new System.Drawing.Point(541, 380);
-            CB_AppearPKM3.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            CB_AppearPKM3.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             CB_AppearPKM3.Name = "CB_AppearPKM3";
             CB_AppearPKM3.Size = new System.Drawing.Size(124, 25);
             CB_AppearPKM3.TabIndex = 24;
@@ -777,17 +777,17 @@ namespace PKHeX.WinForms
             // L_MiscValue
             // 
             L_MiscValue.Location = new System.Drawing.Point(214, 380);
-            L_MiscValue.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_MiscValue.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_MiscValue.Name = "L_MiscValue";
             L_MiscValue.Size = new System.Drawing.Size(54, 23);
             L_MiscValue.TabIndex = 25;
             L_MiscValue.Text = "Misc:";
-            L_MiscValue.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_MiscValue.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_Misc1
             // 
             NUD_Misc1.Location = new System.Drawing.Point(274, 381);
-            NUD_Misc1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Misc1.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Misc1.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Misc1.Name = "NUD_Misc1";
             NUD_Misc1.Size = new System.Drawing.Size(63, 25);
@@ -797,7 +797,7 @@ namespace PKHeX.WinForms
             // NUD_Misc2
             // 
             NUD_Misc2.Location = new System.Drawing.Point(348, 381);
-            NUD_Misc2.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Misc2.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Misc2.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Misc2.Name = "NUD_Misc2";
             NUD_Misc2.Size = new System.Drawing.Size(63, 25);
@@ -807,7 +807,7 @@ namespace PKHeX.WinForms
             // NUD_Misc3
             // 
             NUD_Misc3.Location = new System.Drawing.Point(421, 381);
-            NUD_Misc3.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            NUD_Misc3.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             NUD_Misc3.Maximum = new decimal(new int[] { 65535, 0, 0, 0 });
             NUD_Misc3.Name = "NUD_Misc3";
             NUD_Misc3.Size = new System.Drawing.Size(63, 25);
@@ -817,7 +817,7 @@ namespace PKHeX.WinForms
             // B_PartyUp
             // 
             B_PartyUp.Location = new System.Drawing.Point(160, 45);
-            B_PartyUp.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_PartyUp.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_PartyUp.Name = "B_PartyUp";
             B_PartyUp.Size = new System.Drawing.Size(22, 28);
             B_PartyUp.TabIndex = 29;
@@ -829,7 +829,7 @@ namespace PKHeX.WinForms
             // B_PartyDown
             // 
             B_PartyDown.Location = new System.Drawing.Point(160, 80);
-            B_PartyDown.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_PartyDown.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_PartyDown.Name = "B_PartyDown";
             B_PartyDown.Size = new System.Drawing.Size(22, 28);
             B_PartyDown.TabIndex = 30;
@@ -841,7 +841,7 @@ namespace PKHeX.WinForms
             // B_BoxDown
             // 
             B_BoxDown.Location = new System.Drawing.Point(160, 227);
-            B_BoxDown.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_BoxDown.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_BoxDown.Name = "B_BoxDown";
             B_BoxDown.Size = new System.Drawing.Size(22, 28);
             B_BoxDown.TabIndex = 32;
@@ -853,7 +853,7 @@ namespace PKHeX.WinForms
             // B_BoxUp
             // 
             B_BoxUp.Location = new System.Drawing.Point(160, 193);
-            B_BoxUp.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_BoxUp.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_BoxUp.Name = "B_BoxUp";
             B_BoxUp.Size = new System.Drawing.Size(22, 28);
             B_BoxUp.TabIndex = 31;
@@ -865,7 +865,7 @@ namespace PKHeX.WinForms
             // GT_AuthorGender
             // 
             GT_AuthorGender.AllowClick = true;
-            GT_AuthorGender.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            GT_AuthorGender.BackgroundImageLayout = Majorsilence.Forms.ImageLayout.Center;
             GT_AuthorGender.Gender = 255;
             GT_AuthorGender.Location = new System.Drawing.Point(113, 24);
             GT_AuthorGender.Name = "GT_AuthorGender";
@@ -874,7 +874,7 @@ namespace PKHeX.WinForms
             // 
             // SAV_MailBox
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(760, 511);
             Controls.Add(B_BoxDown);
             Controls.Add(B_BoxUp);
@@ -904,9 +904,9 @@ namespace PKHeX.WinForms
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             Name = "SAV_MailBox";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "MailBox Editor";
             ((System.ComponentModel.ISupportInitialize)NUD_AuthorTID).EndInit();
             ((System.ComponentModel.ISupportInitialize)NUD_AuthorSID).EndInit();
@@ -944,72 +944,72 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.ListBox LB_PartyHeld;
-        private System.Windows.Forms.ListBox LB_PCBOX;
-        private System.Windows.Forms.Button B_Delete;
-        private System.Windows.Forms.Label L_BoxSize;
-        private System.Windows.Forms.TextBox TB_MessageBody21;
-        private System.Windows.Forms.TextBox TB_MessageBody22;
-        private System.Windows.Forms.TextBox TB_AuthorName;
-        private System.Windows.Forms.NumericUpDown NUD_AuthorTID;
-        private System.Windows.Forms.ComboBox CB_AppearPKM1;
-        private System.Windows.Forms.ComboBox CB_MailType;
-        private System.Windows.Forms.NumericUpDown NUD_AuthorSID;
-        private System.Windows.Forms.NumericUpDown NUD_BoxSize;
-        private System.Windows.Forms.GroupBox GB_MessageTB;
-        private System.Windows.Forms.GroupBox GB_MessageNUD;
-        private System.Windows.Forms.NumericUpDown NUD_Message22;
-        private System.Windows.Forms.NumericUpDown NUD_Message21;
-        private System.Windows.Forms.NumericUpDown NUD_Message20;
-        private System.Windows.Forms.NumericUpDown NUD_Message12;
-        private System.Windows.Forms.NumericUpDown NUD_Message11;
-        private System.Windows.Forms.NumericUpDown NUD_Message10;
-        private System.Windows.Forms.NumericUpDown NUD_Message02;
-        private System.Windows.Forms.NumericUpDown NUD_Message01;
-        private System.Windows.Forms.NumericUpDown NUD_Message00;
-        private System.Windows.Forms.GroupBox GB_Author;
-        private System.Windows.Forms.Label L_MailType;
-        private System.Windows.Forms.Label L_AppearPKM;
-        private System.Windows.Forms.GroupBox GB_PKM;
-        private System.Windows.Forms.NumericUpDown NUD_MailID1;
-        private System.Windows.Forms.Label L_PKM1;
-        private System.Windows.Forms.Label L_PartyHeld;
-        private System.Windows.Forms.Label L_PCBOX;
-        private System.Windows.Forms.Label L_HeldItem6;
-        private System.Windows.Forms.NumericUpDown NUD_MailID6;
-        private System.Windows.Forms.Label L_PKM6;
-        private System.Windows.Forms.Label L_HeldItem5;
-        private System.Windows.Forms.NumericUpDown NUD_MailID5;
-        private System.Windows.Forms.Label L_PKM5;
-        private System.Windows.Forms.Label L_HeldItem4;
-        private System.Windows.Forms.NumericUpDown NUD_MailID4;
-        private System.Windows.Forms.Label L_PKM4;
-        private System.Windows.Forms.Label L_HeldItem3;
-        private System.Windows.Forms.NumericUpDown NUD_MailID3;
-        private System.Windows.Forms.Label L_PKM3;
-        private System.Windows.Forms.Label L_HeldItem2;
-        private System.Windows.Forms.NumericUpDown NUD_MailID2;
-        private System.Windows.Forms.Label L_PKM2;
-        private System.Windows.Forms.Label L_HeldItem1;
-        private System.Windows.Forms.ComboBox CB_AppearPKM2;
-        private System.Windows.Forms.ComboBox CB_AppearPKM3;
-        private System.Windows.Forms.NumericUpDown NUD_Message03;
-        private System.Windows.Forms.NumericUpDown NUD_Message13;
-        private System.Windows.Forms.NumericUpDown NUD_Message23;
-        private System.Windows.Forms.ComboBox CB_AuthorVersion;
-        private System.Windows.Forms.ComboBox CB_AuthorLang;
-        private System.Windows.Forms.NumericUpDown NUD_MessageEnding;
-        private System.Windows.Forms.Label L_MiscValue;
-        private System.Windows.Forms.NumericUpDown NUD_Misc1;
-        private System.Windows.Forms.NumericUpDown NUD_Misc2;
-        private System.Windows.Forms.NumericUpDown NUD_Misc3;
-        private System.Windows.Forms.Button B_PartyUp;
-        private System.Windows.Forms.Button B_PartyDown;
-        private System.Windows.Forms.Button B_BoxDown;
-        private System.Windows.Forms.Button B_BoxUp;
-        private System.Windows.Forms.CheckBox CHK_UserEntered;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.ListBox LB_PartyHeld;
+        private Majorsilence.Forms.ListBox LB_PCBOX;
+        private Majorsilence.Forms.Button B_Delete;
+        private Majorsilence.Forms.Label L_BoxSize;
+        private Majorsilence.Forms.TextBox TB_MessageBody21;
+        private Majorsilence.Forms.TextBox TB_MessageBody22;
+        private Majorsilence.Forms.TextBox TB_AuthorName;
+        private Majorsilence.Forms.NumericUpDown NUD_AuthorTID;
+        private Majorsilence.Forms.ComboBox CB_AppearPKM1;
+        private Majorsilence.Forms.ComboBox CB_MailType;
+        private Majorsilence.Forms.NumericUpDown NUD_AuthorSID;
+        private Majorsilence.Forms.NumericUpDown NUD_BoxSize;
+        private Majorsilence.Forms.GroupBox GB_MessageTB;
+        private Majorsilence.Forms.GroupBox GB_MessageNUD;
+        private Majorsilence.Forms.NumericUpDown NUD_Message22;
+        private Majorsilence.Forms.NumericUpDown NUD_Message21;
+        private Majorsilence.Forms.NumericUpDown NUD_Message20;
+        private Majorsilence.Forms.NumericUpDown NUD_Message12;
+        private Majorsilence.Forms.NumericUpDown NUD_Message11;
+        private Majorsilence.Forms.NumericUpDown NUD_Message10;
+        private Majorsilence.Forms.NumericUpDown NUD_Message02;
+        private Majorsilence.Forms.NumericUpDown NUD_Message01;
+        private Majorsilence.Forms.NumericUpDown NUD_Message00;
+        private Majorsilence.Forms.GroupBox GB_Author;
+        private Majorsilence.Forms.Label L_MailType;
+        private Majorsilence.Forms.Label L_AppearPKM;
+        private Majorsilence.Forms.GroupBox GB_PKM;
+        private Majorsilence.Forms.NumericUpDown NUD_MailID1;
+        private Majorsilence.Forms.Label L_PKM1;
+        private Majorsilence.Forms.Label L_PartyHeld;
+        private Majorsilence.Forms.Label L_PCBOX;
+        private Majorsilence.Forms.Label L_HeldItem6;
+        private Majorsilence.Forms.NumericUpDown NUD_MailID6;
+        private Majorsilence.Forms.Label L_PKM6;
+        private Majorsilence.Forms.Label L_HeldItem5;
+        private Majorsilence.Forms.NumericUpDown NUD_MailID5;
+        private Majorsilence.Forms.Label L_PKM5;
+        private Majorsilence.Forms.Label L_HeldItem4;
+        private Majorsilence.Forms.NumericUpDown NUD_MailID4;
+        private Majorsilence.Forms.Label L_PKM4;
+        private Majorsilence.Forms.Label L_HeldItem3;
+        private Majorsilence.Forms.NumericUpDown NUD_MailID3;
+        private Majorsilence.Forms.Label L_PKM3;
+        private Majorsilence.Forms.Label L_HeldItem2;
+        private Majorsilence.Forms.NumericUpDown NUD_MailID2;
+        private Majorsilence.Forms.Label L_PKM2;
+        private Majorsilence.Forms.Label L_HeldItem1;
+        private Majorsilence.Forms.ComboBox CB_AppearPKM2;
+        private Majorsilence.Forms.ComboBox CB_AppearPKM3;
+        private Majorsilence.Forms.NumericUpDown NUD_Message03;
+        private Majorsilence.Forms.NumericUpDown NUD_Message13;
+        private Majorsilence.Forms.NumericUpDown NUD_Message23;
+        private Majorsilence.Forms.ComboBox CB_AuthorVersion;
+        private Majorsilence.Forms.ComboBox CB_AuthorLang;
+        private Majorsilence.Forms.NumericUpDown NUD_MessageEnding;
+        private Majorsilence.Forms.Label L_MiscValue;
+        private Majorsilence.Forms.NumericUpDown NUD_Misc1;
+        private Majorsilence.Forms.NumericUpDown NUD_Misc2;
+        private Majorsilence.Forms.NumericUpDown NUD_Misc3;
+        private Majorsilence.Forms.Button B_PartyUp;
+        private Majorsilence.Forms.Button B_PartyDown;
+        private Majorsilence.Forms.Button B_BoxDown;
+        private Majorsilence.Forms.Button B_BoxUp;
+        private Majorsilence.Forms.CheckBox CHK_UserEntered;
         private Controls.GenderToggle GT_AuthorGender;
     }
 }

@@ -1,6 +1,6 @@
 using System.Collections.Generic;
-using System.Drawing;
-using System.Windows.Forms;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.WinForms.Properties;
 

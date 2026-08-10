@@ -28,17 +28,17 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Cancel = new System.Windows.Forms.Button();
-            B_Save = new System.Windows.Forms.Button();
-            L_EventFlagWarn = new System.Windows.Forms.Label();
-            GB_Research = new System.Windows.Forms.TabPage();
-            splitContainer1 = new System.Windows.Forms.SplitContainer();
-            B_LoadOld = new System.Windows.Forms.Button();
-            TB_NewSAV = new System.Windows.Forms.TextBox();
-            B_LoadNew = new System.Windows.Forms.Button();
-            TB_OldSAV = new System.Windows.Forms.TextBox();
-            RTB_Diff = new System.Windows.Forms.RichTextBox();
-            TC_Features = new System.Windows.Forms.TabControl();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
+            L_EventFlagWarn = new Majorsilence.Forms.Label();
+            GB_Research = new Majorsilence.Forms.TabPage();
+            splitContainer1 = new Majorsilence.Forms.SplitContainer();
+            B_LoadOld = new Majorsilence.Forms.Button();
+            TB_NewSAV = new Majorsilence.Forms.TextBox();
+            B_LoadNew = new Majorsilence.Forms.Button();
+            TB_OldSAV = new Majorsilence.Forms.TextBox();
+            RTB_Diff = new Majorsilence.Forms.RichTextBox();
+            TC_Features = new Majorsilence.Forms.TabControl();
             GB_Research.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
             splitContainer1.Panel1.SuspendLayout();
@@ -49,9 +49,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(507, 401);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 2;
@@ -61,9 +61,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(603, 401);
-            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 9;
@@ -73,23 +73,23 @@ namespace PKHeX.WinForms
             // 
             // L_EventFlagWarn
             // 
-            L_EventFlagWarn.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            L_EventFlagWarn.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             L_EventFlagWarn.ForeColor = System.Drawing.Color.Red;
             L_EventFlagWarn.Location = new System.Drawing.Point(13, 396);
-            L_EventFlagWarn.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_EventFlagWarn.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_EventFlagWarn.Name = "L_EventFlagWarn";
             L_EventFlagWarn.Size = new System.Drawing.Size(306, 36);
             L_EventFlagWarn.TabIndex = 41;
             L_EventFlagWarn.Text = "Altering Event Flags may impact other story events. Save file backups are recommended.";
-            L_EventFlagWarn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            L_EventFlagWarn.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // GB_Research
             // 
             GB_Research.Controls.Add(splitContainer1);
             GB_Research.Location = new System.Drawing.Point(4, 26);
-            GB_Research.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_Research.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_Research.Name = "GB_Research";
-            GB_Research.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            GB_Research.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             GB_Research.Size = new System.Drawing.Size(678, 351);
             GB_Research.TabIndex = 2;
             GB_Research.Text = "Research";
@@ -97,10 +97,10 @@ namespace PKHeX.WinForms
             // 
             // splitContainer1
             // 
-            splitContainer1.Dock = System.Windows.Forms.DockStyle.Fill;
+            splitContainer1.Dock = Majorsilence.Forms.DockStyle.Fill;
             splitContainer1.Location = new System.Drawing.Point(4, 3);
             splitContainer1.Name = "splitContainer1";
-            splitContainer1.Orientation = System.Windows.Forms.Orientation.Horizontal;
+            splitContainer1.Orientation = Majorsilence.Forms.Orientation.Horizontal;
             // 
             // splitContainer1.Panel1
             // 
@@ -119,7 +119,7 @@ namespace PKHeX.WinForms
             // B_LoadOld
             // 
             B_LoadOld.Location = new System.Drawing.Point(4, 3);
-            B_LoadOld.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_LoadOld.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_LoadOld.Name = "B_LoadOld";
             B_LoadOld.Size = new System.Drawing.Size(88, 27);
             B_LoadOld.TabIndex = 0;
@@ -129,9 +129,9 @@ namespace PKHeX.WinForms
             // 
             // TB_NewSAV
             // 
-            TB_NewSAV.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            TB_NewSAV.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             TB_NewSAV.Location = new System.Drawing.Point(98, 35);
-            TB_NewSAV.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            TB_NewSAV.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             TB_NewSAV.Name = "TB_NewSAV";
             TB_NewSAV.ReadOnly = true;
             TB_NewSAV.Size = new System.Drawing.Size(567, 25);
@@ -140,7 +140,7 @@ namespace PKHeX.WinForms
             // B_LoadNew
             // 
             B_LoadNew.Location = new System.Drawing.Point(4, 33);
-            B_LoadNew.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_LoadNew.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_LoadNew.Name = "B_LoadNew";
             B_LoadNew.Size = new System.Drawing.Size(88, 27);
             B_LoadNew.TabIndex = 1;
@@ -150,9 +150,9 @@ namespace PKHeX.WinForms
             // 
             // TB_OldSAV
             // 
-            TB_OldSAV.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            TB_OldSAV.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             TB_OldSAV.Location = new System.Drawing.Point(98, 5);
-            TB_OldSAV.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            TB_OldSAV.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             TB_OldSAV.Name = "TB_OldSAV";
             TB_OldSAV.ReadOnly = true;
             TB_OldSAV.Size = new System.Drawing.Size(567, 25);
@@ -160,9 +160,9 @@ namespace PKHeX.WinForms
             // 
             // RTB_Diff
             // 
-            RTB_Diff.Dock = System.Windows.Forms.DockStyle.Fill;
+            RTB_Diff.Dock = Majorsilence.Forms.DockStyle.Fill;
             RTB_Diff.Location = new System.Drawing.Point(0, 0);
-            RTB_Diff.Margin = new System.Windows.Forms.Padding(0);
+            RTB_Diff.Margin = new Majorsilence.Forms.Padding(0);
             RTB_Diff.Name = "RTB_Diff";
             RTB_Diff.ReadOnly = true;
             RTB_Diff.Size = new System.Drawing.Size(670, 281);
@@ -172,10 +172,10 @@ namespace PKHeX.WinForms
             // TC_Features
             // 
             TC_Features.AllowDrop = true;
-            TC_Features.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            TC_Features.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             TC_Features.Controls.Add(GB_Research);
             TC_Features.Location = new System.Drawing.Point(9, 9);
-            TC_Features.Margin = new System.Windows.Forms.Padding(0);
+            TC_Features.Margin = new Majorsilence.Forms.Padding(0);
             TC_Features.Name = "TC_Features";
             TC_Features.Padding = new System.Drawing.Point(0, 0);
             TC_Features.SelectedIndex = 0;
@@ -185,19 +185,19 @@ namespace PKHeX.WinForms
             // SAV_FlagWork9a
             // 
             AllowDrop = true;
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(704, 441);
             Controls.Add(TC_Features);
             Controls.Add(L_EventFlagWarn);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             MinimumSize = new System.Drawing.Size(640, 480);
             Name = "SAV_FlagWork9a";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Event Flag Editor";
             GB_Research.ResumeLayout(false);
             splitContainer1.Panel1.ResumeLayout(false);
@@ -210,16 +210,16 @@ namespace PKHeX.WinForms
         }
 
         #endregion
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.Label L_EventFlagWarn;
-        private System.Windows.Forms.TabPage GB_Research;
-        private System.Windows.Forms.RichTextBox RTB_Diff;
-        private System.Windows.Forms.TextBox TB_NewSAV;
-        private System.Windows.Forms.TextBox TB_OldSAV;
-        private System.Windows.Forms.Button B_LoadNew;
-        private System.Windows.Forms.Button B_LoadOld;
-        private System.Windows.Forms.TabControl TC_Features;
-        private System.Windows.Forms.SplitContainer splitContainer1;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.Label L_EventFlagWarn;
+        private Majorsilence.Forms.TabPage GB_Research;
+        private Majorsilence.Forms.RichTextBox RTB_Diff;
+        private Majorsilence.Forms.TextBox TB_NewSAV;
+        private Majorsilence.Forms.TextBox TB_OldSAV;
+        private Majorsilence.Forms.Button B_LoadNew;
+        private Majorsilence.Forms.Button B_LoadOld;
+        private Majorsilence.Forms.TabControl TC_Features;
+        private Majorsilence.Forms.SplitContainer splitContainer1;
     }
 }

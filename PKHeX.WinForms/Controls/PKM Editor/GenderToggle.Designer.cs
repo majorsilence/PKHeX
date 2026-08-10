@@ -32,12 +32,12 @@ namespace PKHeX.WinForms.Controls
             // 
             // GenderToggle
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
-            BackgroundImageLayout = System.Windows.Forms.ImageLayout.Center;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            BackgroundImageLayout = Majorsilence.Forms.ImageLayout.Center;
             Name = "GenderToggle";
             Size = new System.Drawing.Size(18, 18);
             Click += new System.EventHandler(GenderToggle_Click);
-            KeyDown += new System.Windows.Forms.KeyEventHandler(GenderToggle_KeyDown);
+            KeyDown += new Majorsilence.Forms.KeyEventHandler(GenderToggle_KeyDown);
             ResumeLayout(false);
 
         }

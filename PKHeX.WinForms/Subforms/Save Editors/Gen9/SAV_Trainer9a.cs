@@ -2,9 +2,10 @@ using PKHeX.Core;
 using PKHeX.Drawing;
 using System;
 using System.Drawing;
-using System.Drawing.Imaging;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Imaging;
 using System.Linq;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using static PKHeX.Core.SaveBlockAccessor9ZA;
 
 namespace PKHeX.WinForms;

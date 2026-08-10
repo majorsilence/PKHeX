@@ -1,7 +1,8 @@
 using System;
 using System.Drawing;
-using System.Drawing.Drawing2D;
-using System.Windows.Forms;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Drawing2D;
+using Majorsilence.Forms;
 using PKHeX.Core;
 
 namespace PKHeX.WinForms;
@@ -49,7 +50,7 @@ public partial class DonutFlavorProfile9a : UserControl
 
         var g = e.Graphics;
         g.SmoothingMode = SmoothingMode.AntiAlias;
-        g.TextRenderingHint = System.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
+        g.TextRenderingHint = Majorsilence.Forms.Drawing.Text.TextRenderingHint.ClearTypeGridFit;
 
         // Calculate pentagon area - centered in the control
         var center = Size / 2;

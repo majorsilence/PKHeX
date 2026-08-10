@@ -1,6 +1,7 @@
-using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using PKHeX.Core;
 using QRCoder;
+using SystemColors = Majorsilence.Forms.SystemColors;
 
 namespace PKHeX.Drawing.Misc;
 
@@ -43,7 +44,18 @@ public static class QREncode
     private static Bitmap GenerateQRCode(string msg, int ppm = 4)
     {
         using var data = QRCodeGenerator.GenerateQrCode(msg, QRCodeGenerator.ECCLevel.Q);
-        using var code = new QRCode(data);
-        return code.GetGraphic(ppm, darkColor: SystemColors.ControlText, lightColor: SystemColors.ControlLightLight, drawQuietZones: true);
+
+        // QRCoder's QRCode renderer returns a System.Drawing.Bitmap and is Windows-only, so it cannot
+        // be used here at all -- not merely a type mismatch with the fork's Bitmap. PngByteQRCode is
+        // the portable renderer in the same package: it produces PNG bytes with no GDI+ involved.
+        var png = new PngByteQRCode(data).GetGraphic(ppm,
+            darkColorRgba: ToRgba(SystemColors.ControlText),
+            lightColorRgba: ToRgba(SystemColors.ControlLightLight),
+            drawQuietZones: true);
+
+        using var stream = new System.IO.MemoryStream(png);
+        return new Bitmap(stream);
     }
+
+    private static byte[] ToRgba(System.Drawing.Color c) => [c.R, c.G, c.B, c.A];
 }

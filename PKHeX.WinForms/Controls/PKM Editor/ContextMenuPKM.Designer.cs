@@ -29,16 +29,16 @@ namespace PKHeX.WinForms.Controls
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            mnuL = new System.Windows.Forms.ContextMenuStrip(components);
-            mnuLLegality = new System.Windows.Forms.ToolStripMenuItem();
-            mnuLQR = new System.Windows.Forms.ToolStripMenuItem();
-            mnuLSave = new System.Windows.Forms.ToolStripMenuItem();
+            mnuL = new Majorsilence.Forms.ContextMenuStrip(components);
+            mnuLLegality = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuLQR = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuLSave = new Majorsilence.Forms.ToolStripMenuItem();
             mnuL.SuspendLayout();
             SuspendLayout();
             // 
             // mnuL
             // 
-            mnuL.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            mnuL.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             mnuLLegality,
             mnuLQR,
             mnuLSave});
@@ -71,7 +71,7 @@ namespace PKHeX.WinForms.Controls
             // 
             // ContextMenuPKM
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             Name = "ContextMenuPKM";
             mnuL.ResumeLayout(false);
             ResumeLayout(false);
@@ -80,9 +80,9 @@ namespace PKHeX.WinForms.Controls
 
         #endregion
 
-        public System.Windows.Forms.ContextMenuStrip mnuL;
-        private System.Windows.Forms.ToolStripMenuItem mnuLLegality;
-        private System.Windows.Forms.ToolStripMenuItem mnuLQR;
-        private System.Windows.Forms.ToolStripMenuItem mnuLSave;
+        public Majorsilence.Forms.ContextMenuStrip mnuL;
+        private Majorsilence.Forms.ToolStripMenuItem mnuLLegality;
+        private Majorsilence.Forms.ToolStripMenuItem mnuLQR;
+        private Majorsilence.Forms.ToolStripMenuItem mnuLSave;
     }
 }

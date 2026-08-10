@@ -4,7 +4,7 @@ using System;
 using System.Buffers;
 using System.ComponentModel;
 using System.Drawing;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 namespace PKHeX.WinForms;
 

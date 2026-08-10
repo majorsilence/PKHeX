@@ -1,4 +1,4 @@
-using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using PKHeX.Core;
 using PKHeX.Drawing.Misc.Properties;
 using static PKHeX.Core.GameVersion;

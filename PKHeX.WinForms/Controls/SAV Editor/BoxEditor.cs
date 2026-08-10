@@ -2,7 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.Core.Searching;
 using PKHeX.Drawing.Misc;

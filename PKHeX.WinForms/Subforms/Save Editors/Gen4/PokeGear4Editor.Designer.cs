@@ -1,4 +1,4 @@
-﻿namespace PKHeX.WinForms
+namespace PKHeX.WinForms
 {
     partial class PokeGear4Editor
     {
@@ -28,16 +28,16 @@
         /// </summary>
         private void InitializeComponent()
         {
-            B_DeleteAll = new System.Windows.Forms.Button();
-            B_GiveAll = new System.Windows.Forms.Button();
-            PG_Rolodex = new System.Windows.Forms.PropertyGrid();
-            B_GiveAllNoTrainers = new System.Windows.Forms.Button();
+            B_DeleteAll = new Majorsilence.Forms.Button();
+            B_GiveAll = new Majorsilence.Forms.Button();
+            PG_Rolodex = new Majorsilence.Forms.PropertyGrid();
+            B_GiveAllNoTrainers = new Majorsilence.Forms.Button();
             SuspendLayout();
             // 
             // B_DeleteAll
             // 
             B_DeleteAll.Location = new System.Drawing.Point(4, 40);
-            B_DeleteAll.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_DeleteAll.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_DeleteAll.Name = "B_DeleteAll";
             B_DeleteAll.Size = new System.Drawing.Size(96, 30);
             B_DeleteAll.TabIndex = 11;
@@ -48,7 +48,7 @@
             // B_GiveAll
             // 
             B_GiveAll.Location = new System.Drawing.Point(4, 3);
-            B_GiveAll.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_GiveAll.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_GiveAll.Name = "B_GiveAll";
             B_GiveAll.Size = new System.Drawing.Size(96, 30);
             B_GiveAll.TabIndex = 10;
@@ -58,12 +58,12 @@
             // 
             // PG_Rolodex
             // 
-            PG_Rolodex.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            PG_Rolodex.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             PG_Rolodex.HelpVisible = false;
             PG_Rolodex.Location = new System.Drawing.Point(106, 2);
-            PG_Rolodex.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            PG_Rolodex.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             PG_Rolodex.Name = "PG_Rolodex";
-            PG_Rolodex.PropertySort = System.Windows.Forms.PropertySort.Categorized;
+            PG_Rolodex.PropertySort = Majorsilence.Forms.PropertySort.Categorized;
             PG_Rolodex.Size = new System.Drawing.Size(299, 262);
             PG_Rolodex.TabIndex = 9;
             PG_Rolodex.ToolbarVisible = false;
@@ -72,7 +72,7 @@
             // B_GiveAllNoTrainers
             // 
             B_GiveAllNoTrainers.Location = new System.Drawing.Point(4, 77);
-            B_GiveAllNoTrainers.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_GiveAllNoTrainers.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_GiveAllNoTrainers.Name = "B_GiveAllNoTrainers";
             B_GiveAllNoTrainers.Size = new System.Drawing.Size(96, 61);
             B_GiveAllNoTrainers.TabIndex = 12;
@@ -82,21 +82,21 @@
             // 
             // PokeGear4Editor
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             Controls.Add(B_GiveAllNoTrainers);
             Controls.Add(B_DeleteAll);
             Controls.Add(B_GiveAll);
             Controls.Add(PG_Rolodex);
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             Name = "PokeGear4Editor";
             Size = new System.Drawing.Size(405, 268);
             ResumeLayout(false);
         }
 
         #endregion
-        private System.Windows.Forms.Button B_DeleteAll;
-        private System.Windows.Forms.Button B_GiveAll;
-        private System.Windows.Forms.PropertyGrid PG_Rolodex;
-        private System.Windows.Forms.Button B_GiveAllNoTrainers;
+        private Majorsilence.Forms.Button B_DeleteAll;
+        private Majorsilence.Forms.Button B_GiveAll;
+        private Majorsilence.Forms.PropertyGrid PG_Rolodex;
+        private Majorsilence.Forms.Button B_GiveAllNoTrainers;
     }
 }

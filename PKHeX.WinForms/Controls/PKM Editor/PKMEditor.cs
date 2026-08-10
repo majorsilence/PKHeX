@@ -6,9 +6,12 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
+using SystemBrushes = Majorsilence.Forms.SystemBrushes;
+using SystemColors = Majorsilence.Forms.SystemColors;
+using Majorsilence.Forms.Drawing;
 using System.Linq;
 using System.Text;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using static PKHeX.Core.MessageStrings;
 
 namespace PKHeX.WinForms.Controls;

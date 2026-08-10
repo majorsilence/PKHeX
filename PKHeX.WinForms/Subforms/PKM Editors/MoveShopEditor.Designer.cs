@@ -31,20 +31,20 @@ namespace PKHeX.WinForms
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            B_Save = new System.Windows.Forms.Button();
-            B_Cancel = new System.Windows.Forms.Button();
-            B_None = new System.Windows.Forms.Button();
-            B_All = new System.Windows.Forms.Button();
-            tipName = new System.Windows.Forms.ToolTip(components);
+            B_Save = new Majorsilence.Forms.Button();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_None = new Majorsilence.Forms.Button();
+            B_All = new Majorsilence.Forms.Button();
+            tipName = new Majorsilence.Forms.ToolTip(components);
             dgv = new DoubleBufferedDataGridView();
             ((System.ComponentModel.ISupportInitialize)dgv).BeginInit();
             SuspendLayout();
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             B_Save.Location = new System.Drawing.Point(350, 346);
-            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(105, 27);
             B_Save.TabIndex = 1;
@@ -54,9 +54,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             B_Cancel.Location = new System.Drawing.Point(238, 346);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(105, 27);
             B_Cancel.TabIndex = 2;
@@ -66,9 +66,9 @@ namespace PKHeX.WinForms
             // 
             // B_None
             // 
-            B_None.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            B_None.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             B_None.Location = new System.Drawing.Point(126, 346);
-            B_None.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_None.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_None.Name = "B_None";
             B_None.Size = new System.Drawing.Size(105, 27);
             B_None.TabIndex = 5;
@@ -78,9 +78,9 @@ namespace PKHeX.WinForms
             // 
             // B_All
             // 
-            B_All.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            B_All.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             B_All.Location = new System.Drawing.Point(14, 346);
-            B_All.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_All.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_All.Name = "B_All";
             B_All.Size = new System.Drawing.Size(105, 27);
             B_All.TabIndex = 4;
@@ -94,17 +94,17 @@ namespace PKHeX.WinForms
             dgv.AllowUserToDeleteRows = false;
             dgv.AllowUserToResizeColumns = false;
             dgv.AllowUserToResizeRows = false;
-            dgv.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            dgv.BackgroundColor = System.Drawing.SystemColors.ControlLightLight;
-            dgv.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            dgv.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgv.EditMode = System.Windows.Forms.DataGridViewEditMode.EditOnEnter;
+            dgv.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            dgv.BackgroundColor = Majorsilence.Forms.SystemColors.ControlLightLight;
+            dgv.ColumnHeadersBorderStyle = Majorsilence.Forms.DataGridViewHeaderBorderStyle.Single;
+            dgv.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgv.EditMode = Majorsilence.Forms.DataGridViewEditMode.EditOnEnter;
             dgv.Location = new System.Drawing.Point(14, 14);
-            dgv.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            dgv.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             dgv.MultiSelect = false;
             dgv.Name = "dgv";
             dgv.RowHeadersVisible = false;
-            dgv.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.CellSelect;
+            dgv.SelectionMode = Majorsilence.Forms.DataGridViewSelectionMode.CellSelect;
             dgv.ShowEditingIcon = false;
             dgv.Size = new System.Drawing.Size(441, 325);
             dgv.TabIndex = 12;
@@ -112,7 +112,7 @@ namespace PKHeX.WinForms
             // 
             // MoveShopEditor
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(469, 387);
             Controls.Add(dgv);
             Controls.Add(B_None);
@@ -120,22 +120,22 @@ namespace PKHeX.WinForms
             Controls.Add(B_Cancel);
             Controls.Add(B_Save);
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "MoveShopEditor";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Move Shop Editor";
             ((System.ComponentModel.ISupportInitialize)dgv).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_None;
-        private System.Windows.Forms.Button B_All;
-        private System.Windows.Forms.ToolTip tipName;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_None;
+        private Majorsilence.Forms.Button B_All;
+        private Majorsilence.Forms.ToolTip tipName;
         private DoubleBufferedDataGridView dgv;
     }
 }

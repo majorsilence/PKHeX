@@ -28,12 +28,12 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            L_Thanks = new System.Windows.Forms.Label();
-            TC_About = new System.Windows.Forms.TabControl();
-            Tab_Shortcuts = new System.Windows.Forms.TabPage();
-            RTB_Shortcuts = new System.Windows.Forms.RichTextBox();
-            Tab_Changelog = new System.Windows.Forms.TabPage();
-            RTB_Changelog = new System.Windows.Forms.RichTextBox();
+            L_Thanks = new Majorsilence.Forms.Label();
+            TC_About = new Majorsilence.Forms.TabControl();
+            Tab_Shortcuts = new Majorsilence.Forms.TabPage();
+            RTB_Shortcuts = new Majorsilence.Forms.RichTextBox();
+            Tab_Changelog = new Majorsilence.Forms.TabPage();
+            RTB_Changelog = new Majorsilence.Forms.RichTextBox();
             TC_About.SuspendLayout();
             Tab_Shortcuts.SuspendLayout();
             Tab_Changelog.SuspendLayout();
@@ -41,22 +41,22 @@ namespace PKHeX.WinForms
             // 
             // L_Thanks
             // 
-            L_Thanks.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            L_Thanks.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             L_Thanks.Location = new System.Drawing.Point(309, 5);
-            L_Thanks.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Thanks.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Thanks.Name = "L_Thanks";
             L_Thanks.Size = new System.Drawing.Size(262, 15);
             L_Thanks.TabIndex = 2;
             L_Thanks.Text = "Thanks to all the researchers!";
-            L_Thanks.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_Thanks.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // TC_About
             // 
             TC_About.Controls.Add(Tab_Shortcuts);
             TC_About.Controls.Add(Tab_Changelog);
-            TC_About.Dock = System.Windows.Forms.DockStyle.Fill;
+            TC_About.Dock = Majorsilence.Forms.DockStyle.Fill;
             TC_About.Location = new System.Drawing.Point(0, 0);
-            TC_About.Margin = new System.Windows.Forms.Padding(0);
+            TC_About.Margin = new Majorsilence.Forms.Padding(0);
             TC_About.Name = "TC_About";
             TC_About.SelectedIndex = 0;
             TC_About.Size = new System.Drawing.Size(576, 429);
@@ -66,7 +66,7 @@ namespace PKHeX.WinForms
             // 
             Tab_Shortcuts.Controls.Add(RTB_Shortcuts);
             Tab_Shortcuts.Location = new System.Drawing.Point(4, 24);
-            Tab_Shortcuts.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Tab_Shortcuts.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             Tab_Shortcuts.Name = "Tab_Shortcuts";
             Tab_Shortcuts.Size = new System.Drawing.Size(568, 401);
             Tab_Shortcuts.TabIndex = 0;
@@ -75,9 +75,9 @@ namespace PKHeX.WinForms
             // 
             // RTB_Shortcuts
             // 
-            RTB_Shortcuts.Dock = System.Windows.Forms.DockStyle.Fill;
+            RTB_Shortcuts.Dock = Majorsilence.Forms.DockStyle.Fill;
             RTB_Shortcuts.Location = new System.Drawing.Point(0, 0);
-            RTB_Shortcuts.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            RTB_Shortcuts.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             RTB_Shortcuts.Name = "RTB_Shortcuts";
             RTB_Shortcuts.ReadOnly = true;
             RTB_Shortcuts.Size = new System.Drawing.Size(568, 401);
@@ -89,7 +89,7 @@ namespace PKHeX.WinForms
             // 
             Tab_Changelog.Controls.Add(RTB_Changelog);
             Tab_Changelog.Location = new System.Drawing.Point(4, 24);
-            Tab_Changelog.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Tab_Changelog.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             Tab_Changelog.Name = "Tab_Changelog";
             Tab_Changelog.Size = new System.Drawing.Size(568, 401);
             Tab_Changelog.TabIndex = 1;
@@ -98,9 +98,9 @@ namespace PKHeX.WinForms
             // 
             // RTB_Changelog
             // 
-            RTB_Changelog.Dock = System.Windows.Forms.DockStyle.Fill;
+            RTB_Changelog.Dock = Majorsilence.Forms.DockStyle.Fill;
             RTB_Changelog.Location = new System.Drawing.Point(0, 0);
-            RTB_Changelog.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            RTB_Changelog.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             RTB_Changelog.Name = "RTB_Changelog";
             RTB_Changelog.ReadOnly = true;
             RTB_Changelog.Size = new System.Drawing.Size(568, 401);
@@ -110,18 +110,18 @@ namespace PKHeX.WinForms
             // 
             // About
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(576, 429);
             Controls.Add(L_Thanks);
             Controls.Add(TC_About);
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MaximumSize = new System.Drawing.Size(1059, 813);
             MinimizeBox = false;
             MinimumSize = new System.Drawing.Size(592, 467);
             Name = "About";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "About";
             TC_About.ResumeLayout(false);
             Tab_Shortcuts.ResumeLayout(false);
@@ -130,11 +130,11 @@ namespace PKHeX.WinForms
         }
 
         #endregion
-        private System.Windows.Forms.Label L_Thanks;
-        private System.Windows.Forms.TabControl TC_About;
-        private System.Windows.Forms.TabPage Tab_Shortcuts;
-        private System.Windows.Forms.RichTextBox RTB_Shortcuts;
-        private System.Windows.Forms.TabPage Tab_Changelog;
-        private System.Windows.Forms.RichTextBox RTB_Changelog;
+        private Majorsilence.Forms.Label L_Thanks;
+        private Majorsilence.Forms.TabControl TC_About;
+        private Majorsilence.Forms.TabPage Tab_Shortcuts;
+        private Majorsilence.Forms.RichTextBox RTB_Shortcuts;
+        private Majorsilence.Forms.TabPage Tab_Changelog;
+        private Majorsilence.Forms.RichTextBox RTB_Changelog;
     }
 }

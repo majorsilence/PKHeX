@@ -28,14 +28,14 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            L_FlavorPool = new System.Windows.Forms.Label();
-            CLB_Flavors = new System.Windows.Forms.CheckedListBox();
-            L_Range = new System.Windows.Forms.Label();
-            NUD_Start = new System.Windows.Forms.NumericUpDown();
-            NUD_End = new System.Windows.Forms.NumericUpDown();
-            L_RangeSeparator = new System.Windows.Forms.Label();
-            B_Generate = new System.Windows.Forms.Button();
-            B_Cancel = new System.Windows.Forms.Button();
+            L_FlavorPool = new Majorsilence.Forms.Label();
+            CLB_Flavors = new Majorsilence.Forms.CheckedListBox();
+            L_Range = new Majorsilence.Forms.Label();
+            NUD_Start = new Majorsilence.Forms.NumericUpDown();
+            NUD_End = new Majorsilence.Forms.NumericUpDown();
+            L_RangeSeparator = new Majorsilence.Forms.Label();
+            B_Generate = new Majorsilence.Forms.Button();
+            B_Cancel = new Majorsilence.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)NUD_Start).BeginInit();
             ((System.ComponentModel.ISupportInitialize)NUD_End).BeginInit();
             SuspendLayout();
@@ -94,7 +94,7 @@ namespace PKHeX.WinForms
             // 
             // B_Generate
             // 
-            B_Generate.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Generate.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Generate.Location = new System.Drawing.Point(349, 193);
             B_Generate.Name = "B_Generate";
             B_Generate.Size = new System.Drawing.Size(84, 27);
@@ -105,7 +105,7 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(440, 193);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(84, 27);
@@ -117,7 +117,7 @@ namespace PKHeX.WinForms
             // SAV_DonutGenerator9a
             // 
             AcceptButton = B_Generate;
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             CancelButton = B_Cancel;
             ClientSize = new System.Drawing.Size(536, 232);
             Controls.Add(B_Cancel);
@@ -128,13 +128,13 @@ namespace PKHeX.WinForms
             Controls.Add(L_Range);
             Controls.Add(CLB_Flavors);
             Controls.Add(L_FlavorPool);
-            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_DonutGenerator9a";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Random Donut Generator";
             ((System.ComponentModel.ISupportInitialize)NUD_Start).EndInit();
             ((System.ComponentModel.ISupportInitialize)NUD_End).EndInit();
@@ -144,13 +144,13 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.Label L_FlavorPool;
-        private System.Windows.Forms.CheckedListBox CLB_Flavors;
-        private System.Windows.Forms.Label L_Range;
-        private System.Windows.Forms.NumericUpDown NUD_Start;
-        private System.Windows.Forms.NumericUpDown NUD_End;
-        private System.Windows.Forms.Label L_RangeSeparator;
-        private System.Windows.Forms.Button B_Generate;
-        private System.Windows.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Label L_FlavorPool;
+        private Majorsilence.Forms.CheckedListBox CLB_Flavors;
+        private Majorsilence.Forms.Label L_Range;
+        private Majorsilence.Forms.NumericUpDown NUD_Start;
+        private Majorsilence.Forms.NumericUpDown NUD_End;
+        private Majorsilence.Forms.Label L_RangeSeparator;
+        private Majorsilence.Forms.Button B_Generate;
+        private Majorsilence.Forms.Button B_Cancel;
     }
 }

@@ -1,4 +1,5 @@
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
 
 namespace PKHeX.WinForms
 {
@@ -30,16 +31,16 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            L_NameSpicy = new System.Windows.Forms.Label();
-            L_NameSour = new System.Windows.Forms.Label();
-            L_NameFresh = new System.Windows.Forms.Label();
-            L_NameBitter = new System.Windows.Forms.Label();
-            L_NameSweet = new System.Windows.Forms.Label();
-            L_StatSpicy = new System.Windows.Forms.Label();
-            L_StatSour = new System.Windows.Forms.Label();
-            L_StatFresh = new System.Windows.Forms.Label();
-            L_StatBitter = new System.Windows.Forms.Label();
-            L_StatSweet = new System.Windows.Forms.Label();
+            L_NameSpicy = new Majorsilence.Forms.Label();
+            L_NameSour = new Majorsilence.Forms.Label();
+            L_NameFresh = new Majorsilence.Forms.Label();
+            L_NameBitter = new Majorsilence.Forms.Label();
+            L_NameSweet = new Majorsilence.Forms.Label();
+            L_StatSpicy = new Majorsilence.Forms.Label();
+            L_StatSour = new Majorsilence.Forms.Label();
+            L_StatFresh = new Majorsilence.Forms.Label();
+            L_StatBitter = new Majorsilence.Forms.Label();
+            L_StatSweet = new Majorsilence.Forms.Label();
             SuspendLayout();
             // 
             // L_NameSpicy
@@ -155,9 +156,9 @@ namespace PKHeX.WinForms
             // DonutFlavorProfile9a
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
             BackColor = Color.Transparent;
-            BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            BackgroundImageLayout = Majorsilence.Forms.ImageLayout.Stretch;
             Controls.Add(L_NameSour);
             Controls.Add(L_NameSweet);
             Controls.Add(L_NameSpicy);
@@ -177,15 +178,15 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.Label L_NameSpicy;
-        private System.Windows.Forms.Label L_NameSour;
-        private System.Windows.Forms.Label L_NameFresh;
-        private System.Windows.Forms.Label L_NameBitter;
-        private System.Windows.Forms.Label L_NameSweet;
-        private System.Windows.Forms.Label L_StatSpicy;
-        private System.Windows.Forms.Label L_StatSour;
-        private System.Windows.Forms.Label L_StatFresh;
-        private System.Windows.Forms.Label L_StatBitter;
-        private System.Windows.Forms.Label L_StatSweet;
+        private Majorsilence.Forms.Label L_NameSpicy;
+        private Majorsilence.Forms.Label L_NameSour;
+        private Majorsilence.Forms.Label L_NameFresh;
+        private Majorsilence.Forms.Label L_NameBitter;
+        private Majorsilence.Forms.Label L_NameSweet;
+        private Majorsilence.Forms.Label L_StatSpicy;
+        private Majorsilence.Forms.Label L_StatSour;
+        private Majorsilence.Forms.Label L_StatFresh;
+        private Majorsilence.Forms.Label L_StatBitter;
+        private Majorsilence.Forms.Label L_StatSweet;
     }
 }

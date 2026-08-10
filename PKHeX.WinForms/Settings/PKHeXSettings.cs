@@ -3,6 +3,7 @@ using System.ComponentModel;
 using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using System.Drawing;
+using ColorTranslator = Majorsilence.Forms.ColorTranslator;
 using System.IO;
 using System.Text.Json;
 using System.Text.Json.Serialization;

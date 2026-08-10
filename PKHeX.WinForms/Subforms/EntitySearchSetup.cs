@@ -1,5 +1,5 @@
 using System;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.WinForms.Controls;
 using static PKHeX.Core.MessageStrings;

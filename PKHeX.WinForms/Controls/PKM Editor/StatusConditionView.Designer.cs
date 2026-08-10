@@ -34,9 +34,9 @@ namespace PKHeX.WinForms.Controls
             // 
             // PB_Status
             // 
-            PB_Status.Dock = System.Windows.Forms.DockStyle.Fill;
+            PB_Status.Dock = Majorsilence.Forms.DockStyle.Fill;
             PB_Status.Location = new System.Drawing.Point(0, 0);
-            PB_Status.Margin = new System.Windows.Forms.Padding(0);
+            PB_Status.Margin = new Majorsilence.Forms.Padding(0);
             PB_Status.Name = "PB_Status";
             PB_Status.Size = new System.Drawing.Size(224, 96);
             PB_Status.TabIndex = 0;
@@ -44,9 +44,9 @@ namespace PKHeX.WinForms.Controls
             // 
             // StatusConditionView
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             Controls.Add(PB_Status);
-            Margin = new System.Windows.Forms.Padding(0);
+            Margin = new Majorsilence.Forms.Padding(0);
             Name = "StatusConditionView";
             Size = new System.Drawing.Size(224, 96);
             ((System.ComponentModel.ISupportInitialize)PB_Status).EndInit();

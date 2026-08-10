@@ -29,25 +29,25 @@ namespace PKHeX.WinForms
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            B_Save = new System.Windows.Forms.Button();
-            B_Cancel = new System.Windows.Forms.Button();
-            B_Output = new System.Windows.Forms.Button();
-            B_Import = new System.Windows.Forms.Button();
-            LB_Received = new System.Windows.Forms.ListBox();
-            mnuDel = new System.Windows.Forms.ContextMenuStrip(components);
-            flagDel = new System.Windows.Forms.ToolStripMenuItem();
-            L_Received = new System.Windows.Forms.Label();
-            RTB = new System.Windows.Forms.RichTextBox();
-            L_Details = new System.Windows.Forms.Label();
-            L_QR = new System.Windows.Forms.Label();
-            PB_Preview = new System.Windows.Forms.PictureBox();
-            mnuVSD = new System.Windows.Forms.ContextMenuStrip(components);
-            mnuView = new System.Windows.Forms.ToolStripMenuItem();
-            mnuSet = new System.Windows.Forms.ToolStripMenuItem();
-            mnuDelete = new System.Windows.Forms.ToolStripMenuItem();
-            FLP_Gifts = new System.Windows.Forms.FlowLayoutPanel();
-            B_UnusedAll = new System.Windows.Forms.Button();
-            B_UsedAll = new System.Windows.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_Output = new Majorsilence.Forms.Button();
+            B_Import = new Majorsilence.Forms.Button();
+            LB_Received = new Majorsilence.Forms.ListBox();
+            mnuDel = new Majorsilence.Forms.ContextMenuStrip(components);
+            flagDel = new Majorsilence.Forms.ToolStripMenuItem();
+            L_Received = new Majorsilence.Forms.Label();
+            RTB = new Majorsilence.Forms.RichTextBox();
+            L_Details = new Majorsilence.Forms.Label();
+            L_QR = new Majorsilence.Forms.Label();
+            PB_Preview = new Majorsilence.Forms.PictureBox();
+            mnuVSD = new Majorsilence.Forms.ContextMenuStrip(components);
+            mnuView = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuSet = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuDelete = new Majorsilence.Forms.ToolStripMenuItem();
+            FLP_Gifts = new Majorsilence.Forms.FlowLayoutPanel();
+            B_UnusedAll = new Majorsilence.Forms.Button();
+            B_UsedAll = new Majorsilence.Forms.Button();
             mnuDel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)PB_Preview).BeginInit();
             mnuVSD.SuspendLayout();
@@ -55,9 +55,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(622, 549);
-            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 9;
@@ -67,9 +67,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(539, 549);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(83, 27);
             B_Cancel.TabIndex = 8;
@@ -79,9 +79,9 @@ namespace PKHeX.WinForms
             // 
             // B_Output
             // 
-            B_Output.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            B_Output.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             B_Output.Location = new System.Drawing.Point(622, 14);
-            B_Output.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Output.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Output.Name = "B_Output";
             B_Output.Size = new System.Drawing.Size(88, 27);
             B_Output.TabIndex = 2;
@@ -91,9 +91,9 @@ namespace PKHeX.WinForms
             // 
             // B_Import
             // 
-            B_Import.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            B_Import.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             B_Import.Location = new System.Drawing.Point(622, 39);
-            B_Import.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Import.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Import.Name = "B_Import";
             B_Import.Size = new System.Drawing.Size(88, 27);
             B_Import.TabIndex = 3;
@@ -103,14 +103,14 @@ namespace PKHeX.WinForms
             // 
             // LB_Received
             // 
-            LB_Received.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            LB_Received.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             LB_Received.ContextMenuStrip = mnuDel;
             LB_Received.FormattingEnabled = true;
             LB_Received.ItemHeight = 15;
             LB_Received.Location = new System.Drawing.Point(14, 36);
-            LB_Received.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            LB_Received.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             LB_Received.Name = "LB_Received";
-            LB_Received.SelectionMode = System.Windows.Forms.SelectionMode.MultiExtended;
+            LB_Received.SelectionMode = Majorsilence.Forms.SelectionMode.MultiExtended;
             LB_Received.Size = new System.Drawing.Size(90, 544);
             LB_Received.Sorted = true;
             LB_Received.TabIndex = 1;
@@ -118,7 +118,7 @@ namespace PKHeX.WinForms
             // 
             // mnuDel
             // 
-            mnuDel.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { flagDel });
+            mnuDel.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] { flagDel });
             mnuDel.Name = "mnuVSD";
             mnuDel.Size = new System.Drawing.Size(108, 26);
             // 
@@ -133,7 +133,7 @@ namespace PKHeX.WinForms
             // 
             L_Received.AutoSize = true;
             L_Received.Location = new System.Drawing.Point(14, 15);
-            L_Received.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Received.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Received.Name = "L_Received";
             L_Received.Size = new System.Drawing.Size(78, 15);
             L_Received.TabIndex = 0;
@@ -141,9 +141,9 @@ namespace PKHeX.WinForms
             // 
             // RTB
             // 
-            RTB.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            RTB.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             RTB.Location = new System.Drawing.Point(130, 68);
-            RTB.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            RTB.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             RTB.Name = "RTB";
             RTB.ReadOnly = true;
             RTB.Size = new System.Drawing.Size(579, 115);
@@ -154,7 +154,7 @@ namespace PKHeX.WinForms
             // 
             L_Details.AutoSize = true;
             L_Details.Location = new System.Drawing.Point(126, 50);
-            L_Details.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_Details.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_Details.Name = "L_Details";
             L_Details.Size = new System.Drawing.Size(45, 15);
             L_Details.TabIndex = 2;
@@ -164,7 +164,7 @@ namespace PKHeX.WinForms
             // 
             L_QR.AutoSize = true;
             L_QR.Location = new System.Drawing.Point(302, 24);
-            L_QR.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_QR.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_QR.Name = "L_QR";
             L_QR.Size = new System.Drawing.Size(26, 15);
             L_QR.TabIndex = 62;
@@ -175,16 +175,16 @@ namespace PKHeX.WinForms
             // 
             PB_Preview.BackColor = System.Drawing.Color.Transparent;
             PB_Preview.Location = new System.Drawing.Point(344, 2);
-            PB_Preview.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            PB_Preview.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             PB_Preview.Name = "PB_Preview";
             PB_Preview.Size = new System.Drawing.Size(79, 65);
-            PB_Preview.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
+            PB_Preview.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.CenterImage;
             PB_Preview.TabIndex = 63;
             PB_Preview.TabStop = false;
             // 
             // mnuVSD
             // 
-            mnuVSD.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { mnuView, mnuSet, mnuDelete });
+            mnuVSD.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] { mnuView, mnuSet, mnuDelete });
             mnuVSD.Name = "mnuVSD";
             mnuVSD.Size = new System.Drawing.Size(108, 70);
             // 
@@ -214,19 +214,19 @@ namespace PKHeX.WinForms
             // 
             // FLP_Gifts
             // 
-            FLP_Gifts.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            FLP_Gifts.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             FLP_Gifts.AutoScroll = true;
             FLP_Gifts.Location = new System.Drawing.Point(130, 189);
-            FLP_Gifts.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            FLP_Gifts.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             FLP_Gifts.Name = "FLP_Gifts";
             FLP_Gifts.Size = new System.Drawing.Size(580, 353);
             FLP_Gifts.TabIndex = 5;
             // 
             // B_UnusedAll
             // 
-            B_UnusedAll.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_UnusedAll.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_UnusedAll.Location = new System.Drawing.Point(295, 549);
-            B_UnusedAll.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_UnusedAll.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_UnusedAll.Name = "B_UnusedAll";
             B_UnusedAll.Size = new System.Drawing.Size(83, 27);
             B_UnusedAll.TabIndex = 6;
@@ -236,9 +236,9 @@ namespace PKHeX.WinForms
             // 
             // B_UsedAll
             // 
-            B_UsedAll.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_UsedAll.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_UsedAll.Location = new System.Drawing.Point(378, 549);
-            B_UsedAll.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_UsedAll.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_UsedAll.Name = "B_UsedAll";
             B_UsedAll.Size = new System.Drawing.Size(88, 27);
             B_UsedAll.TabIndex = 7;
@@ -249,7 +249,7 @@ namespace PKHeX.WinForms
             // SAV_Wondercard
             // 
             AllowDrop = true;
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(740, 590);
             Controls.Add(B_UnusedAll);
             Controls.Add(B_UsedAll);
@@ -265,13 +265,13 @@ namespace PKHeX.WinForms
             Controls.Add(B_Cancel);
             Controls.Add(B_Save);
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MaximumSize = new System.Drawing.Size(814, 686);
             MinimizeBox = false;
             MinimumSize = new System.Drawing.Size(756, 629);
             Name = "SAV_Wondercard";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Wonder Card I/O";
             mnuDel.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)PB_Preview).EndInit();
@@ -282,24 +282,24 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_Output;
-        private System.Windows.Forms.Button B_Import;
-        private System.Windows.Forms.ListBox LB_Received;
-        private System.Windows.Forms.Label L_Received;
-        private System.Windows.Forms.RichTextBox RTB;
-        private System.Windows.Forms.Label L_Details;
-        private System.Windows.Forms.Label L_QR;
-        private System.Windows.Forms.PictureBox PB_Preview;
-        private System.Windows.Forms.ContextMenuStrip mnuVSD;
-        private System.Windows.Forms.ToolStripMenuItem mnuView;
-        private System.Windows.Forms.ToolStripMenuItem mnuSet;
-        private System.Windows.Forms.ToolStripMenuItem mnuDelete;
-        private System.Windows.Forms.ContextMenuStrip mnuDel;
-        private System.Windows.Forms.ToolStripMenuItem flagDel;
-        private System.Windows.Forms.FlowLayoutPanel FLP_Gifts;
-        private System.Windows.Forms.Button B_UnusedAll;
-        private System.Windows.Forms.Button B_UsedAll;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_Output;
+        private Majorsilence.Forms.Button B_Import;
+        private Majorsilence.Forms.ListBox LB_Received;
+        private Majorsilence.Forms.Label L_Received;
+        private Majorsilence.Forms.RichTextBox RTB;
+        private Majorsilence.Forms.Label L_Details;
+        private Majorsilence.Forms.Label L_QR;
+        private Majorsilence.Forms.PictureBox PB_Preview;
+        private Majorsilence.Forms.ContextMenuStrip mnuVSD;
+        private Majorsilence.Forms.ToolStripMenuItem mnuView;
+        private Majorsilence.Forms.ToolStripMenuItem mnuSet;
+        private Majorsilence.Forms.ToolStripMenuItem mnuDelete;
+        private Majorsilence.Forms.ContextMenuStrip mnuDel;
+        private Majorsilence.Forms.ToolStripMenuItem flagDel;
+        private Majorsilence.Forms.FlowLayoutPanel FLP_Gifts;
+        private Majorsilence.Forms.Button B_UnusedAll;
+        private Majorsilence.Forms.Button B_UsedAll;
     }
 }

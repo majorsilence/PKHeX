@@ -1,5 +1,6 @@
 using System;
-using System.Drawing;
+using Majorsilence.Forms.Drawing;
+using SystemBrushes = Majorsilence.Forms.SystemBrushes;
 
 namespace PKHeX.Drawing.Misc;
 

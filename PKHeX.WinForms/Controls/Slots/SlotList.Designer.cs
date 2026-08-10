@@ -28,13 +28,13 @@ namespace PKHeX.WinForms.Controls
         /// </summary>
         private void InitializeComponent()
         {
-            FLP_Slots = new System.Windows.Forms.TableLayoutPanel();
+            FLP_Slots = new Majorsilence.Forms.TableLayoutPanel();
             SuspendLayout();
             // 
             // FLP_Slots
             // 
             FLP_Slots.AutoScroll = true;
-            FLP_Slots.Dock = System.Windows.Forms.DockStyle.Fill;
+            FLP_Slots.Dock = Majorsilence.Forms.DockStyle.Fill;
             FLP_Slots.Location = new System.Drawing.Point(0, 0);
             FLP_Slots.Name = "FLP_Slots";
             FLP_Slots.Size = new System.Drawing.Size(86, 32);
@@ -42,7 +42,7 @@ namespace PKHeX.WinForms.Controls
             // 
             // SlotList
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             Controls.Add(FLP_Slots);
             Name = "SlotList";
             Size = new System.Drawing.Size(86, 32);
@@ -52,6 +52,6 @@ namespace PKHeX.WinForms.Controls
 
         #endregion
 
-        private System.Windows.Forms.TableLayoutPanel FLP_Slots;
+        private Majorsilence.Forms.TableLayoutPanel FLP_Slots;
     }
 }

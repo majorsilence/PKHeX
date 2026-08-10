@@ -1,6 +1,8 @@
 using System.Drawing;
-using System.Drawing.Drawing2D;
-using System.Windows.Forms;
+using SystemColors = Majorsilence.Forms.SystemColors;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms.Drawing.Drawing2D;
+using Majorsilence.Forms;
 using PKHeX.Drawing;
 using PKHeX.Drawing.PokeSprite;
 

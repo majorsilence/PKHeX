@@ -5,7 +5,7 @@ using System.IO;
 using System.Linq;
 using System.Text;
 using System.Text.Json;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.WinForms.Controls;
 

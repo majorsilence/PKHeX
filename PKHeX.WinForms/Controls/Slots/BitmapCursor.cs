@@ -1,7 +1,7 @@
 using System;
-using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using System.Runtime.InteropServices;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 namespace PKHeX.WinForms.Controls;
 
@@ -32,7 +32,10 @@ public sealed class BitmapCursor : IDisposable
         Cursor.Dispose();
         if (IconHandle == nint.Zero)
             return;
-        _ = DestroyIcon(IconHandle);
+        // Nothing to release off Windows: there are no icon handles there, and the user32 import would
+        // throw out of Dispose.
+        if (OperatingSystem.IsWindows())
+            _ = DestroyIcon(IconHandle);
         IconHandle = nint.Zero;
     }
 }

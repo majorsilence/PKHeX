@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using System.Globalization;
 using System.IO;
 using System.Linq;
@@ -9,7 +10,7 @@ using System.Media;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 
 using static PKHeX.Core.MessageStrings;
@@ -20,18 +21,51 @@ public static class WinFormsUtil
 {
     internal static bool Quiet { get; set; }
 
-    private static void Sound(SystemSound sound)
+    private static void Sound(Func<SystemSound> sound)
     {
-        if (!Quiet)
-            sound.Play();
+        // System.Media is Windows-only: touching SystemSounds at all -- even the property getter, before
+        // Play() is ever reached -- throws PlatformNotSupportedException elsewhere. Hence the Func: the
+        // access itself has to sit behind the guard, not just the call. UI beeps are cosmetic, so they
+        // are simply absent off Windows.
+        if (Quiet || !OperatingSystem.IsWindows())
+            return;
+
+        try { sound().Play(); }
+        catch (PlatformNotSupportedException) { }
     }
 
-    internal static void Asterisk() => Sound(SystemSounds.Asterisk);
-    internal static void Hand() => Sound(SystemSounds.Hand);
-    internal static void Exclamation() => Sound(SystemSounds.Exclamation);
-    internal static void Question() => Sound(SystemSounds.Question);
+    internal static void Asterisk() => Sound(static () => SystemSounds.Asterisk);
+    internal static void Hand() => Sound(static () => SystemSounds.Hand);
+    internal static void Exclamation() => Sound(static () => SystemSounds.Exclamation);
+    internal static void Question() => Sound(static () => SystemSounds.Question);
 
     internal static void TranslateInterface(Control form, string lang) => form.TranslateInterface(lang);
+    internal static void TranslateInterface(Form form, string lang) => form.TranslateInterface(lang);
+
+    // Centering is arithmetic over Location/Width/Height, which Control and Majorsilence.Forms.Form both
+    // expose -- but they share no base class, so each receiver type needs its own extension block.
+    extension(Form child)
+    {
+        /// <inheritdoc cref="CenterToForm(Control?)"/>
+        internal void CenterToForm(Control? parent)
+        {
+            if (parent is null)
+                return;
+            child.Location = CenteredOn(parent.Location, parent.Width, parent.Height, child.Width, child.Height);
+        }
+
+        /// <inheritdoc cref="CenterToForm(Control?)"/>
+        internal void CenterToForm(Form? parent)
+        {
+            if (parent is null)
+                return;
+            child.Location = CenteredOn(parent.Location, parent.Width, parent.Height, child.Width, child.Height);
+        }
+    }
+
+    private static Point CenteredOn(Point parentLocation, int parentWidth, int parentHeight, int childWidth, int childHeight)
+        => new(parentLocation.X + ((parentWidth - childWidth) / 2),
+               parentLocation.Y + ((parentHeight - childHeight) / 2));
 
     extension(Control child)
     {
@@ -42,15 +76,29 @@ public static class WinFormsUtil
         {
             if (parent is null)
                 return;
-            int x = parent.Location.X + ((parent.Width - child.Width) / 2);
-            int y = parent.Location.Y + ((parent.Height - child.Height) / 2);
-            child.Location = new Point(x, y);
+            child.Location = CenteredOn(parent.Location, parent.Width, parent.Height, child.Width, child.Height);
+        }
+
+        /// <inheritdoc cref="CenterToForm(Control?)"/>
+        internal void CenterToForm(Form? parent)
+        {
+            if (parent is null)
+                return;
+            child.Location = CenteredOn(parent.Location, parent.Width, parent.Height, child.Width, child.Height);
         }
 
         /// <summary>
         /// Horizontally centers the <see cref="child"/> to the <see cref="parent"/>'s horizontal center.
         /// </summary>
         internal void HorizontallyCenter(Control parent)
+        {
+            int midpoint = (parent.Width - child.Width) / 2;
+            if (child.Location.X != midpoint)
+                child.SetBounds(midpoint, 0, 0, 0, BoundsSpecified.X);
+        }
+
+        /// <inheritdoc cref="HorizontallyCenter(Control)"/>
+        internal void HorizontallyCenter(Form parent)
         {
             int midpoint = (parent.Width - child.Width) / 2;
             if (child.Location.X != midpoint)
@@ -572,7 +620,7 @@ public static class WinFormsUtil
         Thread.CurrentThread.CurrentCulture = Thread.CurrentThread.CurrentUICulture = ci;
     }
 
-    public static void InvertToolStripIcons(ToolStripItemCollection collection)
+    public static void InvertToolStripIcons(MenuItemCollection collection)
     {
         foreach (var o in collection)
         {

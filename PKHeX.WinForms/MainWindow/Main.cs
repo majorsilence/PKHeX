@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using System.Globalization;
 using System.IO;
 using System.Linq;
@@ -9,7 +10,7 @@ using System.Media;
 using System.Runtime.InteropServices;
 using System.Threading;
 using System.Threading.Tasks;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 using PKHeX.Core;
 using PKHeX.Drawing;
@@ -781,7 +782,7 @@ public partial class Main : Form
 
         Settings.Startup.LoadSaveFile(path);
         if (Settings.Sounds.PlaySoundSAVLoad)
-            SystemSounds.Asterisk.Play();
+            WinFormsUtil.Asterisk();
         return true;
     }
 
@@ -1129,7 +1130,7 @@ public partial class Main : Form
     private void DisplayLegalityReport(LegalityAnalysis la)
     {
         if (Settings.Sounds.PlaySoundLegalityCheck)
-            SystemSounds.Asterisk.Play();
+            WinFormsUtil.Asterisk();
 
         if (Settings.Display.IgnoreLegalPopup && la.Valid)
             return;

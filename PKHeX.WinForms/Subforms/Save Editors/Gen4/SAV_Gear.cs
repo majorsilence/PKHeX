@@ -1,6 +1,6 @@
 using PKHeX.Core;
 using System;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 namespace PKHeX.WinForms;
 

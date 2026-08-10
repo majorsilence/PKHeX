@@ -31,11 +31,11 @@ namespace PKHeX.WinForms.Controls
             // 
             // PokePreview
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             AutoSize = false;
-            AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
             ClientSize = new System.Drawing.Size(148, 214);
-            FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.None;
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "PokePreview";

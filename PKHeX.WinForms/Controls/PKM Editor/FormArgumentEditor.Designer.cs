@@ -29,14 +29,14 @@ namespace PKHeX.WinForms.Controls
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            TLP_FormArg = new System.Windows.Forms.TableLayoutPanel();
-            CB_FormArg = new System.Windows.Forms.ComboBox();
-            NUD_FormArg = new System.Windows.Forms.NumericUpDown();
-            FLP_FormArg = new System.Windows.Forms.FlowLayoutPanel();
-            NUD_FormArgMax = new System.Windows.Forms.NumericUpDown();
-            NUD_FormArgElapsed = new System.Windows.Forms.NumericUpDown();
-            NUD_FormArgRemain = new System.Windows.Forms.NumericUpDown();
-            toolTip1 = new System.Windows.Forms.ToolTip(components);
+            TLP_FormArg = new Majorsilence.Forms.TableLayoutPanel();
+            CB_FormArg = new Majorsilence.Forms.ComboBox();
+            NUD_FormArg = new Majorsilence.Forms.NumericUpDown();
+            FLP_FormArg = new Majorsilence.Forms.FlowLayoutPanel();
+            NUD_FormArgMax = new Majorsilence.Forms.NumericUpDown();
+            NUD_FormArgElapsed = new Majorsilence.Forms.NumericUpDown();
+            NUD_FormArgRemain = new Majorsilence.Forms.NumericUpDown();
+            toolTip1 = new Majorsilence.Forms.ToolTip(components);
             TLP_FormArg.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)NUD_FormArg).BeginInit();
             FLP_FormArg.SuspendLayout();
@@ -49,30 +49,30 @@ namespace PKHeX.WinForms.Controls
             // 
             TLP_FormArg.AutoSize = true;
             TLP_FormArg.ColumnCount = 1;
-            TLP_FormArg.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_FormArg.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
             TLP_FormArg.Controls.Add(CB_FormArg, 0, 0);
             TLP_FormArg.Controls.Add(NUD_FormArg, 0, 1);
             TLP_FormArg.Controls.Add(FLP_FormArg, 0, 2);
-            TLP_FormArg.Dock = System.Windows.Forms.DockStyle.Fill;
+            TLP_FormArg.Dock = Majorsilence.Forms.DockStyle.Fill;
             TLP_FormArg.Location = new System.Drawing.Point(0, 0);
             TLP_FormArg.Name = "TLP_FormArg";
             TLP_FormArg.RowCount = 3;
-            TLP_FormArg.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            TLP_FormArg.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            TLP_FormArg.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            TLP_FormArg.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
-            TLP_FormArg.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
-            TLP_FormArg.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            TLP_FormArg.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            TLP_FormArg.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            TLP_FormArg.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            TLP_FormArg.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Absolute, 20F));
+            TLP_FormArg.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Absolute, 20F));
+            TLP_FormArg.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Absolute, 20F));
             TLP_FormArg.Size = new System.Drawing.Size(144, 75);
             TLP_FormArg.TabIndex = 3;
             // 
             // CB_FormArg
             // 
-            CB_FormArg.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_FormArg.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_FormArg.FormattingEnabled = true;
             CB_FormArg.Items.AddRange(new object[] { "" });
             CB_FormArg.Location = new System.Drawing.Point(0, 0);
-            CB_FormArg.Margin = new System.Windows.Forms.Padding(0);
+            CB_FormArg.Margin = new Majorsilence.Forms.Padding(0);
             CB_FormArg.Name = "CB_FormArg";
             CB_FormArg.Size = new System.Drawing.Size(144, 25);
             CB_FormArg.TabIndex = 3;
@@ -82,7 +82,7 @@ namespace PKHeX.WinForms.Controls
             // NUD_FormArg
             // 
             NUD_FormArg.Location = new System.Drawing.Point(0, 25);
-            NUD_FormArg.Margin = new System.Windows.Forms.Padding(0);
+            NUD_FormArg.Margin = new Majorsilence.Forms.Padding(0);
             NUD_FormArg.Maximum = new decimal(new int[] { 9999, 0, 0, 0 });
             NUD_FormArg.Name = "NUD_FormArg";
             NUD_FormArg.Size = new System.Drawing.Size(48, 25);
@@ -98,7 +98,7 @@ namespace PKHeX.WinForms.Controls
             FLP_FormArg.Controls.Add(NUD_FormArgElapsed);
             FLP_FormArg.Controls.Add(NUD_FormArgRemain);
             FLP_FormArg.Location = new System.Drawing.Point(0, 50);
-            FLP_FormArg.Margin = new System.Windows.Forms.Padding(0);
+            FLP_FormArg.Margin = new Majorsilence.Forms.Padding(0);
             FLP_FormArg.Name = "FLP_FormArg";
             FLP_FormArg.Size = new System.Drawing.Size(123, 25);
             FLP_FormArg.TabIndex = 11;
@@ -106,7 +106,7 @@ namespace PKHeX.WinForms.Controls
             // NUD_FormArgMax
             // 
             NUD_FormArgMax.Location = new System.Drawing.Point(0, 0);
-            NUD_FormArgMax.Margin = new System.Windows.Forms.Padding(0);
+            NUD_FormArgMax.Margin = new Majorsilence.Forms.Padding(0);
             NUD_FormArgMax.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             NUD_FormArgMax.Name = "NUD_FormArgMax";
             NUD_FormArgMax.Size = new System.Drawing.Size(41, 25);
@@ -117,7 +117,7 @@ namespace PKHeX.WinForms.Controls
             // NUD_FormArgElapsed
             // 
             NUD_FormArgElapsed.Location = new System.Drawing.Point(41, 0);
-            NUD_FormArgElapsed.Margin = new System.Windows.Forms.Padding(0);
+            NUD_FormArgElapsed.Margin = new Majorsilence.Forms.Padding(0);
             NUD_FormArgElapsed.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             NUD_FormArgElapsed.Name = "NUD_FormArgElapsed";
             NUD_FormArgElapsed.Size = new System.Drawing.Size(41, 25);
@@ -129,7 +129,7 @@ namespace PKHeX.WinForms.Controls
             // NUD_FormArgRemain
             // 
             NUD_FormArgRemain.Location = new System.Drawing.Point(82, 0);
-            NUD_FormArgRemain.Margin = new System.Windows.Forms.Padding(0);
+            NUD_FormArgRemain.Margin = new Majorsilence.Forms.Padding(0);
             NUD_FormArgRemain.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             NUD_FormArgRemain.Name = "NUD_FormArgRemain";
             NUD_FormArgRemain.Size = new System.Drawing.Size(41, 25);
@@ -140,9 +140,9 @@ namespace PKHeX.WinForms.Controls
             // 
             // FormArgumentEditor
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             AutoSize = true;
-            AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
             Controls.Add(TLP_FormArg);
             Name = "FormArgumentEditor";
             Size = new System.Drawing.Size(144, 75);
@@ -159,13 +159,13 @@ namespace PKHeX.WinForms.Controls
 
         #endregion
 
-        private System.Windows.Forms.TableLayoutPanel TLP_FormArg;
-        private System.Windows.Forms.ToolTip toolTip1;
-        private System.Windows.Forms.NumericUpDown NUD_FormArg;
-        private System.Windows.Forms.ComboBox CB_FormArg;
-        private System.Windows.Forms.FlowLayoutPanel FLP_FormArg;
-        private System.Windows.Forms.NumericUpDown NUD_FormArgMax;
-        private System.Windows.Forms.NumericUpDown NUD_FormArgElapsed;
-        private System.Windows.Forms.NumericUpDown NUD_FormArgRemain;
+        private Majorsilence.Forms.TableLayoutPanel TLP_FormArg;
+        private Majorsilence.Forms.ToolTip toolTip1;
+        private Majorsilence.Forms.NumericUpDown NUD_FormArg;
+        private Majorsilence.Forms.ComboBox CB_FormArg;
+        private Majorsilence.Forms.FlowLayoutPanel FLP_FormArg;
+        private Majorsilence.Forms.NumericUpDown NUD_FormArgMax;
+        private Majorsilence.Forms.NumericUpDown NUD_FormArgElapsed;
+        private Majorsilence.Forms.NumericUpDown NUD_FormArgRemain;
     }
 }

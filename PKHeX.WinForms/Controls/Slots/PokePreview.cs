@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
-using System.Windows.Forms;
+using SystemPens = Majorsilence.Forms.SystemPens;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.Drawing.Misc;
 using PKHeX.Drawing.PokeSprite;
@@ -478,6 +480,17 @@ public sealed partial class PokePreview : Form
         const uint flags = SWP_NOZORDER | SWP_NOSIZE | SWP_NOREDRAW | SWP_NOACTIVATE | SWP_NOSENDCHANGING | SWP_ASYNCWINDOWPOS;
 
         const int HWND_TOPMOST = -1;
+
+        // SetWindowPos is user32; there is no HWND to pass off Windows and the P/Invoke fails to bind at
+        // all, taking the process down the first time a slot is hovered. The flags only ask for "move,
+        // keep size and z-order, do not activate or repaint" -- assigning Location is the same intent,
+        // just without the redraw suppression, so the managed path is used everywhere else.
+        if (!OperatingSystem.IsWindows())
+        {
+            Location = new System.Drawing.Point(x, y);
+            return;
+        }
+
         SetWindowPos(Handle, HWND_TOPMOST, x, y, 0, 0, flags);
         return;
 

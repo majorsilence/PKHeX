@@ -28,13 +28,13 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            FLP_List = new System.Windows.Forms.FlowLayoutPanel();
+            FLP_List = new Majorsilence.Forms.FlowLayoutPanel();
             SuspendLayout();
             // 
             // FLP_List
             // 
             FLP_List.AutoScroll = true;
-            FLP_List.Dock = System.Windows.Forms.DockStyle.Fill;
+            FLP_List.Dock = Majorsilence.Forms.DockStyle.Fill;
             FLP_List.Location = new System.Drawing.Point(0, 0);
             FLP_List.Name = "FLP_List";
             FLP_List.Size = new System.Drawing.Size(284, 261);
@@ -42,13 +42,13 @@ namespace PKHeX.WinForms
             // 
             // SAV_EventReset1
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(284, 261);
             Controls.Add(FLP_List);
             Icon = Properties.Resources.Icon;
             MaximizeBox = false;
             Name = "SAV_EventReset1";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Event Resetter";
             FormClosing += SAV_EventReset1_FormClosing;
             ResumeLayout(false);
@@ -56,6 +56,6 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.FlowLayoutPanel FLP_List;
+        private Majorsilence.Forms.FlowLayoutPanel FLP_List;
     }
 }

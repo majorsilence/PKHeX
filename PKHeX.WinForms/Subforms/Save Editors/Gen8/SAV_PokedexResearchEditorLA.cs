@@ -1,6 +1,6 @@
 using System;
 using System.Collections.Generic;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using static PKHeX.Core.PokedexResearchTaskType8a;
 

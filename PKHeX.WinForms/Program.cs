@@ -1,7 +1,7 @@
 using System;
 using System.IO;
 using System.Threading;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 
 #if !DEBUG
@@ -54,15 +54,14 @@ internal static class Program
         SplashScreen? splash = null;
         if (!settings.Startup.SkipSplashScreen)
         {
-            // Show splash screen on a dedicated STA thread so it can pump its own message loop.
-            var splashThread = new Thread(() =>
-            {
-                splash = new SplashScreen();
-                Application.Run(splash);
-            })
-            { IsBackground = true };
-            splashThread.SetApartmentState(ApartmentState.STA);
-            splashThread.Start();
+            // Shown on the main thread, not a dedicated one. WinForms lets any thread own windows and
+            // pump its own message loop; Majorsilence.Forms runs on Avalonia, which has a single
+            // dispatcher for the process, so creating a window on a second thread threw
+            // "IDispatcherImpl belongs to a different thread" and aborted before anything appeared.
+            // The trade-off is that the splash no longer animates while Main is being constructed --
+            // that needed the second loop -- but it is shown and closed at the same points as before.
+            splash = new SplashScreen();
+            splash.Show();
         }
 
         var args = Environment.GetCommandLineArgs();

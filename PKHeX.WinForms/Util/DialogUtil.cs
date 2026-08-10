@@ -1,13 +1,16 @@
 using System.Collections.Generic;
 using System.IO;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 
 namespace PKHeX.WinForms;
 
 public static class DialogUtil
 {
-    extension(Control c)
+    // Widened from Control to IWin32Window: everything in here only ever uses `c` as a dialog owner,
+    // and Majorsilence.Forms.Form is not a Control (it derives from WindowBase), so a Control-typed
+    // receiver excluded every form -- which is what actually calls these.
+    extension(IWin32Window c)
     {
         public bool TrySelectIndex(string caption, string text, IReadOnlyList<string> options, out int index, int preSelect = -1)
         {
@@ -41,14 +44,14 @@ public static class DialogUtil
             return false;
         }
 
-        public DualDiffSelection SelectNewOld(string file, string asNew, string asOld)
+        public DualDiffSelection SelectNewOld(string file, string asNew, string asOld, string caption = "")
         {
             var taskButtonNew = new TaskDialogCommandLinkButton(asNew) { AllowCloseDialog = true };
             var taskButtonOld = new TaskDialogCommandLinkButton(asOld) { AllowCloseDialog = true };
 
             var page = new TaskDialogPage
             {
-                Caption = c.Name,
+                Caption = caption,
                 Text = Path.GetFileName(file),
                 Icon = TaskDialogIcon.Information,
                 Buttons = { taskButtonOld, taskButtonNew },

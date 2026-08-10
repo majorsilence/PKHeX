@@ -36,8 +36,8 @@ namespace PKHeX.WinForms
             // 
             dgData.AllowUserToAddRows = false;
             dgData.AllowUserToDeleteRows = false;
-            dgData.ClipboardCopyMode = System.Windows.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
-            dgData.Dock = System.Windows.Forms.DockStyle.Fill;
+            dgData.ClipboardCopyMode = Majorsilence.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
+            dgData.Dock = Majorsilence.Forms.DockStyle.Fill;
             dgData.Location = new System.Drawing.Point(0, 0);
             dgData.Name = "dgData";
             dgData.RowHeadersVisible = false;
@@ -47,14 +47,14 @@ namespace PKHeX.WinForms
             // 
             // ReportGrid
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(812, 461);
             Controls.Add(dgData);
             Icon = global::PKHeX.WinForms.Properties.Resources.Icon;
             Name = "ReportGrid";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Box Data Report";
-            FormClosing += new System.Windows.Forms.FormClosingEventHandler(PromptSaveCSV);
+            FormClosing += new Majorsilence.Forms.FormClosingEventHandler(PromptSaveCSV);
             ((System.ComponentModel.ISupportInitialize)(dgData)).EndInit();
             ResumeLayout(false);
 

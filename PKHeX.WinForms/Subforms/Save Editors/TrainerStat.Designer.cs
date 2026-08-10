@@ -1,4 +1,4 @@
-﻿namespace PKHeX.WinForms.Controls
+namespace PKHeX.WinForms.Controls
 {
     partial class TrainerStat
     {
@@ -29,11 +29,11 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            NUD_Stat = new System.Windows.Forms.NumericUpDown();
-            L_Offset = new System.Windows.Forms.Label();
-            L_Value = new System.Windows.Forms.Label();
-            CB_Stats = new System.Windows.Forms.ComboBox();
-            Tip = new System.Windows.Forms.ToolTip(components);
+            NUD_Stat = new Majorsilence.Forms.NumericUpDown();
+            L_Offset = new Majorsilence.Forms.Label();
+            L_Value = new Majorsilence.Forms.Label();
+            CB_Stats = new Majorsilence.Forms.ComboBox();
+            Tip = new Majorsilence.Forms.ToolTip(components);
             ((System.ComponentModel.ISupportInitialize)NUD_Stat).BeginInit();
             SuspendLayout();
             // 
@@ -47,14 +47,14 @@
             // 
             // L_Offset
             // 
-            L_Offset.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            L_Offset.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            L_Offset.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            L_Offset.Font = new Majorsilence.Forms.Drawing.Font("Courier New", 8.25F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point);
             L_Offset.Location = new System.Drawing.Point(3, 48);
             L_Offset.Name = "L_Offset";
             L_Offset.Size = new System.Drawing.Size(140, 20);
             L_Offset.TabIndex = 34;
             L_Offset.Text = "(offset)";
-            L_Offset.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_Offset.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_Value
             // 
@@ -67,9 +67,9 @@
             // 
             // CB_Stats
             // 
-            CB_Stats.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            CB_Stats.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             CB_Stats.DropDownHeight = 256;
-            CB_Stats.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_Stats.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_Stats.DropDownWidth = 200;
             CB_Stats.FormattingEnabled = true;
             CB_Stats.IntegralHeight = false;
@@ -81,7 +81,7 @@
             // 
             // TrainerStat
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             Controls.Add(NUD_Stat);
             Controls.Add(L_Offset);
             Controls.Add(L_Value);
@@ -95,10 +95,10 @@
 
         #endregion
 
-        private System.Windows.Forms.NumericUpDown NUD_Stat;
-        private System.Windows.Forms.Label L_Offset;
-        private System.Windows.Forms.Label L_Value;
-        private System.Windows.Forms.ComboBox CB_Stats;
-        private System.Windows.Forms.ToolTip Tip;
+        private Majorsilence.Forms.NumericUpDown NUD_Stat;
+        private Majorsilence.Forms.Label L_Offset;
+        private Majorsilence.Forms.Label L_Value;
+        private Majorsilence.Forms.ComboBox CB_Stats;
+        private Majorsilence.Forms.ToolTip Tip;
     }
 }

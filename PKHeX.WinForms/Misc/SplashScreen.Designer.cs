@@ -28,9 +28,9 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            L_Status = new System.Windows.Forms.Label();
-            L_Site = new System.Windows.Forms.Label();
-            PB_Icon = new System.Windows.Forms.PictureBox();
+            L_Status = new Majorsilence.Forms.Label();
+            L_Site = new Majorsilence.Forms.Label();
+            PB_Icon = new Majorsilence.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)PB_Icon).BeginInit();
             SuspendLayout();
             // 
@@ -55,7 +55,7 @@ namespace PKHeX.WinForms
             // PB_Icon
             // 
             PB_Icon.BackgroundImage = global::PKHeX.WinForms.Properties.Resources.Icon.ToBitmap();
-            PB_Icon.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            PB_Icon.BackgroundImageLayout = Majorsilence.Forms.ImageLayout.Stretch;
             PB_Icon.Location = new System.Drawing.Point(8, 8);
             PB_Icon.Name = "PB_Icon";
             PB_Icon.Size = new System.Drawing.Size(32, 32);
@@ -64,17 +64,17 @@ namespace PKHeX.WinForms
             // 
             // SplashScreen
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(160, 48);
             AutoSize = true;
             Controls.Add(PB_Icon);
             Controls.Add(L_Site);
             Controls.Add(L_Status);
-            FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.None;
             Icon = Properties.Resources.Icon;
             Name = "SplashScreen";
             Opacity = 0.5D;
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterScreen;
             FormClosing += SplashScreen_FormClosing;
             ((System.ComponentModel.ISupportInitialize)PB_Icon).EndInit();
             ResumeLayout(false);
@@ -83,8 +83,8 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.Label L_Site;
-        private System.Windows.Forms.PictureBox PB_Icon;
-        private System.Windows.Forms.Label L_Status;
+        private Majorsilence.Forms.Label L_Site;
+        private Majorsilence.Forms.PictureBox PB_Icon;
+        private Majorsilence.Forms.Label L_Status;
     }
 }

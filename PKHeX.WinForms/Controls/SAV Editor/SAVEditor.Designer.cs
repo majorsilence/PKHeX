@@ -33,89 +33,89 @@ namespace PKHeX.WinForms.Controls
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            tabBoxMulti = new System.Windows.Forms.TabControl();
-            Tab_Box = new System.Windows.Forms.TabPage();
-            B_PopoutBox = new System.Windows.Forms.Button();
-            PopoutMenu = new System.Windows.Forms.ContextMenuStrip(components);
-            Menu_PopoutBoxSingle = new System.Windows.Forms.ToolStripMenuItem();
-            Menu_PopoutBoxAll = new System.Windows.Forms.ToolStripMenuItem();
-            B_SearchBox = new System.Windows.Forms.Button();
+            tabBoxMulti = new Majorsilence.Forms.TabControl();
+            Tab_Box = new Majorsilence.Forms.TabPage();
+            B_PopoutBox = new Majorsilence.Forms.Button();
+            PopoutMenu = new Majorsilence.Forms.ContextMenuStrip(components);
+            Menu_PopoutBoxSingle = new Majorsilence.Forms.ToolStripMenuItem();
+            Menu_PopoutBoxAll = new Majorsilence.Forms.ToolStripMenuItem();
+            B_SearchBox = new Majorsilence.Forms.Button();
             Box = new BoxEditor();
-            Tab_PartyBattle = new System.Windows.Forms.TabPage();
+            Tab_PartyBattle = new Majorsilence.Forms.TabPage();
             SL_Party = new PartyEditor();
-            Tab_Other = new System.Windows.Forms.TabPage();
+            Tab_Other = new Majorsilence.Forms.TabPage();
             SL_Extra = new SlotList();
-            GB_Daycare = new System.Windows.Forms.GroupBox();
-            L_XP2 = new System.Windows.Forms.Label();
-            L_XP1 = new System.Windows.Forms.Label();
-            TB_Daycare2XP = new System.Windows.Forms.TextBox();
-            TB_Daycare1XP = new System.Windows.Forms.TextBox();
-            L_DC2 = new System.Windows.Forms.Label();
-            L_DC1 = new System.Windows.Forms.Label();
-            L_DaycareSeed = new System.Windows.Forms.Label();
-            TB_RNGSeed = new System.Windows.Forms.TextBox();
-            dcpkx2 = new System.Windows.Forms.PictureBox();
-            dcpkx1 = new System.Windows.Forms.PictureBox();
-            DayCare_HasEgg = new System.Windows.Forms.CheckBox();
-            L_ReadOnlyOther = new System.Windows.Forms.Label();
-            Tab_SAV = new System.Windows.Forms.TabPage();
-            TLP_SAVEditor = new System.Windows.Forms.TableLayoutPanel();
-            FLP_SAVToolsMisc = new System.Windows.Forms.FlowLayoutPanel();
-            B_SaveBoxBin = new System.Windows.Forms.Button();
-            B_VerifyCHK = new System.Windows.Forms.Button();
-            B_VerifySaveEntities = new System.Windows.Forms.Button();
-            Menu_ExportBAK = new System.Windows.Forms.Button();
-            B_JPEG = new System.Windows.Forms.Button();
-            B_ConvertKorean = new System.Windows.Forms.Button();
-            FLP_SAVtools = new System.Windows.Forms.FlowLayoutPanel();
-            B_OpenTrainerInfo = new System.Windows.Forms.Button();
-            B_OpenItemPouch = new System.Windows.Forms.Button();
-            B_OpenBoxLayout = new System.Windows.Forms.Button();
-            B_OpenWondercards = new System.Windows.Forms.Button();
-            B_OpenOPowers = new System.Windows.Forms.Button();
-            B_OpenEventFlags = new System.Windows.Forms.Button();
-            B_OpenPokedex = new System.Windows.Forms.Button();
-            B_OpenLinkInfo = new System.Windows.Forms.Button();
-            B_OpenBerryField = new System.Windows.Forms.Button();
-            B_OpenPokeblocks = new System.Windows.Forms.Button();
-            B_OpenSecretBase = new System.Windows.Forms.Button();
-            B_OpenPokepuffs = new System.Windows.Forms.Button();
-            B_OpenSuperTraining = new System.Windows.Forms.Button();
-            B_OpenHallofFame = new System.Windows.Forms.Button();
-            B_OUTPasserby = new System.Windows.Forms.Button();
-            B_DLC = new System.Windows.Forms.Button();
-            B_Donuts = new System.Windows.Forms.Button();
-            B_OpenPokeBeans = new System.Windows.Forms.Button();
-            B_CellsStickers = new System.Windows.Forms.Button();
-            B_OpenMiscEditor = new System.Windows.Forms.Button();
-            B_OpenHoneyTreeEditor = new System.Windows.Forms.Button();
-            B_OpenFriendSafari = new System.Windows.Forms.Button();
-            B_OpenRTCEditor = new System.Windows.Forms.Button();
-            B_OpenUGSEditor = new System.Windows.Forms.Button();
-            B_OpenGeonetEditor = new System.Windows.Forms.Button();
-            B_OpenUnityTowerEditor = new System.Windows.Forms.Button();
-            B_OpenJoinAvenueEditor = new System.Windows.Forms.Button();
-            B_OpenPokeathlon = new System.Windows.Forms.Button();
-            B_OpenMedalsEditor = new System.Windows.Forms.Button();
-            B_OpenChatterEditor = new System.Windows.Forms.Button();
-            B_Roamer = new System.Windows.Forms.Button();
-            B_FestivalPlaza = new System.Windows.Forms.Button();
-            B_MailBox = new System.Windows.Forms.Button();
-            B_OpenApricorn = new System.Windows.Forms.Button();
-            B_Raids = new System.Windows.Forms.Button();
-            B_RaidsDLC1 = new System.Windows.Forms.Button();
-            B_RaidsDLC2 = new System.Windows.Forms.Button();
-            B_Blocks = new System.Windows.Forms.Button();
-            B_OtherSlots = new System.Windows.Forms.Button();
-            B_OpenSealStickers = new System.Windows.Forms.Button();
-            B_Poffins = new System.Windows.Forms.Button();
-            B_RaidsSevenStar = new System.Windows.Forms.Button();
-            B_OpenBattlePass = new System.Windows.Forms.Button();
-            B_OpenGear = new System.Windows.Forms.Button();
-            B_OpenFashion = new System.Windows.Forms.Button();
-            B_OpenGlobalLink = new System.Windows.Forms.Button();
-            L_SaveSlot = new System.Windows.Forms.Label();
-            CB_SaveSlot = new System.Windows.Forms.ComboBox();
+            GB_Daycare = new Majorsilence.Forms.GroupBox();
+            L_XP2 = new Majorsilence.Forms.Label();
+            L_XP1 = new Majorsilence.Forms.Label();
+            TB_Daycare2XP = new Majorsilence.Forms.TextBox();
+            TB_Daycare1XP = new Majorsilence.Forms.TextBox();
+            L_DC2 = new Majorsilence.Forms.Label();
+            L_DC1 = new Majorsilence.Forms.Label();
+            L_DaycareSeed = new Majorsilence.Forms.Label();
+            TB_RNGSeed = new Majorsilence.Forms.TextBox();
+            dcpkx2 = new Majorsilence.Forms.PictureBox();
+            dcpkx1 = new Majorsilence.Forms.PictureBox();
+            DayCare_HasEgg = new Majorsilence.Forms.CheckBox();
+            L_ReadOnlyOther = new Majorsilence.Forms.Label();
+            Tab_SAV = new Majorsilence.Forms.TabPage();
+            TLP_SAVEditor = new Majorsilence.Forms.TableLayoutPanel();
+            FLP_SAVToolsMisc = new Majorsilence.Forms.FlowLayoutPanel();
+            B_SaveBoxBin = new Majorsilence.Forms.Button();
+            B_VerifyCHK = new Majorsilence.Forms.Button();
+            B_VerifySaveEntities = new Majorsilence.Forms.Button();
+            Menu_ExportBAK = new Majorsilence.Forms.Button();
+            B_JPEG = new Majorsilence.Forms.Button();
+            B_ConvertKorean = new Majorsilence.Forms.Button();
+            FLP_SAVtools = new Majorsilence.Forms.FlowLayoutPanel();
+            B_OpenTrainerInfo = new Majorsilence.Forms.Button();
+            B_OpenItemPouch = new Majorsilence.Forms.Button();
+            B_OpenBoxLayout = new Majorsilence.Forms.Button();
+            B_OpenWondercards = new Majorsilence.Forms.Button();
+            B_OpenOPowers = new Majorsilence.Forms.Button();
+            B_OpenEventFlags = new Majorsilence.Forms.Button();
+            B_OpenPokedex = new Majorsilence.Forms.Button();
+            B_OpenLinkInfo = new Majorsilence.Forms.Button();
+            B_OpenBerryField = new Majorsilence.Forms.Button();
+            B_OpenPokeblocks = new Majorsilence.Forms.Button();
+            B_OpenSecretBase = new Majorsilence.Forms.Button();
+            B_OpenPokepuffs = new Majorsilence.Forms.Button();
+            B_OpenSuperTraining = new Majorsilence.Forms.Button();
+            B_OpenHallofFame = new Majorsilence.Forms.Button();
+            B_OUTPasserby = new Majorsilence.Forms.Button();
+            B_DLC = new Majorsilence.Forms.Button();
+            B_Donuts = new Majorsilence.Forms.Button();
+            B_OpenPokeBeans = new Majorsilence.Forms.Button();
+            B_CellsStickers = new Majorsilence.Forms.Button();
+            B_OpenMiscEditor = new Majorsilence.Forms.Button();
+            B_OpenHoneyTreeEditor = new Majorsilence.Forms.Button();
+            B_OpenFriendSafari = new Majorsilence.Forms.Button();
+            B_OpenRTCEditor = new Majorsilence.Forms.Button();
+            B_OpenUGSEditor = new Majorsilence.Forms.Button();
+            B_OpenGeonetEditor = new Majorsilence.Forms.Button();
+            B_OpenUnityTowerEditor = new Majorsilence.Forms.Button();
+            B_OpenJoinAvenueEditor = new Majorsilence.Forms.Button();
+            B_OpenPokeathlon = new Majorsilence.Forms.Button();
+            B_OpenMedalsEditor = new Majorsilence.Forms.Button();
+            B_OpenChatterEditor = new Majorsilence.Forms.Button();
+            B_Roamer = new Majorsilence.Forms.Button();
+            B_FestivalPlaza = new Majorsilence.Forms.Button();
+            B_MailBox = new Majorsilence.Forms.Button();
+            B_OpenApricorn = new Majorsilence.Forms.Button();
+            B_Raids = new Majorsilence.Forms.Button();
+            B_RaidsDLC1 = new Majorsilence.Forms.Button();
+            B_RaidsDLC2 = new Majorsilence.Forms.Button();
+            B_Blocks = new Majorsilence.Forms.Button();
+            B_OtherSlots = new Majorsilence.Forms.Button();
+            B_OpenSealStickers = new Majorsilence.Forms.Button();
+            B_Poffins = new Majorsilence.Forms.Button();
+            B_RaidsSevenStar = new Majorsilence.Forms.Button();
+            B_OpenBattlePass = new Majorsilence.Forms.Button();
+            B_OpenGear = new Majorsilence.Forms.Button();
+            B_OpenFashion = new Majorsilence.Forms.Button();
+            B_OpenGlobalLink = new Majorsilence.Forms.Button();
+            L_SaveSlot = new Majorsilence.Forms.Label();
+            CB_SaveSlot = new Majorsilence.Forms.ComboBox();
             tabBoxMulti.SuspendLayout();
             Tab_Box.SuspendLayout();
             PopoutMenu.SuspendLayout();
@@ -137,7 +137,7 @@ namespace PKHeX.WinForms.Controls
             tabBoxMulti.Controls.Add(Tab_PartyBattle);
             tabBoxMulti.Controls.Add(Tab_Other);
             tabBoxMulti.Controls.Add(Tab_SAV);
-            tabBoxMulti.Dock = System.Windows.Forms.DockStyle.Fill;
+            tabBoxMulti.Dock = Majorsilence.Forms.DockStyle.Fill;
             tabBoxMulti.Location = new System.Drawing.Point(0, 0);
             tabBoxMulti.Name = "tabBoxMulti";
             tabBoxMulti.SelectedIndex = 0;
@@ -158,7 +158,7 @@ namespace PKHeX.WinForms.Controls
             Tab_Box.Controls.Add(Box);
             Tab_Box.Location = new System.Drawing.Point(4, 26);
             Tab_Box.Name = "Tab_Box";
-            Tab_Box.Padding = new System.Windows.Forms.Padding(3);
+            Tab_Box.Padding = new Majorsilence.Forms.Padding(3);
             Tab_Box.Size = new System.Drawing.Size(441, 333);
             Tab_Box.TabIndex = 0;
             Tab_Box.Text = "Box";
@@ -169,7 +169,7 @@ namespace PKHeX.WinForms.Controls
             B_PopoutBox.ContextMenuStrip = PopoutMenu;
             B_PopoutBox.Image = Properties.Resources.popout;
             B_PopoutBox.Location = new System.Drawing.Point(3, 15);
-            B_PopoutBox.Margin = new System.Windows.Forms.Padding(0);
+            B_PopoutBox.Margin = new Majorsilence.Forms.Padding(0);
             B_PopoutBox.Name = "B_PopoutBox";
             B_PopoutBox.Size = new System.Drawing.Size(24, 24);
             B_PopoutBox.TabIndex = 3;
@@ -178,7 +178,7 @@ namespace PKHeX.WinForms.Controls
             // 
             // PopoutMenu
             // 
-            PopoutMenu.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { Menu_PopoutBoxSingle, Menu_PopoutBoxAll });
+            PopoutMenu.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] { Menu_PopoutBoxSingle, Menu_PopoutBoxAll });
             PopoutMenu.Name = "PopoutMenu";
             PopoutMenu.Size = new System.Drawing.Size(137, 48);
             // 
@@ -200,10 +200,10 @@ namespace PKHeX.WinForms.Controls
             // 
             // B_SearchBox
             // 
-            B_SearchBox.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            B_SearchBox.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             B_SearchBox.Image = Properties.Resources.other;
             B_SearchBox.Location = new System.Drawing.Point(414, 15);
-            B_SearchBox.Margin = new System.Windows.Forms.Padding(0);
+            B_SearchBox.Margin = new Majorsilence.Forms.Padding(0);
             B_SearchBox.Name = "B_SearchBox";
             B_SearchBox.Size = new System.Drawing.Size(24, 24);
             B_SearchBox.TabIndex = 2;
@@ -232,7 +232,7 @@ namespace PKHeX.WinForms.Controls
             Tab_PartyBattle.Controls.Add(SL_Party);
             Tab_PartyBattle.Location = new System.Drawing.Point(4, 26);
             Tab_PartyBattle.Name = "Tab_PartyBattle";
-            Tab_PartyBattle.Padding = new System.Windows.Forms.Padding(3);
+            Tab_PartyBattle.Padding = new Majorsilence.Forms.Padding(3);
             Tab_PartyBattle.Size = new System.Drawing.Size(441, 333);
             Tab_PartyBattle.TabIndex = 1;
             Tab_PartyBattle.Text = "Party";
@@ -262,7 +262,7 @@ namespace PKHeX.WinForms.Controls
             // 
             // SL_Extra
             // 
-            SL_Extra.Dock = System.Windows.Forms.DockStyle.Right;
+            SL_Extra.Dock = Majorsilence.Forms.DockStyle.Right;
             SL_Extra.FlagIllegal = false;
             SL_Extra.Location = new System.Drawing.Point(337, 0);
             SL_Extra.Name = "SL_Extra";
@@ -298,7 +298,7 @@ namespace PKHeX.WinForms.Controls
             L_XP2.Size = new System.Drawing.Size(40, 24);
             L_XP2.TabIndex = 17;
             L_XP2.Text = "+XP:";
-            L_XP2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            L_XP2.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // L_XP1
             // 
@@ -307,7 +307,7 @@ namespace PKHeX.WinForms.Controls
             L_XP1.Size = new System.Drawing.Size(40, 24);
             L_XP1.TabIndex = 16;
             L_XP1.Text = "+XP:";
-            L_XP1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            L_XP1.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleLeft;
             // 
             // TB_Daycare2XP
             // 
@@ -350,11 +350,11 @@ namespace PKHeX.WinForms.Controls
             L_DaycareSeed.Size = new System.Drawing.Size(48, 24);
             L_DaycareSeed.TabIndex = 9;
             L_DaycareSeed.Text = "Seed:";
-            L_DaycareSeed.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_DaycareSeed.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // TB_RNGSeed
             // 
-            TB_RNGSeed.Font = new System.Drawing.Font("Courier New", 8.25F);
+            TB_RNGSeed.Font = new Majorsilence.Forms.Drawing.Font("Courier New", 8.25F);
             TB_RNGSeed.Location = new System.Drawing.Point(64, 168);
             TB_RNGSeed.MaxLength = 16;
             TB_RNGSeed.Name = "TB_RNGSeed";
@@ -365,21 +365,21 @@ namespace PKHeX.WinForms.Controls
             // 
             // dcpkx2
             // 
-            dcpkx2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            dcpkx2.BorderStyle = Majorsilence.Forms.BorderStyle.FixedSingle;
             dcpkx2.Location = new System.Drawing.Point(8, 80);
             dcpkx2.Name = "dcpkx2";
             dcpkx2.Size = new System.Drawing.Size(70, 58);
-            dcpkx2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize;
+            dcpkx2.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.AutoSize;
             dcpkx2.TabIndex = 11;
             dcpkx2.TabStop = false;
             // 
             // dcpkx1
             // 
-            dcpkx1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            dcpkx1.BorderStyle = Majorsilence.Forms.BorderStyle.FixedSingle;
             dcpkx1.Location = new System.Drawing.Point(8, 16);
             dcpkx1.Name = "dcpkx1";
             dcpkx1.Size = new System.Drawing.Size(70, 58);
-            dcpkx1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize;
+            dcpkx1.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.AutoSize;
             dcpkx1.TabIndex = 10;
             dcpkx1.TabStop = false;
             // 
@@ -402,7 +402,7 @@ namespace PKHeX.WinForms.Controls
             L_ReadOnlyOther.Size = new System.Drawing.Size(176, 24);
             L_ReadOnlyOther.TabIndex = 29;
             L_ReadOnlyOther.Text = "This tab is read only.";
-            L_ReadOnlyOther.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            L_ReadOnlyOther.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleCenter;
             // 
             // Tab_SAV
             // 
@@ -417,26 +417,26 @@ namespace PKHeX.WinForms.Controls
             // TLP_SAVEditor
             // 
             TLP_SAVEditor.ColumnCount = 2;
-            TLP_SAVEditor.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
-            TLP_SAVEditor.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            TLP_SAVEditor.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
+            TLP_SAVEditor.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 100F));
             TLP_SAVEditor.Controls.Add(FLP_SAVToolsMisc, 0, 0);
             TLP_SAVEditor.Controls.Add(FLP_SAVtools, 0, 3);
             TLP_SAVEditor.Controls.Add(L_SaveSlot, 0, 1);
             TLP_SAVEditor.Controls.Add(CB_SaveSlot, 1, 1);
-            TLP_SAVEditor.Dock = System.Windows.Forms.DockStyle.Fill;
+            TLP_SAVEditor.Dock = Majorsilence.Forms.DockStyle.Fill;
             TLP_SAVEditor.Location = new System.Drawing.Point(0, 0);
             TLP_SAVEditor.Name = "TLP_SAVEditor";
             TLP_SAVEditor.RowCount = 4;
-            TLP_SAVEditor.RowStyles.Add(new System.Windows.Forms.RowStyle());
-            TLP_SAVEditor.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
-            TLP_SAVEditor.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 12F));
-            TLP_SAVEditor.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            TLP_SAVEditor.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            TLP_SAVEditor.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Absolute, 40F));
+            TLP_SAVEditor.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Absolute, 12F));
+            TLP_SAVEditor.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Percent, 100F));
             TLP_SAVEditor.Size = new System.Drawing.Size(441, 333);
             TLP_SAVEditor.TabIndex = 105;
             // 
             // FLP_SAVToolsMisc
             // 
-            FLP_SAVToolsMisc.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            FLP_SAVToolsMisc.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
             TLP_SAVEditor.SetColumnSpan(FLP_SAVToolsMisc, 2);
             FLP_SAVToolsMisc.Controls.Add(B_SaveBoxBin);
             FLP_SAVToolsMisc.Controls.Add(B_VerifyCHK);
@@ -444,9 +444,9 @@ namespace PKHeX.WinForms.Controls
             FLP_SAVToolsMisc.Controls.Add(Menu_ExportBAK);
             FLP_SAVToolsMisc.Controls.Add(B_JPEG);
             FLP_SAVToolsMisc.Controls.Add(B_ConvertKorean);
-            FLP_SAVToolsMisc.Dock = System.Windows.Forms.DockStyle.Fill;
+            FLP_SAVToolsMisc.Dock = Majorsilence.Forms.DockStyle.Fill;
             FLP_SAVToolsMisc.Location = new System.Drawing.Point(0, 0);
-            FLP_SAVToolsMisc.Margin = new System.Windows.Forms.Padding(0);
+            FLP_SAVToolsMisc.Margin = new Majorsilence.Forms.Padding(0);
             FLP_SAVToolsMisc.Name = "FLP_SAVToolsMisc";
             FLP_SAVToolsMisc.Size = new System.Drawing.Size(441, 54);
             FLP_SAVToolsMisc.TabIndex = 104;
@@ -454,10 +454,10 @@ namespace PKHeX.WinForms.Controls
             // B_SaveBoxBin
             // 
             B_SaveBoxBin.AutoSize = true;
-            B_SaveBoxBin.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            B_SaveBoxBin.Dock = System.Windows.Forms.DockStyle.Fill;
+            B_SaveBoxBin.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
+            B_SaveBoxBin.Dock = Majorsilence.Forms.DockStyle.Fill;
             B_SaveBoxBin.Location = new System.Drawing.Point(0, 0);
-            B_SaveBoxBin.Margin = new System.Windows.Forms.Padding(0);
+            B_SaveBoxBin.Margin = new Majorsilence.Forms.Padding(0);
             B_SaveBoxBin.Name = "B_SaveBoxBin";
             B_SaveBoxBin.Size = new System.Drawing.Size(119, 27);
             B_SaveBoxBin.TabIndex = 1;
@@ -467,11 +467,11 @@ namespace PKHeX.WinForms.Controls
             // 
             // B_VerifyCHK
             // 
-            B_VerifyCHK.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            B_VerifyCHK.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             B_VerifyCHK.AutoSize = true;
-            B_VerifyCHK.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            B_VerifyCHK.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
             B_VerifyCHK.Location = new System.Drawing.Point(119, 0);
-            B_VerifyCHK.Margin = new System.Windows.Forms.Padding(0);
+            B_VerifyCHK.Margin = new Majorsilence.Forms.Padding(0);
             B_VerifyCHK.Name = "B_VerifyCHK";
             B_VerifyCHK.Size = new System.Drawing.Size(118, 27);
             B_VerifyCHK.TabIndex = 2;
@@ -482,9 +482,9 @@ namespace PKHeX.WinForms.Controls
             // B_VerifySaveEntities
             // 
             B_VerifySaveEntities.AutoSize = true;
-            B_VerifySaveEntities.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            B_VerifySaveEntities.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
             B_VerifySaveEntities.Location = new System.Drawing.Point(237, 0);
-            B_VerifySaveEntities.Margin = new System.Windows.Forms.Padding(0);
+            B_VerifySaveEntities.Margin = new Majorsilence.Forms.Padding(0);
             B_VerifySaveEntities.Name = "B_VerifySaveEntities";
             B_VerifySaveEntities.Size = new System.Drawing.Size(105, 27);
             B_VerifySaveEntities.TabIndex = 3;
@@ -495,9 +495,9 @@ namespace PKHeX.WinForms.Controls
             // Menu_ExportBAK
             // 
             Menu_ExportBAK.AutoSize = true;
-            Menu_ExportBAK.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            Menu_ExportBAK.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
             Menu_ExportBAK.Location = new System.Drawing.Point(0, 27);
-            Menu_ExportBAK.Margin = new System.Windows.Forms.Padding(0);
+            Menu_ExportBAK.Margin = new Majorsilence.Forms.Padding(0);
             Menu_ExportBAK.Name = "Menu_ExportBAK";
             Menu_ExportBAK.Size = new System.Drawing.Size(101, 27);
             Menu_ExportBAK.TabIndex = 4;
@@ -508,9 +508,9 @@ namespace PKHeX.WinForms.Controls
             // B_JPEG
             // 
             B_JPEG.AutoSize = true;
-            B_JPEG.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            B_JPEG.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
             B_JPEG.Location = new System.Drawing.Point(101, 27);
-            B_JPEG.Margin = new System.Windows.Forms.Padding(0);
+            B_JPEG.Margin = new Majorsilence.Forms.Padding(0);
             B_JPEG.Name = "B_JPEG";
             B_JPEG.Size = new System.Drawing.Size(106, 27);
             B_JPEG.TabIndex = 5;
@@ -521,9 +521,9 @@ namespace PKHeX.WinForms.Controls
             // B_ConvertKorean
             // 
             B_ConvertKorean.AutoSize = true;
-            B_ConvertKorean.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            B_ConvertKorean.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
             B_ConvertKorean.Location = new System.Drawing.Point(207, 27);
-            B_ConvertKorean.Margin = new System.Windows.Forms.Padding(0);
+            B_ConvertKorean.Margin = new Majorsilence.Forms.Padding(0);
             B_ConvertKorean.Name = "B_ConvertKorean";
             B_ConvertKorean.Size = new System.Drawing.Size(160, 27);
             B_ConvertKorean.TabIndex = 6;
@@ -581,9 +581,9 @@ namespace PKHeX.WinForms.Controls
             FLP_SAVtools.Controls.Add(B_OpenGear);
             FLP_SAVtools.Controls.Add(B_OpenFashion);
             FLP_SAVtools.Controls.Add(B_OpenGlobalLink);
-            FLP_SAVtools.Dock = System.Windows.Forms.DockStyle.Fill;
+            FLP_SAVtools.Dock = Majorsilence.Forms.DockStyle.Fill;
             FLP_SAVtools.Location = new System.Drawing.Point(0, 106);
-            FLP_SAVtools.Margin = new System.Windows.Forms.Padding(0);
+            FLP_SAVtools.Margin = new Majorsilence.Forms.Padding(0);
             FLP_SAVtools.Name = "FLP_SAVtools";
             FLP_SAVtools.Size = new System.Drawing.Size(441, 227);
             FLP_SAVtools.TabIndex = 101;
@@ -591,7 +591,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenTrainerInfo
             // 
             B_OpenTrainerInfo.Location = new System.Drawing.Point(2, 2);
-            B_OpenTrainerInfo.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenTrainerInfo.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenTrainerInfo.Name = "B_OpenTrainerInfo";
             B_OpenTrainerInfo.Size = new System.Drawing.Size(128, 44);
             B_OpenTrainerInfo.TabIndex = 1;
@@ -602,7 +602,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenItemPouch
             // 
             B_OpenItemPouch.Location = new System.Drawing.Point(134, 2);
-            B_OpenItemPouch.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenItemPouch.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenItemPouch.Name = "B_OpenItemPouch";
             B_OpenItemPouch.Size = new System.Drawing.Size(128, 44);
             B_OpenItemPouch.TabIndex = 1;
@@ -613,7 +613,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenBoxLayout
             // 
             B_OpenBoxLayout.Location = new System.Drawing.Point(266, 2);
-            B_OpenBoxLayout.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenBoxLayout.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenBoxLayout.Name = "B_OpenBoxLayout";
             B_OpenBoxLayout.Size = new System.Drawing.Size(128, 44);
             B_OpenBoxLayout.TabIndex = 1;
@@ -624,7 +624,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenWondercards
             // 
             B_OpenWondercards.Location = new System.Drawing.Point(2, 50);
-            B_OpenWondercards.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenWondercards.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenWondercards.Name = "B_OpenWondercards";
             B_OpenWondercards.Size = new System.Drawing.Size(128, 44);
             B_OpenWondercards.TabIndex = 1;
@@ -635,7 +635,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenOPowers
             // 
             B_OpenOPowers.Location = new System.Drawing.Point(134, 50);
-            B_OpenOPowers.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenOPowers.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenOPowers.Name = "B_OpenOPowers";
             B_OpenOPowers.Size = new System.Drawing.Size(128, 44);
             B_OpenOPowers.TabIndex = 1;
@@ -646,7 +646,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenEventFlags
             // 
             B_OpenEventFlags.Location = new System.Drawing.Point(266, 50);
-            B_OpenEventFlags.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenEventFlags.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenEventFlags.Name = "B_OpenEventFlags";
             B_OpenEventFlags.Size = new System.Drawing.Size(128, 44);
             B_OpenEventFlags.TabIndex = 1;
@@ -657,7 +657,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenPokedex
             // 
             B_OpenPokedex.Location = new System.Drawing.Point(2, 98);
-            B_OpenPokedex.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenPokedex.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenPokedex.Name = "B_OpenPokedex";
             B_OpenPokedex.Size = new System.Drawing.Size(128, 44);
             B_OpenPokedex.TabIndex = 1;
@@ -668,7 +668,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenLinkInfo
             // 
             B_OpenLinkInfo.Location = new System.Drawing.Point(134, 98);
-            B_OpenLinkInfo.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenLinkInfo.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenLinkInfo.Name = "B_OpenLinkInfo";
             B_OpenLinkInfo.Size = new System.Drawing.Size(128, 44);
             B_OpenLinkInfo.TabIndex = 1;
@@ -679,7 +679,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenBerryField
             // 
             B_OpenBerryField.Location = new System.Drawing.Point(266, 98);
-            B_OpenBerryField.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenBerryField.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenBerryField.Name = "B_OpenBerryField";
             B_OpenBerryField.Size = new System.Drawing.Size(128, 44);
             B_OpenBerryField.TabIndex = 1;
@@ -690,7 +690,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenPokeblocks
             // 
             B_OpenPokeblocks.Location = new System.Drawing.Point(2, 146);
-            B_OpenPokeblocks.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenPokeblocks.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenPokeblocks.Name = "B_OpenPokeblocks";
             B_OpenPokeblocks.Size = new System.Drawing.Size(128, 44);
             B_OpenPokeblocks.TabIndex = 1;
@@ -702,7 +702,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenSecretBase
             // 
             B_OpenSecretBase.Location = new System.Drawing.Point(134, 146);
-            B_OpenSecretBase.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenSecretBase.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenSecretBase.Name = "B_OpenSecretBase";
             B_OpenSecretBase.Size = new System.Drawing.Size(128, 44);
             B_OpenSecretBase.TabIndex = 1;
@@ -714,7 +714,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenPokepuffs
             // 
             B_OpenPokepuffs.Location = new System.Drawing.Point(266, 146);
-            B_OpenPokepuffs.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenPokepuffs.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenPokepuffs.Name = "B_OpenPokepuffs";
             B_OpenPokepuffs.Size = new System.Drawing.Size(128, 44);
             B_OpenPokepuffs.TabIndex = 1;
@@ -725,7 +725,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenSuperTraining
             // 
             B_OpenSuperTraining.Location = new System.Drawing.Point(2, 194);
-            B_OpenSuperTraining.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenSuperTraining.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenSuperTraining.Name = "B_OpenSuperTraining";
             B_OpenSuperTraining.Size = new System.Drawing.Size(128, 44);
             B_OpenSuperTraining.TabIndex = 1;
@@ -736,7 +736,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenHallofFame
             // 
             B_OpenHallofFame.Location = new System.Drawing.Point(134, 194);
-            B_OpenHallofFame.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenHallofFame.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenHallofFame.Name = "B_OpenHallofFame";
             B_OpenHallofFame.Size = new System.Drawing.Size(128, 44);
             B_OpenHallofFame.TabIndex = 1;
@@ -747,7 +747,7 @@ namespace PKHeX.WinForms.Controls
             // B_OUTPasserby
             // 
             B_OUTPasserby.Location = new System.Drawing.Point(266, 194);
-            B_OUTPasserby.Margin = new System.Windows.Forms.Padding(2);
+            B_OUTPasserby.Margin = new Majorsilence.Forms.Padding(2);
             B_OUTPasserby.Name = "B_OUTPasserby";
             B_OUTPasserby.Size = new System.Drawing.Size(128, 44);
             B_OUTPasserby.TabIndex = 1;
@@ -758,7 +758,7 @@ namespace PKHeX.WinForms.Controls
             // B_DLC
             // 
             B_DLC.Location = new System.Drawing.Point(2, 242);
-            B_DLC.Margin = new System.Windows.Forms.Padding(2);
+            B_DLC.Margin = new Majorsilence.Forms.Padding(2);
             B_DLC.Name = "B_DLC";
             B_DLC.Size = new System.Drawing.Size(128, 44);
             B_DLC.TabIndex = 1;
@@ -769,7 +769,7 @@ namespace PKHeX.WinForms.Controls
             // B_Donuts
             // 
             B_Donuts.Location = new System.Drawing.Point(134, 242);
-            B_Donuts.Margin = new System.Windows.Forms.Padding(2);
+            B_Donuts.Margin = new Majorsilence.Forms.Padding(2);
             B_Donuts.Name = "B_Donuts";
             B_Donuts.Size = new System.Drawing.Size(128, 44);
             B_Donuts.TabIndex = 11;
@@ -780,7 +780,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenPokeBeans
             // 
             B_OpenPokeBeans.Location = new System.Drawing.Point(266, 242);
-            B_OpenPokeBeans.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenPokeBeans.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenPokeBeans.Name = "B_OpenPokeBeans";
             B_OpenPokeBeans.Size = new System.Drawing.Size(128, 44);
             B_OpenPokeBeans.TabIndex = 1;
@@ -791,7 +791,7 @@ namespace PKHeX.WinForms.Controls
             // B_CellsStickers
             // 
             B_CellsStickers.Location = new System.Drawing.Point(2, 290);
-            B_CellsStickers.Margin = new System.Windows.Forms.Padding(2);
+            B_CellsStickers.Margin = new Majorsilence.Forms.Padding(2);
             B_CellsStickers.Name = "B_CellsStickers";
             B_CellsStickers.Size = new System.Drawing.Size(128, 44);
             B_CellsStickers.TabIndex = 1;
@@ -802,7 +802,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenMiscEditor
             // 
             B_OpenMiscEditor.Location = new System.Drawing.Point(134, 290);
-            B_OpenMiscEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenMiscEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenMiscEditor.Name = "B_OpenMiscEditor";
             B_OpenMiscEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenMiscEditor.TabIndex = 1;
@@ -813,7 +813,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenHoneyTreeEditor
             // 
             B_OpenHoneyTreeEditor.Location = new System.Drawing.Point(266, 290);
-            B_OpenHoneyTreeEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenHoneyTreeEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenHoneyTreeEditor.Name = "B_OpenHoneyTreeEditor";
             B_OpenHoneyTreeEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenHoneyTreeEditor.TabIndex = 1;
@@ -824,7 +824,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenFriendSafari
             // 
             B_OpenFriendSafari.Location = new System.Drawing.Point(2, 338);
-            B_OpenFriendSafari.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenFriendSafari.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenFriendSafari.Name = "B_OpenFriendSafari";
             B_OpenFriendSafari.Size = new System.Drawing.Size(128, 44);
             B_OpenFriendSafari.TabIndex = 1;
@@ -835,7 +835,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenRTCEditor
             // 
             B_OpenRTCEditor.Location = new System.Drawing.Point(134, 338);
-            B_OpenRTCEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenRTCEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenRTCEditor.Name = "B_OpenRTCEditor";
             B_OpenRTCEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenRTCEditor.TabIndex = 1;
@@ -846,7 +846,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenUGSEditor
             // 
             B_OpenUGSEditor.Location = new System.Drawing.Point(266, 338);
-            B_OpenUGSEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenUGSEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenUGSEditor.Name = "B_OpenUGSEditor";
             B_OpenUGSEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenUGSEditor.TabIndex = 1;
@@ -857,7 +857,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenGeonetEditor
             // 
             B_OpenGeonetEditor.Location = new System.Drawing.Point(2, 386);
-            B_OpenGeonetEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenGeonetEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenGeonetEditor.Name = "B_OpenGeonetEditor";
             B_OpenGeonetEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenGeonetEditor.TabIndex = 1;
@@ -868,7 +868,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenUnityTowerEditor
             // 
             B_OpenUnityTowerEditor.Location = new System.Drawing.Point(134, 386);
-            B_OpenUnityTowerEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenUnityTowerEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenUnityTowerEditor.Name = "B_OpenUnityTowerEditor";
             B_OpenUnityTowerEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenUnityTowerEditor.TabIndex = 1;
@@ -879,7 +879,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenJoinAvenueEditor
             // 
             B_OpenJoinAvenueEditor.Location = new System.Drawing.Point(266, 386);
-            B_OpenJoinAvenueEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenJoinAvenueEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenJoinAvenueEditor.Name = "B_OpenJoinAvenueEditor";
             B_OpenJoinAvenueEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenJoinAvenueEditor.TabIndex = 1;
@@ -890,7 +890,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenPokeathlon
             // 
             B_OpenPokeathlon.Location = new System.Drawing.Point(2, 434);
-            B_OpenPokeathlon.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenPokeathlon.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenPokeathlon.Name = "B_OpenPokeathlon";
             B_OpenPokeathlon.Size = new System.Drawing.Size(128, 44);
             B_OpenPokeathlon.TabIndex = 1;
@@ -901,7 +901,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenMedalsEditor
             // 
             B_OpenMedalsEditor.Location = new System.Drawing.Point(134, 434);
-            B_OpenMedalsEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenMedalsEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenMedalsEditor.Name = "B_OpenMedalsEditor";
             B_OpenMedalsEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenMedalsEditor.TabIndex = 1;
@@ -912,7 +912,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenChatterEditor
             // 
             B_OpenChatterEditor.Location = new System.Drawing.Point(266, 434);
-            B_OpenChatterEditor.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenChatterEditor.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenChatterEditor.Name = "B_OpenChatterEditor";
             B_OpenChatterEditor.Size = new System.Drawing.Size(128, 44);
             B_OpenChatterEditor.TabIndex = 1;
@@ -923,7 +923,7 @@ namespace PKHeX.WinForms.Controls
             // B_Roamer
             // 
             B_Roamer.Location = new System.Drawing.Point(2, 482);
-            B_Roamer.Margin = new System.Windows.Forms.Padding(2);
+            B_Roamer.Margin = new Majorsilence.Forms.Padding(2);
             B_Roamer.Name = "B_Roamer";
             B_Roamer.Size = new System.Drawing.Size(128, 44);
             B_Roamer.TabIndex = 1;
@@ -934,7 +934,7 @@ namespace PKHeX.WinForms.Controls
             // B_FestivalPlaza
             // 
             B_FestivalPlaza.Location = new System.Drawing.Point(134, 482);
-            B_FestivalPlaza.Margin = new System.Windows.Forms.Padding(2);
+            B_FestivalPlaza.Margin = new Majorsilence.Forms.Padding(2);
             B_FestivalPlaza.Name = "B_FestivalPlaza";
             B_FestivalPlaza.Size = new System.Drawing.Size(128, 44);
             B_FestivalPlaza.TabIndex = 1;
@@ -945,7 +945,7 @@ namespace PKHeX.WinForms.Controls
             // B_MailBox
             // 
             B_MailBox.Location = new System.Drawing.Point(266, 482);
-            B_MailBox.Margin = new System.Windows.Forms.Padding(2);
+            B_MailBox.Margin = new Majorsilence.Forms.Padding(2);
             B_MailBox.Name = "B_MailBox";
             B_MailBox.Size = new System.Drawing.Size(128, 44);
             B_MailBox.TabIndex = 1;
@@ -956,7 +956,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenApricorn
             // 
             B_OpenApricorn.Location = new System.Drawing.Point(2, 530);
-            B_OpenApricorn.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenApricorn.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenApricorn.Name = "B_OpenApricorn";
             B_OpenApricorn.Size = new System.Drawing.Size(128, 44);
             B_OpenApricorn.TabIndex = 1;
@@ -967,7 +967,7 @@ namespace PKHeX.WinForms.Controls
             // B_Raids
             // 
             B_Raids.Location = new System.Drawing.Point(134, 530);
-            B_Raids.Margin = new System.Windows.Forms.Padding(2);
+            B_Raids.Margin = new Majorsilence.Forms.Padding(2);
             B_Raids.Name = "B_Raids";
             B_Raids.Size = new System.Drawing.Size(128, 44);
             B_Raids.TabIndex = 1;
@@ -978,7 +978,7 @@ namespace PKHeX.WinForms.Controls
             // B_RaidsDLC1
             // 
             B_RaidsDLC1.Location = new System.Drawing.Point(266, 530);
-            B_RaidsDLC1.Margin = new System.Windows.Forms.Padding(2);
+            B_RaidsDLC1.Margin = new Majorsilence.Forms.Padding(2);
             B_RaidsDLC1.Name = "B_RaidsDLC1";
             B_RaidsDLC1.Size = new System.Drawing.Size(128, 44);
             B_RaidsDLC1.TabIndex = 2;
@@ -989,7 +989,7 @@ namespace PKHeX.WinForms.Controls
             // B_RaidsDLC2
             // 
             B_RaidsDLC2.Location = new System.Drawing.Point(2, 578);
-            B_RaidsDLC2.Margin = new System.Windows.Forms.Padding(2);
+            B_RaidsDLC2.Margin = new Majorsilence.Forms.Padding(2);
             B_RaidsDLC2.Name = "B_RaidsDLC2";
             B_RaidsDLC2.Size = new System.Drawing.Size(128, 44);
             B_RaidsDLC2.TabIndex = 4;
@@ -1000,7 +1000,7 @@ namespace PKHeX.WinForms.Controls
             // B_Blocks
             // 
             B_Blocks.Location = new System.Drawing.Point(134, 578);
-            B_Blocks.Margin = new System.Windows.Forms.Padding(2);
+            B_Blocks.Margin = new Majorsilence.Forms.Padding(2);
             B_Blocks.Name = "B_Blocks";
             B_Blocks.Size = new System.Drawing.Size(128, 44);
             B_Blocks.TabIndex = 1;
@@ -1011,7 +1011,7 @@ namespace PKHeX.WinForms.Controls
             // B_OtherSlots
             // 
             B_OtherSlots.Location = new System.Drawing.Point(266, 578);
-            B_OtherSlots.Margin = new System.Windows.Forms.Padding(2);
+            B_OtherSlots.Margin = new Majorsilence.Forms.Padding(2);
             B_OtherSlots.Name = "B_OtherSlots";
             B_OtherSlots.Size = new System.Drawing.Size(128, 44);
             B_OtherSlots.TabIndex = 3;
@@ -1022,7 +1022,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenSealStickers
             // 
             B_OpenSealStickers.Location = new System.Drawing.Point(2, 626);
-            B_OpenSealStickers.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenSealStickers.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenSealStickers.Name = "B_OpenSealStickers";
             B_OpenSealStickers.Size = new System.Drawing.Size(128, 44);
             B_OpenSealStickers.TabIndex = 5;
@@ -1033,7 +1033,7 @@ namespace PKHeX.WinForms.Controls
             // B_Poffins
             // 
             B_Poffins.Location = new System.Drawing.Point(134, 626);
-            B_Poffins.Margin = new System.Windows.Forms.Padding(2);
+            B_Poffins.Margin = new Majorsilence.Forms.Padding(2);
             B_Poffins.Name = "B_Poffins";
             B_Poffins.Size = new System.Drawing.Size(128, 44);
             B_Poffins.TabIndex = 6;
@@ -1044,7 +1044,7 @@ namespace PKHeX.WinForms.Controls
             // B_RaidsSevenStar
             // 
             B_RaidsSevenStar.Location = new System.Drawing.Point(266, 626);
-            B_RaidsSevenStar.Margin = new System.Windows.Forms.Padding(2);
+            B_RaidsSevenStar.Margin = new Majorsilence.Forms.Padding(2);
             B_RaidsSevenStar.Name = "B_RaidsSevenStar";
             B_RaidsSevenStar.Size = new System.Drawing.Size(128, 44);
             B_RaidsSevenStar.TabIndex = 7;
@@ -1055,7 +1055,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenBattlePass
             // 
             B_OpenBattlePass.Location = new System.Drawing.Point(2, 674);
-            B_OpenBattlePass.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenBattlePass.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenBattlePass.Name = "B_OpenBattlePass";
             B_OpenBattlePass.Size = new System.Drawing.Size(128, 44);
             B_OpenBattlePass.TabIndex = 8;
@@ -1066,7 +1066,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenGear
             // 
             B_OpenGear.Location = new System.Drawing.Point(134, 674);
-            B_OpenGear.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenGear.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenGear.Name = "B_OpenGear";
             B_OpenGear.Size = new System.Drawing.Size(128, 44);
             B_OpenGear.TabIndex = 9;
@@ -1077,7 +1077,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenFashion
             // 
             B_OpenFashion.Location = new System.Drawing.Point(266, 674);
-            B_OpenFashion.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenFashion.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenFashion.Name = "B_OpenFashion";
             B_OpenFashion.Size = new System.Drawing.Size(128, 44);
             B_OpenFashion.TabIndex = 10;
@@ -1088,7 +1088,7 @@ namespace PKHeX.WinForms.Controls
             // B_OpenGlobalLink
             // 
             B_OpenGlobalLink.Location = new System.Drawing.Point(2, 722);
-            B_OpenGlobalLink.Margin = new System.Windows.Forms.Padding(2);
+            B_OpenGlobalLink.Margin = new Majorsilence.Forms.Padding(2);
             B_OpenGlobalLink.Name = "B_OpenGlobalLink";
             B_OpenGlobalLink.Size = new System.Drawing.Size(128, 44);
             B_OpenGlobalLink.TabIndex = 12;
@@ -1098,20 +1098,20 @@ namespace PKHeX.WinForms.Controls
             // 
             // L_SaveSlot
             // 
-            L_SaveSlot.Anchor = System.Windows.Forms.AnchorStyles.Right;
+            L_SaveSlot.Anchor = Majorsilence.Forms.AnchorStyles.Right;
             L_SaveSlot.AutoSize = true;
             L_SaveSlot.Location = new System.Drawing.Point(3, 65);
             L_SaveSlot.Name = "L_SaveSlot";
-            L_SaveSlot.Padding = new System.Windows.Forms.Padding(24, 0, 0, 0);
+            L_SaveSlot.Padding = new Majorsilence.Forms.Padding(24, 0, 0, 0);
             L_SaveSlot.Size = new System.Drawing.Size(88, 17);
             L_SaveSlot.TabIndex = 19;
             L_SaveSlot.Text = "Save Slot:";
-            L_SaveSlot.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_SaveSlot.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // CB_SaveSlot
             // 
-            CB_SaveSlot.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            CB_SaveSlot.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_SaveSlot.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CB_SaveSlot.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_SaveSlot.FormattingEnabled = true;
             CB_SaveSlot.Location = new System.Drawing.Point(97, 61);
             CB_SaveSlot.Name = "CB_SaveSlot";
@@ -1121,7 +1121,7 @@ namespace PKHeX.WinForms.Controls
             // 
             // SAVEditor
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             Controls.Add(tabBoxMulti);
             Name = "SAVEditor";
             Size = new System.Drawing.Size(449, 363);
@@ -1147,88 +1147,88 @@ namespace PKHeX.WinForms.Controls
 
         #endregion
 
-        private System.Windows.Forms.TabControl tabBoxMulti;
-        private System.Windows.Forms.TabPage Tab_Box;
-        private System.Windows.Forms.TabPage Tab_PartyBattle;
-        private System.Windows.Forms.TabPage Tab_Other;
-        private System.Windows.Forms.GroupBox GB_Daycare;
-        private System.Windows.Forms.Label L_XP2;
-        private System.Windows.Forms.Label L_XP1;
-        private System.Windows.Forms.TextBox TB_Daycare2XP;
-        private System.Windows.Forms.TextBox TB_Daycare1XP;
-        private System.Windows.Forms.Label L_DC2;
-        private System.Windows.Forms.Label L_DC1;
-        private System.Windows.Forms.Label L_DaycareSeed;
-        private System.Windows.Forms.TextBox TB_RNGSeed;
-        private System.Windows.Forms.PictureBox dcpkx2;
-        private System.Windows.Forms.PictureBox dcpkx1;
-        private System.Windows.Forms.CheckBox DayCare_HasEgg;
-        private System.Windows.Forms.Label L_ReadOnlyOther;
-        private System.Windows.Forms.TabPage Tab_SAV;
-        private System.Windows.Forms.ComboBox CB_SaveSlot;
-        private System.Windows.Forms.Label L_SaveSlot;
-        private System.Windows.Forms.Button B_JPEG;
-        private System.Windows.Forms.Button B_SaveBoxBin;
-        private System.Windows.Forms.Button B_VerifyCHK;
-        private System.Windows.Forms.FlowLayoutPanel FLP_SAVtools;
-        private System.Windows.Forms.Button B_OpenTrainerInfo;
-        private System.Windows.Forms.Button B_OpenItemPouch;
-        private System.Windows.Forms.Button B_OpenBoxLayout;
-        private System.Windows.Forms.Button B_OpenWondercards;
-        private System.Windows.Forms.Button B_OpenOPowers;
-        private System.Windows.Forms.Button B_OpenEventFlags;
-        private System.Windows.Forms.Button B_OpenPokedex;
-        private System.Windows.Forms.Button B_OpenLinkInfo;
-        private System.Windows.Forms.Button B_OpenBerryField;
-        private System.Windows.Forms.Button B_OpenPokeblocks;
-        private System.Windows.Forms.Button B_OpenSecretBase;
-        private System.Windows.Forms.Button B_OpenPokepuffs;
-        private System.Windows.Forms.Button B_OpenSuperTraining;
-        private System.Windows.Forms.Button B_OpenHallofFame;
-        private System.Windows.Forms.Button B_OUTPasserby;
-        private System.Windows.Forms.Button B_DLC;
-        private System.Windows.Forms.Button B_OpenPokeBeans;
-        private System.Windows.Forms.Button B_CellsStickers;
-        private System.Windows.Forms.Button B_OpenMiscEditor;
-        private System.Windows.Forms.Button B_OpenHoneyTreeEditor;
-        private System.Windows.Forms.Button B_OpenFriendSafari;
-        private System.Windows.Forms.Button B_OpenRTCEditor;
+        private Majorsilence.Forms.TabControl tabBoxMulti;
+        private Majorsilence.Forms.TabPage Tab_Box;
+        private Majorsilence.Forms.TabPage Tab_PartyBattle;
+        private Majorsilence.Forms.TabPage Tab_Other;
+        private Majorsilence.Forms.GroupBox GB_Daycare;
+        private Majorsilence.Forms.Label L_XP2;
+        private Majorsilence.Forms.Label L_XP1;
+        private Majorsilence.Forms.TextBox TB_Daycare2XP;
+        private Majorsilence.Forms.TextBox TB_Daycare1XP;
+        private Majorsilence.Forms.Label L_DC2;
+        private Majorsilence.Forms.Label L_DC1;
+        private Majorsilence.Forms.Label L_DaycareSeed;
+        private Majorsilence.Forms.TextBox TB_RNGSeed;
+        private Majorsilence.Forms.PictureBox dcpkx2;
+        private Majorsilence.Forms.PictureBox dcpkx1;
+        private Majorsilence.Forms.CheckBox DayCare_HasEgg;
+        private Majorsilence.Forms.Label L_ReadOnlyOther;
+        private Majorsilence.Forms.TabPage Tab_SAV;
+        private Majorsilence.Forms.ComboBox CB_SaveSlot;
+        private Majorsilence.Forms.Label L_SaveSlot;
+        private Majorsilence.Forms.Button B_JPEG;
+        private Majorsilence.Forms.Button B_SaveBoxBin;
+        private Majorsilence.Forms.Button B_VerifyCHK;
+        private Majorsilence.Forms.FlowLayoutPanel FLP_SAVtools;
+        private Majorsilence.Forms.Button B_OpenTrainerInfo;
+        private Majorsilence.Forms.Button B_OpenItemPouch;
+        private Majorsilence.Forms.Button B_OpenBoxLayout;
+        private Majorsilence.Forms.Button B_OpenWondercards;
+        private Majorsilence.Forms.Button B_OpenOPowers;
+        private Majorsilence.Forms.Button B_OpenEventFlags;
+        private Majorsilence.Forms.Button B_OpenPokedex;
+        private Majorsilence.Forms.Button B_OpenLinkInfo;
+        private Majorsilence.Forms.Button B_OpenBerryField;
+        private Majorsilence.Forms.Button B_OpenPokeblocks;
+        private Majorsilence.Forms.Button B_OpenSecretBase;
+        private Majorsilence.Forms.Button B_OpenPokepuffs;
+        private Majorsilence.Forms.Button B_OpenSuperTraining;
+        private Majorsilence.Forms.Button B_OpenHallofFame;
+        private Majorsilence.Forms.Button B_OUTPasserby;
+        private Majorsilence.Forms.Button B_DLC;
+        private Majorsilence.Forms.Button B_OpenPokeBeans;
+        private Majorsilence.Forms.Button B_CellsStickers;
+        private Majorsilence.Forms.Button B_OpenMiscEditor;
+        private Majorsilence.Forms.Button B_OpenHoneyTreeEditor;
+        private Majorsilence.Forms.Button B_OpenFriendSafari;
+        private Majorsilence.Forms.Button B_OpenRTCEditor;
         public BoxEditor Box;
-        private System.Windows.Forms.Button B_OpenUGSEditor;
-        private System.Windows.Forms.Button B_OpenGeonetEditor;
-        private System.Windows.Forms.Button B_OpenUnityTowerEditor;
-        private System.Windows.Forms.Button B_OpenJoinAvenueEditor;
-        private System.Windows.Forms.Button B_OpenMedalsEditor;
-        private System.Windows.Forms.Button B_OpenChatterEditor;
-        private System.Windows.Forms.Button B_Roamer;
-        private System.Windows.Forms.Button B_FestivalPlaza;
-        private System.Windows.Forms.Button B_MailBox;
-        private System.Windows.Forms.Button B_OpenApricorn;
-        private System.Windows.Forms.Button B_OpenPokeathlon;
+        private Majorsilence.Forms.Button B_OpenUGSEditor;
+        private Majorsilence.Forms.Button B_OpenGeonetEditor;
+        private Majorsilence.Forms.Button B_OpenUnityTowerEditor;
+        private Majorsilence.Forms.Button B_OpenJoinAvenueEditor;
+        private Majorsilence.Forms.Button B_OpenMedalsEditor;
+        private Majorsilence.Forms.Button B_OpenChatterEditor;
+        private Majorsilence.Forms.Button B_Roamer;
+        private Majorsilence.Forms.Button B_FestivalPlaza;
+        private Majorsilence.Forms.Button B_MailBox;
+        private Majorsilence.Forms.Button B_OpenApricorn;
+        private Majorsilence.Forms.Button B_OpenPokeathlon;
         internal SlotList SL_Extra;
         private PartyEditor SL_Party;
-        private System.Windows.Forms.Button B_Raids;
-        private System.Windows.Forms.Button B_Blocks;
-        private System.Windows.Forms.Button B_RaidsDLC1;
-        private System.Windows.Forms.Button B_RaidsDLC2;
-        private System.Windows.Forms.Button B_OtherSlots;
-        private System.Windows.Forms.Button Menu_ExportBAK;
-        private System.Windows.Forms.FlowLayoutPanel FLP_SAVToolsMisc;
-        private System.Windows.Forms.Button B_OpenSealStickers;
-        private System.Windows.Forms.Button B_Poffins;
-        private System.Windows.Forms.Button B_VerifySaveEntities;
-        private System.Windows.Forms.Button B_RaidsSevenStar;
-        private System.Windows.Forms.Button B_ConvertKorean;
-        private System.Windows.Forms.Button B_OpenBattlePass;
-        private System.Windows.Forms.Button B_OpenGear;
-        private System.Windows.Forms.Button B_OpenFashion;
-        private System.Windows.Forms.Button B_Donuts;
-        private System.Windows.Forms.Button B_SearchBox;
-        private System.Windows.Forms.Button B_PopoutBox;
-        private System.Windows.Forms.ContextMenuStrip PopoutMenu;
-        private System.Windows.Forms.ToolStripMenuItem Menu_PopoutBoxSingle;
-        private System.Windows.Forms.ToolStripMenuItem Menu_PopoutBoxAll;
-        private System.Windows.Forms.Button B_OpenGlobalLink;
-        private System.Windows.Forms.TableLayoutPanel TLP_SAVEditor;
+        private Majorsilence.Forms.Button B_Raids;
+        private Majorsilence.Forms.Button B_Blocks;
+        private Majorsilence.Forms.Button B_RaidsDLC1;
+        private Majorsilence.Forms.Button B_RaidsDLC2;
+        private Majorsilence.Forms.Button B_OtherSlots;
+        private Majorsilence.Forms.Button Menu_ExportBAK;
+        private Majorsilence.Forms.FlowLayoutPanel FLP_SAVToolsMisc;
+        private Majorsilence.Forms.Button B_OpenSealStickers;
+        private Majorsilence.Forms.Button B_Poffins;
+        private Majorsilence.Forms.Button B_VerifySaveEntities;
+        private Majorsilence.Forms.Button B_RaidsSevenStar;
+        private Majorsilence.Forms.Button B_ConvertKorean;
+        private Majorsilence.Forms.Button B_OpenBattlePass;
+        private Majorsilence.Forms.Button B_OpenGear;
+        private Majorsilence.Forms.Button B_OpenFashion;
+        private Majorsilence.Forms.Button B_Donuts;
+        private Majorsilence.Forms.Button B_SearchBox;
+        private Majorsilence.Forms.Button B_PopoutBox;
+        private Majorsilence.Forms.ContextMenuStrip PopoutMenu;
+        private Majorsilence.Forms.ToolStripMenuItem Menu_PopoutBoxSingle;
+        private Majorsilence.Forms.ToolStripMenuItem Menu_PopoutBoxAll;
+        private Majorsilence.Forms.Button B_OpenGlobalLink;
+        private Majorsilence.Forms.TableLayoutPanel TLP_SAVEditor;
     }
 }

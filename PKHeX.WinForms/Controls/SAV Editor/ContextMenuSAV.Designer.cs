@@ -29,17 +29,17 @@ namespace PKHeX.WinForms.Controls
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            mnuVSD = new System.Windows.Forms.ContextMenuStrip(components);
-            mnuView = new System.Windows.Forms.ToolStripMenuItem();
-            mnuSet = new System.Windows.Forms.ToolStripMenuItem();
-            mnuDelete = new System.Windows.Forms.ToolStripMenuItem();
-            mnuLegality = new System.Windows.Forms.ToolStripMenuItem();
+            mnuVSD = new Majorsilence.Forms.ContextMenuStrip(components);
+            mnuView = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuSet = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuDelete = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuLegality = new Majorsilence.Forms.ToolStripMenuItem();
             mnuVSD.SuspendLayout();
             SuspendLayout();
             // 
             // mnuVSD
             // 
-            mnuVSD.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            mnuVSD.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] {
             mnuView,
             mnuSet,
             mnuDelete,
@@ -82,7 +82,7 @@ namespace PKHeX.WinForms.Controls
             // 
             // ContextMenuSAV
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             AutoSize = true;
             Name = "ContextMenuSAV";
             mnuVSD.ResumeLayout(false);
@@ -92,10 +92,10 @@ namespace PKHeX.WinForms.Controls
 
         #endregion
 
-        public System.Windows.Forms.ContextMenuStrip mnuVSD;
-        private System.Windows.Forms.ToolStripMenuItem mnuView;
-        private System.Windows.Forms.ToolStripMenuItem mnuSet;
-        private System.Windows.Forms.ToolStripMenuItem mnuDelete;
-        private System.Windows.Forms.ToolStripMenuItem mnuLegality;
+        public Majorsilence.Forms.ContextMenuStrip mnuVSD;
+        private Majorsilence.Forms.ToolStripMenuItem mnuView;
+        private Majorsilence.Forms.ToolStripMenuItem mnuSet;
+        private Majorsilence.Forms.ToolStripMenuItem mnuDelete;
+        private Majorsilence.Forms.ToolStripMenuItem mnuLegality;
     }
 }

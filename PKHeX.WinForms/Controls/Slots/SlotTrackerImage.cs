@@ -1,4 +1,4 @@
-using System.Drawing;
+using Majorsilence.Forms.Drawing;
 
 namespace PKHeX.WinForms.Controls;
 

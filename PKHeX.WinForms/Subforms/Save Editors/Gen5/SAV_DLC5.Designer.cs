@@ -30,48 +30,48 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            PB_CGearBackground = new System.Windows.Forms.PictureBox();
-            B_Cancel = new System.Windows.Forms.Button();
-            B_Save = new System.Windows.Forms.Button();
-            B_ImportPNG = new System.Windows.Forms.Button();
-            B_ExportPNG = new System.Windows.Forms.Button();
-            B_ExportCGB = new System.Windows.Forms.Button();
-            B_ImportCGB = new System.Windows.Forms.Button();
+            PB_CGearBackground = new Majorsilence.Forms.PictureBox();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
+            B_ImportPNG = new Majorsilence.Forms.Button();
+            B_ExportPNG = new Majorsilence.Forms.Button();
+            B_ExportCGB = new Majorsilence.Forms.Button();
+            B_ImportCGB = new Majorsilence.Forms.Button();
             TC_Tabs = new VerticalTabControl();
-            Tab_CGear = new System.Windows.Forms.TabPage();
-            Tab_PokeDex = new System.Windows.Forms.TabPage();
-            B_PokeDexBackgroundLoad = new System.Windows.Forms.Button();
-            B_PokeDexBackgroundSave = new System.Windows.Forms.Button();
-            PB_PokeDexBackground = new System.Windows.Forms.PictureBox();
-            PB_PokeDexForeground = new System.Windows.Forms.PictureBox();
-            B_PokeDexSkinSave = new System.Windows.Forms.Button();
-            B_PokeDexForegroundLoad = new System.Windows.Forms.Button();
-            B_PokeDexSkinLoad = new System.Windows.Forms.Button();
-            B_PokeDexForegroundSave = new System.Windows.Forms.Button();
-            Tab_Musical = new System.Windows.Forms.TabPage();
-            B_MusicalExport = new System.Windows.Forms.Button();
-            B_MusicalImport = new System.Windows.Forms.Button();
-            Tab_BattleVideo = new System.Windows.Forms.TabPage();
-            B_BattleVideoExportDecrypted = new System.Windows.Forms.Button();
-            B_BattleVideoExport = new System.Windows.Forms.Button();
-            B_BattleVideoImport = new System.Windows.Forms.Button();
-            LB_BattleVideo = new System.Windows.Forms.ListBox();
-            Tab_Pokestar = new System.Windows.Forms.TabPage();
-            B_PokestarExport = new System.Windows.Forms.Button();
-            B_PokestarImport = new System.Windows.Forms.Button();
-            LB_Pokestar = new System.Windows.Forms.ListBox();
-            Tab_PWT = new System.Windows.Forms.TabPage();
-            B_PWTExport = new System.Windows.Forms.Button();
-            B_PWTImport = new System.Windows.Forms.Button();
-            LB_PWT = new System.Windows.Forms.ListBox();
-            Tab_MemoryLink = new System.Windows.Forms.TabPage();
-            B_Memory2Export = new System.Windows.Forms.Button();
-            B_Memory2Import = new System.Windows.Forms.Button();
-            B_Memory1Export = new System.Windows.Forms.Button();
-            B_Memory1Import = new System.Windows.Forms.Button();
-            Tab_BattleTest = new System.Windows.Forms.TabPage();
-            B_BattleTestExport = new System.Windows.Forms.Button();
-            B_BattleTestImport = new System.Windows.Forms.Button();
+            Tab_CGear = new Majorsilence.Forms.TabPage();
+            Tab_PokeDex = new Majorsilence.Forms.TabPage();
+            B_PokeDexBackgroundLoad = new Majorsilence.Forms.Button();
+            B_PokeDexBackgroundSave = new Majorsilence.Forms.Button();
+            PB_PokeDexBackground = new Majorsilence.Forms.PictureBox();
+            PB_PokeDexForeground = new Majorsilence.Forms.PictureBox();
+            B_PokeDexSkinSave = new Majorsilence.Forms.Button();
+            B_PokeDexForegroundLoad = new Majorsilence.Forms.Button();
+            B_PokeDexSkinLoad = new Majorsilence.Forms.Button();
+            B_PokeDexForegroundSave = new Majorsilence.Forms.Button();
+            Tab_Musical = new Majorsilence.Forms.TabPage();
+            B_MusicalExport = new Majorsilence.Forms.Button();
+            B_MusicalImport = new Majorsilence.Forms.Button();
+            Tab_BattleVideo = new Majorsilence.Forms.TabPage();
+            B_BattleVideoExportDecrypted = new Majorsilence.Forms.Button();
+            B_BattleVideoExport = new Majorsilence.Forms.Button();
+            B_BattleVideoImport = new Majorsilence.Forms.Button();
+            LB_BattleVideo = new Majorsilence.Forms.ListBox();
+            Tab_Pokestar = new Majorsilence.Forms.TabPage();
+            B_PokestarExport = new Majorsilence.Forms.Button();
+            B_PokestarImport = new Majorsilence.Forms.Button();
+            LB_Pokestar = new Majorsilence.Forms.ListBox();
+            Tab_PWT = new Majorsilence.Forms.TabPage();
+            B_PWTExport = new Majorsilence.Forms.Button();
+            B_PWTImport = new Majorsilence.Forms.Button();
+            LB_PWT = new Majorsilence.Forms.ListBox();
+            Tab_MemoryLink = new Majorsilence.Forms.TabPage();
+            B_Memory2Export = new Majorsilence.Forms.Button();
+            B_Memory2Import = new Majorsilence.Forms.Button();
+            B_Memory1Export = new Majorsilence.Forms.Button();
+            B_Memory1Import = new Majorsilence.Forms.Button();
+            Tab_BattleTest = new Majorsilence.Forms.TabPage();
+            B_BattleTestExport = new Majorsilence.Forms.Button();
+            B_BattleTestImport = new Majorsilence.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)PB_CGearBackground).BeginInit();
             TC_Tabs.SuspendLayout();
             Tab_CGear.SuspendLayout();
@@ -88,9 +88,9 @@ namespace PKHeX.WinForms
             // 
             // PB_CGearBackground
             // 
-            PB_CGearBackground.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            PB_CGearBackground.BorderStyle = Majorsilence.Forms.BorderStyle.FixedSingle;
             PB_CGearBackground.Location = new System.Drawing.Point(7, 6);
-            PB_CGearBackground.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            PB_CGearBackground.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             PB_CGearBackground.Name = "PB_CGearBackground";
             PB_CGearBackground.Size = new System.Drawing.Size(258, 194);
             PB_CGearBackground.TabIndex = 0;
@@ -98,9 +98,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(407, 346);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(120, 27);
             B_Cancel.TabIndex = 1;
@@ -110,9 +110,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(535, 346);
-            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(120, 27);
             B_Save.TabIndex = 2;
@@ -123,7 +123,7 @@ namespace PKHeX.WinForms
             // B_ImportPNG
             // 
             B_ImportPNG.Location = new System.Drawing.Point(273, 6);
-            B_ImportPNG.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_ImportPNG.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_ImportPNG.Name = "B_ImportPNG";
             B_ImportPNG.Size = new System.Drawing.Size(120, 32);
             B_ImportPNG.TabIndex = 3;
@@ -134,7 +134,7 @@ namespace PKHeX.WinForms
             // B_ExportPNG
             // 
             B_ExportPNG.Location = new System.Drawing.Point(273, 44);
-            B_ExportPNG.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_ExportPNG.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_ExportPNG.Name = "B_ExportPNG";
             B_ExportPNG.Size = new System.Drawing.Size(120, 32);
             B_ExportPNG.TabIndex = 4;
@@ -145,7 +145,7 @@ namespace PKHeX.WinForms
             // B_ExportCGB
             // 
             B_ExportCGB.Location = new System.Drawing.Point(273, 168);
-            B_ExportCGB.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_ExportCGB.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_ExportCGB.Name = "B_ExportCGB";
             B_ExportCGB.Size = new System.Drawing.Size(120, 32);
             B_ExportCGB.TabIndex = 6;
@@ -156,7 +156,7 @@ namespace PKHeX.WinForms
             // B_ImportCGB
             // 
             B_ImportCGB.Location = new System.Drawing.Point(273, 130);
-            B_ImportCGB.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_ImportCGB.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_ImportCGB.Name = "B_ImportCGB";
             B_ImportCGB.Size = new System.Drawing.Size(120, 32);
             B_ImportCGB.TabIndex = 5;
@@ -166,8 +166,8 @@ namespace PKHeX.WinForms
             // 
             // TC_Tabs
             // 
-            TC_Tabs.Alignment = System.Windows.Forms.TabAlignment.Left;
-            TC_Tabs.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            TC_Tabs.Alignment = Majorsilence.Forms.TabAlignment.Left;
+            TC_Tabs.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             TC_Tabs.Controls.Add(Tab_CGear);
             TC_Tabs.Controls.Add(Tab_PokeDex);
             TC_Tabs.Controls.Add(Tab_BattleTest);
@@ -176,16 +176,16 @@ namespace PKHeX.WinForms
             TC_Tabs.Controls.Add(Tab_Pokestar);
             TC_Tabs.Controls.Add(Tab_PWT);
             TC_Tabs.Controls.Add(Tab_MemoryLink);
-            TC_Tabs.DrawMode = System.Windows.Forms.TabDrawMode.OwnerDrawFixed;
+            TC_Tabs.DrawMode = Majorsilence.Forms.TabDrawMode.OwnerDrawFixed;
             TC_Tabs.ItemSize = new System.Drawing.Size(40, 128);
             TC_Tabs.Location = new System.Drawing.Point(0, 0);
-            TC_Tabs.Margin = new System.Windows.Forms.Padding(0);
+            TC_Tabs.Margin = new Majorsilence.Forms.Padding(0);
             TC_Tabs.Multiline = true;
             TC_Tabs.Name = "TC_Tabs";
             TC_Tabs.Padding = new System.Drawing.Point(0, 0);
             TC_Tabs.SelectedIndex = 0;
             TC_Tabs.Size = new System.Drawing.Size(663, 339);
-            TC_Tabs.SizeMode = System.Windows.Forms.TabSizeMode.Fixed;
+            TC_Tabs.SizeMode = Majorsilence.Forms.TabSizeMode.Fixed;
             TC_Tabs.TabIndex = 7;
             // 
             // Tab_CGear
@@ -197,7 +197,7 @@ namespace PKHeX.WinForms
             Tab_CGear.Controls.Add(B_ExportPNG);
             Tab_CGear.Location = new System.Drawing.Point(132, 4);
             Tab_CGear.Name = "Tab_CGear";
-            Tab_CGear.Padding = new System.Windows.Forms.Padding(3);
+            Tab_CGear.Padding = new Majorsilence.Forms.Padding(3);
             Tab_CGear.Size = new System.Drawing.Size(527, 331);
             Tab_CGear.TabIndex = 0;
             Tab_CGear.Text = "C-Gear Skin";
@@ -215,7 +215,7 @@ namespace PKHeX.WinForms
             Tab_PokeDex.Controls.Add(B_PokeDexForegroundSave);
             Tab_PokeDex.Location = new System.Drawing.Point(132, 4);
             Tab_PokeDex.Name = "Tab_PokeDex";
-            Tab_PokeDex.Padding = new System.Windows.Forms.Padding(3);
+            Tab_PokeDex.Padding = new Majorsilence.Forms.Padding(3);
             Tab_PokeDex.Size = new System.Drawing.Size(527, 331);
             Tab_PokeDex.TabIndex = 1;
             Tab_PokeDex.Text = "PokéDex Skin";
@@ -224,7 +224,7 @@ namespace PKHeX.WinForms
             // B_PokeDexBackgroundLoad
             // 
             B_PokeDexBackgroundLoad.Location = new System.Drawing.Point(403, 200);
-            B_PokeDexBackgroundLoad.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_PokeDexBackgroundLoad.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_PokeDexBackgroundLoad.Name = "B_PokeDexBackgroundLoad";
             B_PokeDexBackgroundLoad.Size = new System.Drawing.Size(120, 32);
             B_PokeDexBackgroundLoad.TabIndex = 13;
@@ -234,7 +234,7 @@ namespace PKHeX.WinForms
             // B_PokeDexBackgroundSave
             // 
             B_PokeDexBackgroundSave.Location = new System.Drawing.Point(403, 238);
-            B_PokeDexBackgroundSave.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_PokeDexBackgroundSave.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_PokeDexBackgroundSave.Name = "B_PokeDexBackgroundSave";
             B_PokeDexBackgroundSave.Size = new System.Drawing.Size(120, 32);
             B_PokeDexBackgroundSave.TabIndex = 14;
@@ -243,9 +243,9 @@ namespace PKHeX.WinForms
             // 
             // PB_PokeDexBackground
             // 
-            PB_PokeDexBackground.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            PB_PokeDexBackground.BorderStyle = Majorsilence.Forms.BorderStyle.FixedSingle;
             PB_PokeDexBackground.Location = new System.Drawing.Point(265, 0);
-            PB_PokeDexBackground.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            PB_PokeDexBackground.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             PB_PokeDexBackground.Name = "PB_PokeDexBackground";
             PB_PokeDexBackground.Size = new System.Drawing.Size(258, 194);
             PB_PokeDexBackground.TabIndex = 12;
@@ -253,9 +253,9 @@ namespace PKHeX.WinForms
             // 
             // PB_PokeDexForeground
             // 
-            PB_PokeDexForeground.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            PB_PokeDexForeground.BorderStyle = Majorsilence.Forms.BorderStyle.FixedSingle;
             PB_PokeDexForeground.Location = new System.Drawing.Point(0, 0);
-            PB_PokeDexForeground.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            PB_PokeDexForeground.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             PB_PokeDexForeground.Name = "PB_PokeDexForeground";
             PB_PokeDexForeground.Size = new System.Drawing.Size(258, 194);
             PB_PokeDexForeground.TabIndex = 7;
@@ -264,7 +264,7 @@ namespace PKHeX.WinForms
             // B_PokeDexSkinSave
             // 
             B_PokeDexSkinSave.Location = new System.Drawing.Point(265, 293);
-            B_PokeDexSkinSave.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_PokeDexSkinSave.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_PokeDexSkinSave.Name = "B_PokeDexSkinSave";
             B_PokeDexSkinSave.Size = new System.Drawing.Size(120, 32);
             B_PokeDexSkinSave.TabIndex = 11;
@@ -275,7 +275,7 @@ namespace PKHeX.WinForms
             // B_PokeDexForegroundLoad
             // 
             B_PokeDexForegroundLoad.Location = new System.Drawing.Point(7, 200);
-            B_PokeDexForegroundLoad.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_PokeDexForegroundLoad.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_PokeDexForegroundLoad.Name = "B_PokeDexForegroundLoad";
             B_PokeDexForegroundLoad.Size = new System.Drawing.Size(120, 32);
             B_PokeDexForegroundLoad.TabIndex = 8;
@@ -285,7 +285,7 @@ namespace PKHeX.WinForms
             // B_PokeDexSkinLoad
             // 
             B_PokeDexSkinLoad.Location = new System.Drawing.Point(138, 293);
-            B_PokeDexSkinLoad.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_PokeDexSkinLoad.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_PokeDexSkinLoad.Name = "B_PokeDexSkinLoad";
             B_PokeDexSkinLoad.Size = new System.Drawing.Size(120, 32);
             B_PokeDexSkinLoad.TabIndex = 10;
@@ -296,7 +296,7 @@ namespace PKHeX.WinForms
             // B_PokeDexForegroundSave
             // 
             B_PokeDexForegroundSave.Location = new System.Drawing.Point(7, 238);
-            B_PokeDexForegroundSave.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_PokeDexForegroundSave.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_PokeDexForegroundSave.Name = "B_PokeDexForegroundSave";
             B_PokeDexForegroundSave.Size = new System.Drawing.Size(120, 32);
             B_PokeDexForegroundSave.TabIndex = 9;
@@ -479,7 +479,7 @@ namespace PKHeX.WinForms
             Tab_MemoryLink.Controls.Add(B_Memory1Import);
             Tab_MemoryLink.Location = new System.Drawing.Point(132, 4);
             Tab_MemoryLink.Name = "Tab_MemoryLink";
-            Tab_MemoryLink.Padding = new System.Windows.Forms.Padding(3);
+            Tab_MemoryLink.Padding = new Majorsilence.Forms.Padding(3);
             Tab_MemoryLink.Size = new System.Drawing.Size(527, 331);
             Tab_MemoryLink.TabIndex = 6;
             Tab_MemoryLink.Text = "Memory Link";
@@ -531,7 +531,7 @@ namespace PKHeX.WinForms
             Tab_BattleTest.Controls.Add(B_BattleTestImport);
             Tab_BattleTest.Location = new System.Drawing.Point(132, 4);
             Tab_BattleTest.Name = "Tab_BattleTest";
-            Tab_BattleTest.Padding = new System.Windows.Forms.Padding(3);
+            Tab_BattleTest.Padding = new Majorsilence.Forms.Padding(3);
             Tab_BattleTest.Size = new System.Drawing.Size(527, 331);
             Tab_BattleTest.TabIndex = 7;
             Tab_BattleTest.Text = "Battle Test";
@@ -559,18 +559,18 @@ namespace PKHeX.WinForms
             // 
             // SAV_DLC5
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(664, 381);
             Controls.Add(TC_Tabs);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MaximumSize = new System.Drawing.Size(1080, 720);
             MinimumSize = new System.Drawing.Size(680, 420);
             Name = "SAV_DLC5";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Generation 5 DLC I/O";
             ((System.ComponentModel.ISupportInitialize)PB_CGearBackground).EndInit();
             TC_Tabs.ResumeLayout(false);
@@ -589,47 +589,47 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.PictureBox PB_CGearBackground;
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.Button B_ImportPNG;
-        private System.Windows.Forms.Button B_ExportPNG;
-        private System.Windows.Forms.Button B_ExportCGB;
-        private System.Windows.Forms.Button B_ImportCGB;
+        private Majorsilence.Forms.PictureBox PB_CGearBackground;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.Button B_ImportPNG;
+        private Majorsilence.Forms.Button B_ExportPNG;
+        private Majorsilence.Forms.Button B_ExportCGB;
+        private Majorsilence.Forms.Button B_ImportCGB;
         private VerticalTabControl TC_Tabs;
-        private System.Windows.Forms.TabPage Tab_CGear;
-        private System.Windows.Forms.TabPage Tab_PokeDex;
-        private System.Windows.Forms.TabPage Tab_Musical;
-        private System.Windows.Forms.TabPage Tab_BattleVideo;
-        private System.Windows.Forms.TabPage Tab_PWT;
-        private System.Windows.Forms.TabPage Tab_Pokestar;
-        private System.Windows.Forms.TabPage Tab_MemoryLink;
-        private System.Windows.Forms.Button B_PWTExport;
-        private System.Windows.Forms.Button B_PWTImport;
-        private System.Windows.Forms.ListBox LB_PWT;
-        private System.Windows.Forms.Button B_PokestarExport;
-        private System.Windows.Forms.Button B_PokestarImport;
-        private System.Windows.Forms.ListBox LB_Pokestar;
-        private System.Windows.Forms.Button B_BattleVideoExport;
-        private System.Windows.Forms.Button B_BattleVideoImport;
-        private System.Windows.Forms.ListBox LB_BattleVideo;
-        private System.Windows.Forms.Button B_MusicalExport;
-        private System.Windows.Forms.Button B_MusicalImport;
-        private System.Windows.Forms.Button B_Memory2Export;
-        private System.Windows.Forms.Button B_Memory2Import;
-        private System.Windows.Forms.Button B_Memory1Export;
-        private System.Windows.Forms.Button B_Memory1Import;
-        private System.Windows.Forms.Button B_PokeDexBackgroundLoad;
-        private System.Windows.Forms.Button B_PokeDexBackgroundSave;
-        private System.Windows.Forms.PictureBox PB_PokeDexBackground;
-        private System.Windows.Forms.PictureBox PB_PokeDexForeground;
-        private System.Windows.Forms.Button B_PokeDexSkinSave;
-        private System.Windows.Forms.Button B_PokeDexForegroundLoad;
-        private System.Windows.Forms.Button B_PokeDexSkinLoad;
-        private System.Windows.Forms.Button B_PokeDexForegroundSave;
-        private System.Windows.Forms.Button B_BattleVideoExportDecrypted;
-        private System.Windows.Forms.TabPage Tab_BattleTest;
-        private System.Windows.Forms.Button B_BattleTestExport;
-        private System.Windows.Forms.Button B_BattleTestImport;
+        private Majorsilence.Forms.TabPage Tab_CGear;
+        private Majorsilence.Forms.TabPage Tab_PokeDex;
+        private Majorsilence.Forms.TabPage Tab_Musical;
+        private Majorsilence.Forms.TabPage Tab_BattleVideo;
+        private Majorsilence.Forms.TabPage Tab_PWT;
+        private Majorsilence.Forms.TabPage Tab_Pokestar;
+        private Majorsilence.Forms.TabPage Tab_MemoryLink;
+        private Majorsilence.Forms.Button B_PWTExport;
+        private Majorsilence.Forms.Button B_PWTImport;
+        private Majorsilence.Forms.ListBox LB_PWT;
+        private Majorsilence.Forms.Button B_PokestarExport;
+        private Majorsilence.Forms.Button B_PokestarImport;
+        private Majorsilence.Forms.ListBox LB_Pokestar;
+        private Majorsilence.Forms.Button B_BattleVideoExport;
+        private Majorsilence.Forms.Button B_BattleVideoImport;
+        private Majorsilence.Forms.ListBox LB_BattleVideo;
+        private Majorsilence.Forms.Button B_MusicalExport;
+        private Majorsilence.Forms.Button B_MusicalImport;
+        private Majorsilence.Forms.Button B_Memory2Export;
+        private Majorsilence.Forms.Button B_Memory2Import;
+        private Majorsilence.Forms.Button B_Memory1Export;
+        private Majorsilence.Forms.Button B_Memory1Import;
+        private Majorsilence.Forms.Button B_PokeDexBackgroundLoad;
+        private Majorsilence.Forms.Button B_PokeDexBackgroundSave;
+        private Majorsilence.Forms.PictureBox PB_PokeDexBackground;
+        private Majorsilence.Forms.PictureBox PB_PokeDexForeground;
+        private Majorsilence.Forms.Button B_PokeDexSkinSave;
+        private Majorsilence.Forms.Button B_PokeDexForegroundLoad;
+        private Majorsilence.Forms.Button B_PokeDexSkinLoad;
+        private Majorsilence.Forms.Button B_PokeDexForegroundSave;
+        private Majorsilence.Forms.Button B_BattleVideoExportDecrypted;
+        private Majorsilence.Forms.TabPage Tab_BattleTest;
+        private Majorsilence.Forms.Button B_BattleTestExport;
+        private Majorsilence.Forms.Button B_BattleTestImport;
     }
 }

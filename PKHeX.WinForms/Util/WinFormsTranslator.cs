@@ -2,13 +2,13 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Diagnostics.CodeAnalysis;
-using System.Drawing;
+using Majorsilence.Forms.Drawing;
 using System.IO;
 using System.Linq;
 using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 
 using PKHeX.Core;
 
@@ -18,6 +18,10 @@ public static class WinFormsTranslator
 {
     private static readonly Dictionary<string, TranslationContext> Context = [];
     internal static void TranslateInterface(this Control form, string lang) => TranslateForm(form, GetContext(lang));
+
+    // Majorsilence.Forms.Form derives from WindowBase, not Control, so it needs its own entry point.
+    // Everything below works off the pieces both types expose -- Name, Text, Controls, Suspend/ResumeLayout.
+    internal static void TranslateInterface(this Form form, string lang) => TranslateForm(form, GetContext(lang));
 
     internal static string TranslateEnum<T>(T value, string lang) where T : Enum =>
         TranslateEnum(typeof(T).Name, value.ToString(), lang);
@@ -53,18 +57,29 @@ public static class WinFormsTranslator
     private static void TranslateForm(Control form, TranslationContext context)
     {
         form.SuspendLayout();
-
-        // Translate Title
-        var formName = form.Name;
-        formName = GetSaneFormName(formName);
-        form.Text = context.GetTranslatedText(formName, form.Text);
-
-        // Translate Controls
-        var translatable = GetTranslatableControls(form);
-        foreach (var c in translatable)
-            TranslateControl(c, context, formName);
-
+        form.Text = TranslateTitle(form.Name, form.Text, context, out var formName);
+        TranslateChildren(form.Controls, context, formName);
         form.ResumeLayout();
+    }
+
+    private static void TranslateForm(Form form, TranslationContext context)
+    {
+        form.SuspendLayout();
+        form.Text = TranslateTitle(form.Name, form.Text, context, out var formName);
+        TranslateChildren(form.Controls, context, formName);
+        form.ResumeLayout();
+    }
+
+    private static string TranslateTitle(string name, string text, TranslationContext context, out string formName)
+    {
+        formName = GetSaneFormName(name);
+        return context.GetTranslatedText(formName, text);
+    }
+
+    private static void TranslateChildren(Control.ControlCollection controls, TranslationContext context, string formName)
+    {
+        foreach (var c in GetTranslatableControls(controls))
+            TranslateControl(c, context, formName);
     }
 
     internal static void TranslateControls(IEnumerable<Control> controls, string baseLanguage)
@@ -145,7 +160,7 @@ public static class WinFormsTranslator
         return txt ?? string.Empty;
     }
 
-    private static IEnumerable<object> GetTranslatableControls(Control f)
+    private static IEnumerable<object> GetTranslatableControls(Control.ControlCollection f)
     {
         foreach (var z in f.GetChildrenOfType<Control>())
         {
@@ -233,8 +248,11 @@ public static class WinFormsTranslator
     }
 
     private static IEnumerable<T> GetChildrenOfType<T>(this Control control) where T : class
+        => control.Controls.GetChildrenOfType<T>();
+
+    private static IEnumerable<T> GetChildrenOfType<T>(this Control.ControlCollection controls) where T : class
     {
-        foreach (var child in control.Controls.OfType<Control>())
+        foreach (var child in controls.OfType<Control>())
         {
             if (child is T childOfT)
                 yield return childOfT;

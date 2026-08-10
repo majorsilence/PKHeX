@@ -28,14 +28,14 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            L_Species = new System.Windows.Forms.Label();
-            CB_Species = new System.Windows.Forms.ComboBox();
-            L_TimesEncountered = new System.Windows.Forms.Label();
-            NUD_TimesEncountered = new System.Windows.Forms.NumericUpDown();
-            L_RoamState = new System.Windows.Forms.Label();
-            CB_RoamState = new System.Windows.Forms.ComboBox();
-            B_Cancel = new System.Windows.Forms.Button();
-            B_Save = new System.Windows.Forms.Button();
+            L_Species = new Majorsilence.Forms.Label();
+            CB_Species = new Majorsilence.Forms.ComboBox();
+            L_TimesEncountered = new Majorsilence.Forms.Label();
+            NUD_TimesEncountered = new Majorsilence.Forms.NumericUpDown();
+            L_RoamState = new Majorsilence.Forms.Label();
+            CB_RoamState = new Majorsilence.Forms.ComboBox();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)NUD_TimesEncountered).BeginInit();
             SuspendLayout();
             // 
@@ -115,7 +115,7 @@ namespace PKHeX.WinForms
             // 
             // SAV_Roamer6
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(414, 101);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
@@ -125,13 +125,13 @@ namespace PKHeX.WinForms
             Controls.Add(L_TimesEncountered);
             Controls.Add(CB_Species);
             Controls.Add(L_Species);
-            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_Roamer6";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Roamer Editor";
             ((System.ComponentModel.ISupportInitialize)NUD_TimesEncountered).EndInit();
             ResumeLayout(false);
@@ -140,13 +140,13 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private System.Windows.Forms.Label L_Species;
-        private System.Windows.Forms.ComboBox CB_Species;
-        private System.Windows.Forms.Label L_TimesEncountered;
-        private System.Windows.Forms.NumericUpDown NUD_TimesEncountered;
-        private System.Windows.Forms.Label L_RoamState;
-        private System.Windows.Forms.ComboBox CB_RoamState;
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_Save;
+        private Majorsilence.Forms.Label L_Species;
+        private Majorsilence.Forms.ComboBox CB_Species;
+        private Majorsilence.Forms.Label L_TimesEncountered;
+        private Majorsilence.Forms.NumericUpDown NUD_TimesEncountered;
+        private Majorsilence.Forms.Label L_RoamState;
+        private Majorsilence.Forms.ComboBox CB_RoamState;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_Save;
     }
 }

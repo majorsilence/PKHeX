@@ -29,23 +29,23 @@ namespace PKHeX.WinForms.Controls
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            L_PropValue = new System.Windows.Forms.Label();
-            L_PropType = new System.Windows.Forms.Label();
-            B_Require = new System.Windows.Forms.Button();
-            CB_Property = new System.Windows.Forms.ComboBox();
-            CB_Format = new System.Windows.Forms.ComboBox();
-            toolTip1 = new System.Windows.Forms.ToolTip(components);
-            toolTip2 = new System.Windows.Forms.ToolTip(components);
-            toolTip3 = new System.Windows.Forms.ToolTip(components);
-            requireMenu = new System.Windows.Forms.ContextMenuStrip(components);
+            L_PropValue = new Majorsilence.Forms.Label();
+            L_PropType = new Majorsilence.Forms.Label();
+            B_Require = new Majorsilence.Forms.Button();
+            CB_Property = new Majorsilence.Forms.ComboBox();
+            CB_Format = new Majorsilence.Forms.ComboBox();
+            toolTip1 = new Majorsilence.Forms.ToolTip(components);
+            toolTip2 = new Majorsilence.Forms.ToolTip(components);
+            toolTip3 = new Majorsilence.Forms.ToolTip(components);
+            requireMenu = new Majorsilence.Forms.ContextMenuStrip(components);
             SuspendLayout();
             // 
             // L_PropValue
             // 
-            L_PropValue.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            L_PropValue.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             L_PropValue.AutoSize = true;
             L_PropValue.Location = new System.Drawing.Point(236, 30);
-            L_PropValue.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PropValue.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PropValue.Name = "L_PropValue";
             L_PropValue.Size = new System.Drawing.Size(89, 17);
             L_PropValue.TabIndex = 18;
@@ -55,7 +55,7 @@ namespace PKHeX.WinForms.Controls
             // 
             L_PropType.AutoSize = true;
             L_PropType.Location = new System.Drawing.Point(55, 28);
-            L_PropType.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            L_PropType.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
             L_PropType.Name = "L_PropType";
             L_PropType.Size = new System.Drawing.Size(85, 17);
             L_PropType.TabIndex = 17;
@@ -63,9 +63,9 @@ namespace PKHeX.WinForms.Controls
             // 
             // B_Require
             // 
-            B_Require.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            B_Require.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
             B_Require.Location = new System.Drawing.Point(236, 0);
-            B_Require.Margin = new System.Windows.Forms.Padding(4);
+            B_Require.Margin = new Majorsilence.Forms.Padding(4);
             B_Require.Name = "B_Require";
             B_Require.Size = new System.Drawing.Size(40, 25);
             B_Require.TabIndex = 2;
@@ -75,13 +75,13 @@ namespace PKHeX.WinForms.Controls
             // 
             // CB_Property
             // 
-            CB_Property.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
-            CB_Property.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
-            CB_Property.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
+            CB_Property.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            CB_Property.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.SuggestAppend;
+            CB_Property.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
             CB_Property.DropDownWidth = 200;
             CB_Property.FormattingEnabled = true;
             CB_Property.Location = new System.Drawing.Point(56, 0);
-            CB_Property.Margin = new System.Windows.Forms.Padding(4);
+            CB_Property.Margin = new Majorsilence.Forms.Padding(4);
             CB_Property.Name = "CB_Property";
             CB_Property.Size = new System.Drawing.Size(176, 25);
             CB_Property.TabIndex = 1;
@@ -89,10 +89,10 @@ namespace PKHeX.WinForms.Controls
             // 
             // CB_Format
             // 
-            CB_Format.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            CB_Format.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
             CB_Format.FormattingEnabled = true;
             CB_Format.Location = new System.Drawing.Point(0, 0);
-            CB_Format.Margin = new System.Windows.Forms.Padding(4);
+            CB_Format.Margin = new Majorsilence.Forms.Padding(4);
             CB_Format.Name = "CB_Format";
             CB_Format.Size = new System.Drawing.Size(52, 25);
             CB_Format.TabIndex = 0;
@@ -100,19 +100,19 @@ namespace PKHeX.WinForms.Controls
             // 
             // requireMenu
             // 
-            requireMenu.Font = new System.Drawing.Font("Consolas", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
+            requireMenu.Font = new Majorsilence.Forms.Drawing.Font("Consolas", 10F, Majorsilence.Forms.Drawing.FontStyle.Regular, Majorsilence.Forms.Drawing.GraphicsUnit.Point, 0);
             requireMenu.Name = "requireMenu";
             requireMenu.Size = new System.Drawing.Size(181, 26);
             // 
             // EntityInstructionBuilder
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             Controls.Add(L_PropValue);
             Controls.Add(L_PropType);
             Controls.Add(B_Require);
             Controls.Add(CB_Property);
             Controls.Add(CB_Format);
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             Name = "EntityInstructionBuilder";
             Size = new System.Drawing.Size(360, 46);
             ResumeLayout(false);
@@ -121,14 +121,14 @@ namespace PKHeX.WinForms.Controls
 
         #endregion
 
-        private System.Windows.Forms.Label L_PropValue;
-        private System.Windows.Forms.Label L_PropType;
-        private System.Windows.Forms.Button B_Require;
-        private System.Windows.Forms.ComboBox CB_Property;
-        private System.Windows.Forms.ComboBox CB_Format;
-        private System.Windows.Forms.ToolTip toolTip1;
-        private System.Windows.Forms.ToolTip toolTip2;
-        private System.Windows.Forms.ToolTip toolTip3;
-        private System.Windows.Forms.ContextMenuStrip requireMenu;
+        private Majorsilence.Forms.Label L_PropValue;
+        private Majorsilence.Forms.Label L_PropType;
+        private Majorsilence.Forms.Button B_Require;
+        private Majorsilence.Forms.ComboBox CB_Property;
+        private Majorsilence.Forms.ComboBox CB_Format;
+        private Majorsilence.Forms.ToolTip toolTip1;
+        private Majorsilence.Forms.ToolTip toolTip2;
+        private Majorsilence.Forms.ToolTip toolTip3;
+        private Majorsilence.Forms.ContextMenuStrip requireMenu;
     }
 }

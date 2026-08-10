@@ -1,7 +1,7 @@
 using System;
 using System.Drawing;
 using System.Text;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.Drawing.Misc;
 
@@ -35,18 +35,27 @@ public partial class SAV_Donut9a : Form
         lastIndex = 0;
         GetEntry(0);
 
-        AddDrop(this, LB_Donut, DonutEditor);
+        AddDropTargets(LB_Donut, DonutEditor);
+        AddDropTarget(this);
 
         DonutFlavorProfile.BackgroundImage = DonutSpriteUtil.GetFlavorProfileImage();
     }
 
-    private void AddDrop(params ReadOnlySpan<Control> objects)
+    private void AddDropTargets(params ReadOnlySpan<Control> objects)
     {
         foreach (var control in objects)
         {
             control.DragDrop += DragoutDrop;
             control.DragEnter += Dragout_DragOver;
         }
+    }
+
+    // The form takes the same handlers, but Majorsilence.Forms.Form is not a Control so it cannot go
+    // through the span above.
+    private void AddDropTarget(Form form)
+    {
+        form.DragDrop += DragoutDrop;
+        form.DragEnter += Dragout_DragOver;
     }
 
     private void LoadDonutNames()

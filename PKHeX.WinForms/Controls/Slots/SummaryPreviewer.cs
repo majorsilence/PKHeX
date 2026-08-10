@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Threading;
 using System.Threading.Tasks;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 
 namespace PKHeX.WinForms.Controls;
@@ -83,6 +83,17 @@ public sealed class SummaryPreviewer
             const uint SWP_NOACTIVATE = 0x0010;
             const uint SWP_SHOWWINDOW = 0x0040;
             const uint SWP_NOOWNERZORDER = 0x0200;
+
+            // user32 has no counterpart off Windows, and the P/Invoke throws DllNotFoundException --
+            // which the catch below would swallow, leaving the preview permanently invisible rather
+            // than merely un-styled. The interop only asks for "show without stealing focus, on top";
+            // Visible plus TopMost is the same intent through the managed surface.
+            if (!OperatingSystem.IsWindows())
+            {
+                frm.TopMost = visible;
+                frm.Visible = visible;
+                return;
+            }
 
             if (visible)
             {

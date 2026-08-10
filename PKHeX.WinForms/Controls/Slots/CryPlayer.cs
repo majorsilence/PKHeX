@@ -1,3 +1,4 @@
+using System;
 using System.Diagnostics;
 using System.IO;
 using System.Media;
@@ -12,9 +13,26 @@ namespace PKHeX.WinForms.Controls;
 public sealed class CryPlayer
 {
     /// <summary>
-    /// The <see cref="SoundPlayer"/> instance used to play sound files.
+    /// The <see cref="SoundPlayer"/> instance used to play sound files, or null where the platform has
+    /// no support for it.
     /// </summary>
-    private readonly SoundPlayer Sounds = new();
+    /// <remarks>
+    /// System.Media.SoundPlayer is Windows-only: constructing it anywhere else throws
+    /// PlatformNotSupportedException. It used to be built in the field initializer, so merely creating a
+    /// CryPlayer took the whole editor down at startup on other platforms. Built defensively instead, so
+    /// cries are silently unavailable rather than fatal. Restoring them off Windows needs a
+    /// cross-platform audio backend, which is a separate piece of work.
+    /// </remarks>
+    private readonly SoundPlayer? Sounds = CreatePlayer();
+
+    private static SoundPlayer? CreatePlayer()
+    {
+        if (!OperatingSystem.IsWindows())
+            return null;
+
+        try { return new SoundPlayer(); }
+        catch (PlatformNotSupportedException) { return null; }
+    }
 
     /// <summary>
     /// Plays the cry for the specified Pokémon species and form.
@@ -24,6 +42,9 @@ public sealed class CryPlayer
     public void PlayCry(ISpeciesForm pk, EntityContext context)
     {
         if (pk.Species == 0)
+            return;
+
+        if (Sounds is null)
             return;
 
         string path = GetCryPath(pk, Main.CryPath, context);
@@ -40,7 +61,7 @@ public sealed class CryPlayer
     /// </summary>
     public void Stop()
     {
-        if (string.IsNullOrWhiteSpace(Sounds.SoundLocation))
+        if (Sounds is null || string.IsNullOrWhiteSpace(Sounds.SoundLocation))
             return;
 
         try { Sounds.Stop(); }

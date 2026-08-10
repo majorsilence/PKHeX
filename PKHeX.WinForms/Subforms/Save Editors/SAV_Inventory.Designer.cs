@@ -29,27 +29,27 @@ namespace PKHeX.WinForms
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            B_Cancel = new System.Windows.Forms.Button();
-            B_Save = new System.Windows.Forms.Button();
-            tabControl1 = new System.Windows.Forms.TabControl();
-            B_GiveAll = new System.Windows.Forms.Button();
-            B_Sort = new System.Windows.Forms.Button();
-            sortMenu = new System.Windows.Forms.ContextMenuStrip(components);
-            mnuSortName = new System.Windows.Forms.ToolStripMenuItem();
-            mnuSortNameReverse = new System.Windows.Forms.ToolStripMenuItem();
-            mnuSortCount = new System.Windows.Forms.ToolStripMenuItem();
-            mnuSortCountReverse = new System.Windows.Forms.ToolStripMenuItem();
-            mnuSortIndex = new System.Windows.Forms.ToolStripMenuItem();
-            mnuSortIndexReverse = new System.Windows.Forms.ToolStripMenuItem();
-            giveMenu = new System.Windows.Forms.ContextMenuStrip(components);
-            giveAll = new System.Windows.Forms.ToolStripMenuItem();
-            giveNone = new System.Windows.Forms.ToolStripMenuItem();
-            giveModify = new System.Windows.Forms.ToolStripMenuItem();
-            L_Count = new System.Windows.Forms.Label();
-            NUD_Count = new System.Windows.Forms.NumericUpDown();
-            tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
-            toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
-            toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
+            tabControl1 = new Majorsilence.Forms.TabControl();
+            B_GiveAll = new Majorsilence.Forms.Button();
+            B_Sort = new Majorsilence.Forms.Button();
+            sortMenu = new Majorsilence.Forms.ContextMenuStrip(components);
+            mnuSortName = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuSortNameReverse = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuSortCount = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuSortCountReverse = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuSortIndex = new Majorsilence.Forms.ToolStripMenuItem();
+            mnuSortIndexReverse = new Majorsilence.Forms.ToolStripMenuItem();
+            giveMenu = new Majorsilence.Forms.ContextMenuStrip(components);
+            giveAll = new Majorsilence.Forms.ToolStripMenuItem();
+            giveNone = new Majorsilence.Forms.ToolStripMenuItem();
+            giveModify = new Majorsilence.Forms.ToolStripMenuItem();
+            L_Count = new Majorsilence.Forms.Label();
+            NUD_Count = new Majorsilence.Forms.NumericUpDown();
+            tableLayoutPanel1 = new Majorsilence.Forms.TableLayoutPanel();
+            toolStripSeparator1 = new Majorsilence.Forms.ToolStripSeparator();
+            toolStripSeparator2 = new Majorsilence.Forms.ToolStripSeparator();
             sortMenu.SuspendLayout();
             giveMenu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)NUD_Count).BeginInit();
@@ -58,9 +58,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(252, 37);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(0, 0, 4, 0);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(0, 0, 4, 0);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 14;
@@ -70,9 +70,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Right;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(252, 3);
-            B_Save.Margin = new System.Windows.Forms.Padding(0, 0, 4, 0);
+            B_Save.Margin = new Majorsilence.Forms.Padding(0, 0, 4, 0);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 15;
@@ -82,9 +82,9 @@ namespace PKHeX.WinForms
             // 
             // tabControl1
             // 
-            tabControl1.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            tabControl1.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
             tabControl1.Location = new System.Drawing.Point(0, 0);
-            tabControl1.Margin = new System.Windows.Forms.Padding(0);
+            tabControl1.Margin = new Majorsilence.Forms.Padding(0);
             tabControl1.Name = "tabControl1";
             tabControl1.Padding = new System.Drawing.Point(0, 0);
             tabControl1.SelectedIndex = 0;
@@ -94,10 +94,10 @@ namespace PKHeX.WinForms
             // 
             // B_GiveAll
             // 
-            B_GiveAll.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            B_GiveAll.Anchor = Majorsilence.Forms.AnchorStyles.Left;
             B_GiveAll.AutoSize = true;
             B_GiveAll.Location = new System.Drawing.Point(4, 37);
-            B_GiveAll.Margin = new System.Windows.Forms.Padding(4, 0, 0, 0);
+            B_GiveAll.Margin = new Majorsilence.Forms.Padding(4, 0, 0, 0);
             B_GiveAll.Name = "B_GiveAll";
             B_GiveAll.Size = new System.Drawing.Size(104, 27);
             B_GiveAll.TabIndex = 18;
@@ -107,11 +107,11 @@ namespace PKHeX.WinForms
             // 
             // B_Sort
             // 
-            B_Sort.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            B_Sort.Anchor = Majorsilence.Forms.AnchorStyles.Left;
             B_Sort.AutoSize = true;
             B_Sort.ContextMenuStrip = sortMenu;
             B_Sort.Location = new System.Drawing.Point(4, 3);
-            B_Sort.Margin = new System.Windows.Forms.Padding(4, 0, 0, 0);
+            B_Sort.Margin = new Majorsilence.Forms.Padding(4, 0, 0, 0);
             B_Sort.Name = "B_Sort";
             B_Sort.Size = new System.Drawing.Size(104, 27);
             B_Sort.TabIndex = 19;
@@ -121,7 +121,7 @@ namespace PKHeX.WinForms
             // 
             // sortMenu
             // 
-            sortMenu.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { mnuSortName, mnuSortNameReverse, toolStripSeparator2, mnuSortCount, mnuSortCountReverse, toolStripSeparator1, mnuSortIndex, mnuSortIndexReverse });
+            sortMenu.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] { mnuSortName, mnuSortNameReverse, toolStripSeparator2, mnuSortCount, mnuSortCountReverse, toolStripSeparator1, mnuSortIndex, mnuSortIndexReverse });
             sortMenu.Name = "modifyMenu";
             sortMenu.Size = new System.Drawing.Size(170, 148);
             // 
@@ -175,7 +175,7 @@ namespace PKHeX.WinForms
             // 
             // giveMenu
             // 
-            giveMenu.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { giveAll, giveNone, giveModify });
+            giveMenu.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] { giveAll, giveNone, giveModify });
             giveMenu.Name = "modifyMenu";
             giveMenu.Size = new System.Drawing.Size(118, 70);
             // 
@@ -205,7 +205,7 @@ namespace PKHeX.WinForms
             // 
             // L_Count
             // 
-            L_Count.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
+            L_Count.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
             L_Count.AutoSize = true;
             L_Count.Location = new System.Drawing.Point(111, 17);
             L_Count.Name = "L_Count";
@@ -215,7 +215,7 @@ namespace PKHeX.WinForms
             // 
             // NUD_Count
             // 
-            NUD_Count.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            NUD_Count.Anchor = Majorsilence.Forms.AnchorStyles.Left;
             NUD_Count.Location = new System.Drawing.Point(111, 38);
             NUD_Count.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             NUD_Count.Name = "NUD_Count";
@@ -226,22 +226,22 @@ namespace PKHeX.WinForms
             // tableLayoutPanel1
             // 
             tableLayoutPanel1.ColumnCount = 3;
-            tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
-            tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
-            tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            tableLayoutPanel1.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
+            tableLayoutPanel1.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
+            tableLayoutPanel1.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
             tableLayoutPanel1.Controls.Add(B_Save, 2, 0);
             tableLayoutPanel1.Controls.Add(B_Cancel, 2, 1);
             tableLayoutPanel1.Controls.Add(B_GiveAll, 0, 1);
             tableLayoutPanel1.Controls.Add(B_Sort, 0, 0);
             tableLayoutPanel1.Controls.Add(L_Count, 1, 0);
             tableLayoutPanel1.Controls.Add(NUD_Count, 1, 1);
-            tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Bottom;
+            tableLayoutPanel1.Dock = Majorsilence.Forms.DockStyle.Bottom;
             tableLayoutPanel1.Location = new System.Drawing.Point(0, 293);
-            tableLayoutPanel1.Margin = new System.Windows.Forms.Padding(0);
+            tableLayoutPanel1.Margin = new Majorsilence.Forms.Padding(0);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
             tableLayoutPanel1.RowCount = 2;
-            tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            tableLayoutPanel1.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Percent, 50F));
+            tableLayoutPanel1.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Percent, 50F));
             tableLayoutPanel1.Size = new System.Drawing.Size(344, 68);
             tableLayoutPanel1.TabIndex = 22;
             // 
@@ -257,7 +257,7 @@ namespace PKHeX.WinForms
             // 
             // SAV_Inventory
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(344, 361);
             Controls.Add(tableLayoutPanel1);
             Controls.Add(tabControl1);
@@ -266,7 +266,7 @@ namespace PKHeX.WinForms
             MinimizeBox = false;
             MinimumSize = new System.Drawing.Size(320, 400);
             Name = "SAV_Inventory";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "Inventory Editor";
             sortMenu.ResumeLayout(false);
             giveMenu.ResumeLayout(false);
@@ -278,26 +278,26 @@ namespace PKHeX.WinForms
         }
 
         #endregion
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.TabControl tabControl1;
-        private System.Windows.Forms.Button B_GiveAll;
-        private System.Windows.Forms.Button B_Sort;
-        private System.Windows.Forms.ContextMenuStrip sortMenu;
-        private System.Windows.Forms.ToolStripMenuItem mnuSortNameReverse;
-        private System.Windows.Forms.ToolStripMenuItem mnuSortCountReverse;
-        private System.Windows.Forms.ContextMenuStrip giveMenu;
-        private System.Windows.Forms.ToolStripMenuItem giveNone;
-        private System.Windows.Forms.ToolStripMenuItem giveAll;
-        private System.Windows.Forms.ToolStripMenuItem mnuSortName;
-        private System.Windows.Forms.ToolStripMenuItem mnuSortCount;
-        private System.Windows.Forms.Label L_Count;
-        private System.Windows.Forms.NumericUpDown NUD_Count;
-        private System.Windows.Forms.ToolStripMenuItem giveModify;
-        private System.Windows.Forms.ToolStripMenuItem mnuSortIndex;
-        private System.Windows.Forms.ToolStripMenuItem mnuSortIndexReverse;
-        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
-        private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
-        private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.TabControl tabControl1;
+        private Majorsilence.Forms.Button B_GiveAll;
+        private Majorsilence.Forms.Button B_Sort;
+        private Majorsilence.Forms.ContextMenuStrip sortMenu;
+        private Majorsilence.Forms.ToolStripMenuItem mnuSortNameReverse;
+        private Majorsilence.Forms.ToolStripMenuItem mnuSortCountReverse;
+        private Majorsilence.Forms.ContextMenuStrip giveMenu;
+        private Majorsilence.Forms.ToolStripMenuItem giveNone;
+        private Majorsilence.Forms.ToolStripMenuItem giveAll;
+        private Majorsilence.Forms.ToolStripMenuItem mnuSortName;
+        private Majorsilence.Forms.ToolStripMenuItem mnuSortCount;
+        private Majorsilence.Forms.Label L_Count;
+        private Majorsilence.Forms.NumericUpDown NUD_Count;
+        private Majorsilence.Forms.ToolStripMenuItem giveModify;
+        private Majorsilence.Forms.ToolStripMenuItem mnuSortIndex;
+        private Majorsilence.Forms.ToolStripMenuItem mnuSortIndexReverse;
+        private Majorsilence.Forms.TableLayoutPanel tableLayoutPanel1;
+        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator2;
+        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator1;
     }
 }

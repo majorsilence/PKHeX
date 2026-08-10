@@ -28,66 +28,66 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Cancel = new System.Windows.Forms.Button();
-            B_Save = new System.Windows.Forms.Button();
-            B_ClearAll = new System.Windows.Forms.Button();
-            B_GiveAll = new System.Windows.Forms.Button();
-            CLB_Unlock = new System.Windows.Forms.CheckedListBox();
-            GB_Field = new System.Windows.Forms.GroupBox();
-            L_F5 = new System.Windows.Forms.Label();
-            L_F6 = new System.Windows.Forms.Label();
-            L_F7 = new System.Windows.Forms.Label();
-            L_F8 = new System.Windows.Forms.Label();
-            L_F9 = new System.Windows.Forms.Label();
-            L_F0 = new System.Windows.Forms.Label();
-            L_F1 = new System.Windows.Forms.Label();
-            L_F2 = new System.Windows.Forms.Label();
-            L_F3 = new System.Windows.Forms.Label();
-            L_F4 = new System.Windows.Forms.Label();
-            NUD_F9B = new System.Windows.Forms.NumericUpDown();
-            NUD_F9A = new System.Windows.Forms.NumericUpDown();
-            NUD_F8B = new System.Windows.Forms.NumericUpDown();
-            NUD_F8A = new System.Windows.Forms.NumericUpDown();
-            NUD_F7B = new System.Windows.Forms.NumericUpDown();
-            NUD_F7A = new System.Windows.Forms.NumericUpDown();
-            NUD_F6B = new System.Windows.Forms.NumericUpDown();
-            NUD_F6A = new System.Windows.Forms.NumericUpDown();
-            NUD_F5B = new System.Windows.Forms.NumericUpDown();
-            NUD_F5A = new System.Windows.Forms.NumericUpDown();
-            NUD_F4B = new System.Windows.Forms.NumericUpDown();
-            NUD_F4A = new System.Windows.Forms.NumericUpDown();
-            NUD_F3B = new System.Windows.Forms.NumericUpDown();
-            NUD_F3A = new System.Windows.Forms.NumericUpDown();
-            NUD_F2B = new System.Windows.Forms.NumericUpDown();
-            NUD_F2A = new System.Windows.Forms.NumericUpDown();
-            NUD_F1B = new System.Windows.Forms.NumericUpDown();
-            NUD_F1A = new System.Windows.Forms.NumericUpDown();
-            NUD_F0B = new System.Windows.Forms.NumericUpDown();
-            NUD_F0A = new System.Windows.Forms.NumericUpDown();
-            GB_Battle = new System.Windows.Forms.GroupBox();
-            L_B6 = new System.Windows.Forms.Label();
-            L_B5 = new System.Windows.Forms.Label();
-            L_B4 = new System.Windows.Forms.Label();
-            L_B3 = new System.Windows.Forms.Label();
-            L_B2 = new System.Windows.Forms.Label();
-            L_B1 = new System.Windows.Forms.Label();
-            L_B0 = new System.Windows.Forms.Label();
-            NUD_B6B = new System.Windows.Forms.NumericUpDown();
-            NUD_B6A = new System.Windows.Forms.NumericUpDown();
-            NUD_B5B = new System.Windows.Forms.NumericUpDown();
-            NUD_B5A = new System.Windows.Forms.NumericUpDown();
-            NUD_B4B = new System.Windows.Forms.NumericUpDown();
-            NUD_B4A = new System.Windows.Forms.NumericUpDown();
-            NUD_B3B = new System.Windows.Forms.NumericUpDown();
-            NUD_B3A = new System.Windows.Forms.NumericUpDown();
-            NUD_B2B = new System.Windows.Forms.NumericUpDown();
-            NUD_B2A = new System.Windows.Forms.NumericUpDown();
-            NUD_B1B = new System.Windows.Forms.NumericUpDown();
-            NUD_B1A = new System.Windows.Forms.NumericUpDown();
-            NUD_B0B = new System.Windows.Forms.NumericUpDown();
-            NUD_B0A = new System.Windows.Forms.NumericUpDown();
-            NUD_Points = new System.Windows.Forms.NumericUpDown();
-            L_Points = new System.Windows.Forms.Label();
+            B_Cancel = new Majorsilence.Forms.Button();
+            B_Save = new Majorsilence.Forms.Button();
+            B_ClearAll = new Majorsilence.Forms.Button();
+            B_GiveAll = new Majorsilence.Forms.Button();
+            CLB_Unlock = new Majorsilence.Forms.CheckedListBox();
+            GB_Field = new Majorsilence.Forms.GroupBox();
+            L_F5 = new Majorsilence.Forms.Label();
+            L_F6 = new Majorsilence.Forms.Label();
+            L_F7 = new Majorsilence.Forms.Label();
+            L_F8 = new Majorsilence.Forms.Label();
+            L_F9 = new Majorsilence.Forms.Label();
+            L_F0 = new Majorsilence.Forms.Label();
+            L_F1 = new Majorsilence.Forms.Label();
+            L_F2 = new Majorsilence.Forms.Label();
+            L_F3 = new Majorsilence.Forms.Label();
+            L_F4 = new Majorsilence.Forms.Label();
+            NUD_F9B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F9A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F8B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F8A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F7B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F7A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F6B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F6A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F5B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F5A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F4B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F4A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F3B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F3A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F2B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F2A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F1B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F1A = new Majorsilence.Forms.NumericUpDown();
+            NUD_F0B = new Majorsilence.Forms.NumericUpDown();
+            NUD_F0A = new Majorsilence.Forms.NumericUpDown();
+            GB_Battle = new Majorsilence.Forms.GroupBox();
+            L_B6 = new Majorsilence.Forms.Label();
+            L_B5 = new Majorsilence.Forms.Label();
+            L_B4 = new Majorsilence.Forms.Label();
+            L_B3 = new Majorsilence.Forms.Label();
+            L_B2 = new Majorsilence.Forms.Label();
+            L_B1 = new Majorsilence.Forms.Label();
+            L_B0 = new Majorsilence.Forms.Label();
+            NUD_B6B = new Majorsilence.Forms.NumericUpDown();
+            NUD_B6A = new Majorsilence.Forms.NumericUpDown();
+            NUD_B5B = new Majorsilence.Forms.NumericUpDown();
+            NUD_B5A = new Majorsilence.Forms.NumericUpDown();
+            NUD_B4B = new Majorsilence.Forms.NumericUpDown();
+            NUD_B4A = new Majorsilence.Forms.NumericUpDown();
+            NUD_B3B = new Majorsilence.Forms.NumericUpDown();
+            NUD_B3A = new Majorsilence.Forms.NumericUpDown();
+            NUD_B2B = new Majorsilence.Forms.NumericUpDown();
+            NUD_B2A = new Majorsilence.Forms.NumericUpDown();
+            NUD_B1B = new Majorsilence.Forms.NumericUpDown();
+            NUD_B1A = new Majorsilence.Forms.NumericUpDown();
+            NUD_B0B = new Majorsilence.Forms.NumericUpDown();
+            NUD_B0A = new Majorsilence.Forms.NumericUpDown();
+            NUD_Points = new Majorsilence.Forms.NumericUpDown();
+            L_Points = new Majorsilence.Forms.Label();
             GB_Field.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)NUD_F9B).BeginInit();
             ((System.ComponentModel.ISupportInitialize)NUD_F9A).BeginInit();
@@ -129,9 +129,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(416, 289);
-            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 34;
@@ -141,9 +141,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(512, 289);
-            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 35;
@@ -153,9 +153,9 @@ namespace PKHeX.WinForms
             // 
             // B_ClearAll
             // 
-            B_ClearAll.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_ClearAll.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_ClearAll.Location = new System.Drawing.Point(416, 256);
-            B_ClearAll.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_ClearAll.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_ClearAll.Name = "B_ClearAll";
             B_ClearAll.Size = new System.Drawing.Size(88, 27);
             B_ClearAll.TabIndex = 39;
@@ -164,9 +164,9 @@ namespace PKHeX.WinForms
             // 
             // B_GiveAll
             // 
-            B_GiveAll.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
+            B_GiveAll.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
             B_GiveAll.Location = new System.Drawing.Point(512, 256);
-            B_GiveAll.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            B_GiveAll.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             B_GiveAll.Name = "B_GiveAll";
             B_GiveAll.Size = new System.Drawing.Size(88, 27);
             B_GiveAll.TabIndex = 40;
@@ -227,7 +227,7 @@ namespace PKHeX.WinForms
             L_F5.Size = new System.Drawing.Size(80, 23);
             L_F5.TabIndex = 75;
             L_F5.Text = "label13";
-            L_F5.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F5.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F6
             // 
@@ -236,7 +236,7 @@ namespace PKHeX.WinForms
             L_F6.Size = new System.Drawing.Size(80, 23);
             L_F6.TabIndex = 74;
             L_F6.Text = "label14";
-            L_F6.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F6.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F7
             // 
@@ -245,7 +245,7 @@ namespace PKHeX.WinForms
             L_F7.Size = new System.Drawing.Size(80, 23);
             L_F7.TabIndex = 73;
             L_F7.Text = "label15";
-            L_F7.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F7.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F8
             // 
@@ -254,7 +254,7 @@ namespace PKHeX.WinForms
             L_F8.Size = new System.Drawing.Size(80, 23);
             L_F8.TabIndex = 72;
             L_F8.Text = "label16";
-            L_F8.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F8.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F9
             // 
@@ -263,7 +263,7 @@ namespace PKHeX.WinForms
             L_F9.Size = new System.Drawing.Size(80, 23);
             L_F9.TabIndex = 71;
             L_F9.Text = "label17";
-            L_F9.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F9.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F0
             // 
@@ -272,7 +272,7 @@ namespace PKHeX.WinForms
             L_F0.Size = new System.Drawing.Size(80, 23);
             L_F0.TabIndex = 70;
             L_F0.Text = "label8";
-            L_F0.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F0.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F1
             // 
@@ -281,7 +281,7 @@ namespace PKHeX.WinForms
             L_F1.Size = new System.Drawing.Size(80, 23);
             L_F1.TabIndex = 69;
             L_F1.Text = "label9";
-            L_F1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F1.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F2
             // 
@@ -290,7 +290,7 @@ namespace PKHeX.WinForms
             L_F2.Size = new System.Drawing.Size(80, 23);
             L_F2.TabIndex = 68;
             L_F2.Text = "label10";
-            L_F2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F2.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F3
             // 
@@ -299,7 +299,7 @@ namespace PKHeX.WinForms
             L_F3.Size = new System.Drawing.Size(80, 23);
             L_F3.TabIndex = 67;
             L_F3.Text = "label11";
-            L_F3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F3.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_F4
             // 
@@ -308,7 +308,7 @@ namespace PKHeX.WinForms
             L_F4.Size = new System.Drawing.Size(80, 23);
             L_F4.TabIndex = 66;
             L_F4.Text = "label12";
-            L_F4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_F4.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_F9B
             // 
@@ -527,7 +527,7 @@ namespace PKHeX.WinForms
             L_B6.Size = new System.Drawing.Size(80, 23);
             L_B6.TabIndex = 67;
             L_B6.Text = "label7";
-            L_B6.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_B6.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_B5
             // 
@@ -536,7 +536,7 @@ namespace PKHeX.WinForms
             L_B5.Size = new System.Drawing.Size(80, 23);
             L_B5.TabIndex = 66;
             L_B5.Text = "label6";
-            L_B5.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_B5.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_B4
             // 
@@ -545,7 +545,7 @@ namespace PKHeX.WinForms
             L_B4.Size = new System.Drawing.Size(80, 23);
             L_B4.TabIndex = 65;
             L_B4.Text = "label5";
-            L_B4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_B4.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_B3
             // 
@@ -554,7 +554,7 @@ namespace PKHeX.WinForms
             L_B3.Size = new System.Drawing.Size(80, 23);
             L_B3.TabIndex = 64;
             L_B3.Text = "label4";
-            L_B3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_B3.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_B2
             // 
@@ -563,7 +563,7 @@ namespace PKHeX.WinForms
             L_B2.Size = new System.Drawing.Size(80, 23);
             L_B2.TabIndex = 63;
             L_B2.Text = "label3";
-            L_B2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_B2.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_B1
             // 
@@ -572,7 +572,7 @@ namespace PKHeX.WinForms
             L_B1.Size = new System.Drawing.Size(80, 23);
             L_B1.TabIndex = 62;
             L_B1.Text = "label2";
-            L_B1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_B1.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // L_B0
             // 
@@ -581,7 +581,7 @@ namespace PKHeX.WinForms
             L_B0.Size = new System.Drawing.Size(80, 23);
             L_B0.TabIndex = 61;
             L_B0.Text = "label1";
-            L_B0.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_B0.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // NUD_B6B
             // 
@@ -725,11 +725,11 @@ namespace PKHeX.WinForms
             L_Points.Size = new System.Drawing.Size(80, 23);
             L_Points.TabIndex = 69;
             L_Points.Text = "Points:";
-            L_Points.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            L_Points.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
             // 
             // SAV_OPower
             // 
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(608, 329);
             Controls.Add(L_Points);
             Controls.Add(NUD_Points);
@@ -740,13 +740,13 @@ namespace PKHeX.WinForms
             Controls.Add(B_ClearAll);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
-            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_OPower";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
             Text = "O-Power Editor";
             GB_Field.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)NUD_F9B).EndInit();
@@ -789,65 +789,65 @@ namespace PKHeX.WinForms
         }
 
         #endregion
-        private System.Windows.Forms.Button B_Cancel;
-        private System.Windows.Forms.Button B_Save;
-        private System.Windows.Forms.Button B_ClearAll;
-        private System.Windows.Forms.Button B_GiveAll;
-        private System.Windows.Forms.CheckedListBox CLB_Unlock;
-        private System.Windows.Forms.GroupBox GB_Field;
-        private System.Windows.Forms.NumericUpDown NUD_F9B;
-        private System.Windows.Forms.NumericUpDown NUD_F9A;
-        private System.Windows.Forms.NumericUpDown NUD_F8B;
-        private System.Windows.Forms.NumericUpDown NUD_F8A;
-        private System.Windows.Forms.NumericUpDown NUD_F7B;
-        private System.Windows.Forms.NumericUpDown NUD_F7A;
-        private System.Windows.Forms.NumericUpDown NUD_F6B;
-        private System.Windows.Forms.NumericUpDown NUD_F6A;
-        private System.Windows.Forms.NumericUpDown NUD_F5B;
-        private System.Windows.Forms.NumericUpDown NUD_F5A;
-        private System.Windows.Forms.NumericUpDown NUD_F4B;
-        private System.Windows.Forms.NumericUpDown NUD_F4A;
-        private System.Windows.Forms.NumericUpDown NUD_F3B;
-        private System.Windows.Forms.NumericUpDown NUD_F3A;
-        private System.Windows.Forms.NumericUpDown NUD_F2B;
-        private System.Windows.Forms.NumericUpDown NUD_F2A;
-        private System.Windows.Forms.NumericUpDown NUD_F1B;
-        private System.Windows.Forms.NumericUpDown NUD_F1A;
-        private System.Windows.Forms.NumericUpDown NUD_F0B;
-        private System.Windows.Forms.NumericUpDown NUD_F0A;
-        private System.Windows.Forms.GroupBox GB_Battle;
-        private System.Windows.Forms.NumericUpDown NUD_B6B;
-        private System.Windows.Forms.NumericUpDown NUD_B6A;
-        private System.Windows.Forms.NumericUpDown NUD_B5B;
-        private System.Windows.Forms.NumericUpDown NUD_B5A;
-        private System.Windows.Forms.NumericUpDown NUD_B4B;
-        private System.Windows.Forms.NumericUpDown NUD_B4A;
-        private System.Windows.Forms.NumericUpDown NUD_B3B;
-        private System.Windows.Forms.NumericUpDown NUD_B3A;
-        private System.Windows.Forms.NumericUpDown NUD_B2B;
-        private System.Windows.Forms.NumericUpDown NUD_B2A;
-        private System.Windows.Forms.NumericUpDown NUD_B1B;
-        private System.Windows.Forms.NumericUpDown NUD_B1A;
-        private System.Windows.Forms.NumericUpDown NUD_B0B;
-        private System.Windows.Forms.NumericUpDown NUD_B0A;
-        private System.Windows.Forms.Label L_B6;
-        private System.Windows.Forms.Label L_B5;
-        private System.Windows.Forms.Label L_B4;
-        private System.Windows.Forms.Label L_B3;
-        private System.Windows.Forms.Label L_B2;
-        private System.Windows.Forms.Label L_B1;
-        private System.Windows.Forms.Label L_B0;
-        private System.Windows.Forms.Label L_F5;
-        private System.Windows.Forms.Label L_F6;
-        private System.Windows.Forms.Label L_F7;
-        private System.Windows.Forms.Label L_F8;
-        private System.Windows.Forms.Label L_F9;
-        private System.Windows.Forms.Label L_F0;
-        private System.Windows.Forms.Label L_F1;
-        private System.Windows.Forms.Label L_F2;
-        private System.Windows.Forms.Label L_F3;
-        private System.Windows.Forms.Label L_F4;
-        private System.Windows.Forms.NumericUpDown NUD_Points;
-        private System.Windows.Forms.Label L_Points;
+        private Majorsilence.Forms.Button B_Cancel;
+        private Majorsilence.Forms.Button B_Save;
+        private Majorsilence.Forms.Button B_ClearAll;
+        private Majorsilence.Forms.Button B_GiveAll;
+        private Majorsilence.Forms.CheckedListBox CLB_Unlock;
+        private Majorsilence.Forms.GroupBox GB_Field;
+        private Majorsilence.Forms.NumericUpDown NUD_F9B;
+        private Majorsilence.Forms.NumericUpDown NUD_F9A;
+        private Majorsilence.Forms.NumericUpDown NUD_F8B;
+        private Majorsilence.Forms.NumericUpDown NUD_F8A;
+        private Majorsilence.Forms.NumericUpDown NUD_F7B;
+        private Majorsilence.Forms.NumericUpDown NUD_F7A;
+        private Majorsilence.Forms.NumericUpDown NUD_F6B;
+        private Majorsilence.Forms.NumericUpDown NUD_F6A;
+        private Majorsilence.Forms.NumericUpDown NUD_F5B;
+        private Majorsilence.Forms.NumericUpDown NUD_F5A;
+        private Majorsilence.Forms.NumericUpDown NUD_F4B;
+        private Majorsilence.Forms.NumericUpDown NUD_F4A;
+        private Majorsilence.Forms.NumericUpDown NUD_F3B;
+        private Majorsilence.Forms.NumericUpDown NUD_F3A;
+        private Majorsilence.Forms.NumericUpDown NUD_F2B;
+        private Majorsilence.Forms.NumericUpDown NUD_F2A;
+        private Majorsilence.Forms.NumericUpDown NUD_F1B;
+        private Majorsilence.Forms.NumericUpDown NUD_F1A;
+        private Majorsilence.Forms.NumericUpDown NUD_F0B;
+        private Majorsilence.Forms.NumericUpDown NUD_F0A;
+        private Majorsilence.Forms.GroupBox GB_Battle;
+        private Majorsilence.Forms.NumericUpDown NUD_B6B;
+        private Majorsilence.Forms.NumericUpDown NUD_B6A;
+        private Majorsilence.Forms.NumericUpDown NUD_B5B;
+        private Majorsilence.Forms.NumericUpDown NUD_B5A;
+        private Majorsilence.Forms.NumericUpDown NUD_B4B;
+        private Majorsilence.Forms.NumericUpDown NUD_B4A;
+        private Majorsilence.Forms.NumericUpDown NUD_B3B;
+        private Majorsilence.Forms.NumericUpDown NUD_B3A;
+        private Majorsilence.Forms.NumericUpDown NUD_B2B;
+        private Majorsilence.Forms.NumericUpDown NUD_B2A;
+        private Majorsilence.Forms.NumericUpDown NUD_B1B;
+        private Majorsilence.Forms.NumericUpDown NUD_B1A;
+        private Majorsilence.Forms.NumericUpDown NUD_B0B;
+        private Majorsilence.Forms.NumericUpDown NUD_B0A;
+        private Majorsilence.Forms.Label L_B6;
+        private Majorsilence.Forms.Label L_B5;
+        private Majorsilence.Forms.Label L_B4;
+        private Majorsilence.Forms.Label L_B3;
+        private Majorsilence.Forms.Label L_B2;
+        private Majorsilence.Forms.Label L_B1;
+        private Majorsilence.Forms.Label L_B0;
+        private Majorsilence.Forms.Label L_F5;
+        private Majorsilence.Forms.Label L_F6;
+        private Majorsilence.Forms.Label L_F7;
+        private Majorsilence.Forms.Label L_F8;
+        private Majorsilence.Forms.Label L_F9;
+        private Majorsilence.Forms.Label L_F0;
+        private Majorsilence.Forms.Label L_F1;
+        private Majorsilence.Forms.Label L_F2;
+        private Majorsilence.Forms.Label L_F3;
+        private Majorsilence.Forms.Label L_F4;
+        private Majorsilence.Forms.NumericUpDown NUD_Points;
+        private Majorsilence.Forms.Label L_Points;
     }
 }

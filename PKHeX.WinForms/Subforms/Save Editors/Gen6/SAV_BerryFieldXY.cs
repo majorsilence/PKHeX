@@ -1,5 +1,5 @@
 using System;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using static System.Buffers.Binary.BinaryPrimitives;
 

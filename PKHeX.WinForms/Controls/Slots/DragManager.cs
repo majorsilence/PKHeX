@@ -1,6 +1,7 @@
 using System;
 using System.Drawing;
-using System.Windows.Forms;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms;
 
 namespace PKHeX.WinForms.Controls;
 
@@ -54,6 +55,17 @@ public sealed class DragManager : IDisposable
     public void ResetCursor(Control sender)
     {
         SetCursor(sender, Cursors.Default);
+    }
+
+    /// <inheritdoc cref="ResetCursor(Control)"/>
+    /// <remarks>Majorsilence.Forms.Form is not a Control, so the window case needs its own overload.
+    /// Only Cursor is touched, which both types expose.</remarks>
+    public void ResetCursor(Form sender)
+    {
+        if (OwnedCursor is not null && !ReferenceEquals(OwnedCursor.Cursor, Cursors.Default))
+            DisposeOwnedCursor();
+        sender.Cursor = Cursors.Default;
+        Info.Cursor = Cursors.Default;
     }
 
     /// <summary>

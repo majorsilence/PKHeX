@@ -1,7 +1,7 @@
 using System;
-using System.Drawing;
-using System.Windows.Forms;
-using System.Windows.Forms.Automation;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms;
+using Majorsilence.Forms.Automation;
 using static PKHeX.WinForms.Properties.Resources;
 
 namespace PKHeX.WinForms.Controls;

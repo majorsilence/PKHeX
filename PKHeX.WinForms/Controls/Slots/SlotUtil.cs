@@ -1,6 +1,7 @@
 using System;
 using System.Drawing;
-using System.Windows.Forms;
+using Majorsilence.Forms.Drawing;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.Drawing.PokeSprite;
 

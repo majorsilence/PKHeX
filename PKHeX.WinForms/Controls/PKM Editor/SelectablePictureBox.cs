@@ -1,6 +1,6 @@
 using System;
-using System.Windows.Forms;
-using System.Windows.Forms.Automation;
+using Majorsilence.Forms;
+using Majorsilence.Forms.Automation;
 
 namespace PKHeX.WinForms.Controls;
 

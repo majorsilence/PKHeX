@@ -1,5 +1,5 @@
 using System;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.Drawing.PokeSprite;
 
@@ -214,7 +214,7 @@ public sealed partial class SAV_GlobalLink5 : Form
         if (!ushort.TryParse(value?.ToString(), out var itemID))
             return;
 
-        row.Cells[ItemSpriteColumnIndex].Value = SpriteUtil.GetItemSprite(itemID) ?? new System.Drawing.Bitmap(1, 1);
+        row.Cells[ItemSpriteColumnIndex].Value = SpriteUtil.GetItemSprite(itemID) ?? new Majorsilence.Forms.Drawing.Bitmap(1, 1);
     }
 
     private static void DGV_Items_DataError(object? sender, DataGridViewDataErrorEventArgs e)

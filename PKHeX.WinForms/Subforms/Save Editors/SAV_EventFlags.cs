@@ -1,8 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
+using SystemColors = Majorsilence.Forms.SystemColors;
 using System.Linq;
-using System.Windows.Forms;
+using Majorsilence.Forms;
 using PKHeX.Core;
 using PKHeX.WinForms.Controls;
 using static PKHeX.Core.MessageStrings;
