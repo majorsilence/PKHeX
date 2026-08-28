@@ -31,7 +31,7 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Majorsilence.Forms" Version="26.0.30" />
-    <PackageReference Include="Majorsilence.Forms.Avalonia" Version="26.0.30" />
+    <PackageReference Include="Majorsilence.Forms" Version="26.0.33" />
+    <PackageReference Include="Majorsilence.Forms.Avalonia" Version="26.0.33" />
   </ItemGroup>
 </Project>
