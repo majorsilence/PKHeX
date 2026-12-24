@@ -2,7 +2,7 @@ using System;
 using System.Diagnostics;
 using System.IO;
 using System.Media;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 
 namespace PKHeX.WinForms;

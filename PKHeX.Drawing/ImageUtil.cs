@@ -1,7 +1,6 @@
 using System;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Imaging;
+using System.Drawing.Imaging;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 

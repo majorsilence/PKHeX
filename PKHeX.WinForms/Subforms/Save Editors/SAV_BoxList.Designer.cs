@@ -28,13 +28,13 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            FLP_Boxes = new Majorsilence.Forms.FlowLayoutPanel();
+            FLP_Boxes = new System.Windows.Forms.FlowLayoutPanel();
             SuspendLayout();
             // 
             // FLP_Boxes
             // 
             FLP_Boxes.AutoScroll = true;
-            FLP_Boxes.Dock = Majorsilence.Forms.DockStyle.Fill;
+            FLP_Boxes.Dock = System.Windows.Forms.DockStyle.Fill;
             FLP_Boxes.Location = new System.Drawing.Point(0, 0);
             FLP_Boxes.Name = "FLP_Boxes";
             FLP_Boxes.Size = new System.Drawing.Size(250, 185);
@@ -43,15 +43,15 @@ namespace PKHeX.WinForms
             // SAV_BoxList
             // 
             AllowDrop = true;
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(250, 185);
             Controls.Add(FLP_Boxes);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.SizableToolWindow;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.SizableToolWindow;
             Icon = global::PKHeX.WinForms.Properties.Resources.Icon;
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_BoxList";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Storage Viewer";
             ResumeLayout(false);
 
@@ -59,6 +59,6 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.FlowLayoutPanel FLP_Boxes;
+        private System.Windows.Forms.FlowLayoutPanel FLP_Boxes;
     }
 }

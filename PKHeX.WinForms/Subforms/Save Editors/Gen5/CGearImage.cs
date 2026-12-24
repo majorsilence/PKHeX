@@ -1,7 +1,7 @@
 using System;
 using System.Diagnostics;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Imaging;
+using System.Drawing;
+using System.Drawing.Imaging;
 using PKHeX.Core;
 using PKHeX.Drawing;
 

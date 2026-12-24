@@ -4,8 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Text;
+using System.Drawing.Text;
 using System.IO;
 
 namespace PKHeX.WinForms;

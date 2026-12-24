@@ -34,18 +34,18 @@ namespace PKHeX.WinForms.Controls
             // pokeGrid1
             // 
             PartyPokeGrid.AutoSize = true;
-            PartyPokeGrid.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
-            PartyPokeGrid.BackgroundImageLayout = Majorsilence.Forms.ImageLayout.Stretch;
-            PartyPokeGrid.Dock = Majorsilence.Forms.DockStyle.Fill;
+            PartyPokeGrid.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            PartyPokeGrid.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            PartyPokeGrid.Dock = System.Windows.Forms.DockStyle.Fill;
             PartyPokeGrid.Location = new System.Drawing.Point(0, 0);
-            PartyPokeGrid.Margin = new Majorsilence.Forms.Padding(0);
+            PartyPokeGrid.Margin = new System.Windows.Forms.Padding(0);
             PartyPokeGrid.Name = "PartyPokeGrid";
             PartyPokeGrid.Size = new System.Drawing.Size(251, 185);
             PartyPokeGrid.TabIndex = 66;
             // 
             // PartyEditor
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             AutoSize = true;
             Controls.Add(PartyPokeGrid);
             Name = "PartyEditor";

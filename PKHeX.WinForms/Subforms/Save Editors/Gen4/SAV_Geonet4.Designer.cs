@@ -30,26 +30,26 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Save = new Majorsilence.Forms.Button();
-            B_Cancel = new Majorsilence.Forms.Button();
-            B_SetAllLocations = new Majorsilence.Forms.Button();
-            B_SetAllLegalLocations = new Majorsilence.Forms.Button();
-            B_ClearLocations = new Majorsilence.Forms.Button();
-            CHK_GlobalFlag = new Majorsilence.Forms.CheckBox();
-            Item_CountryIndex = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            Item_Country = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            Item_RegionIndex = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            Item_Region = new Majorsilence.Forms.DataGridViewTextBoxColumn();
+            B_Save = new System.Windows.Forms.Button();
+            B_Cancel = new System.Windows.Forms.Button();
+            B_SetAllLocations = new System.Windows.Forms.Button();
+            B_SetAllLegalLocations = new System.Windows.Forms.Button();
+            B_ClearLocations = new System.Windows.Forms.Button();
+            CHK_GlobalFlag = new System.Windows.Forms.CheckBox();
+            Item_CountryIndex = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            Item_Country = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            Item_RegionIndex = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            Item_Region = new System.Windows.Forms.DataGridViewTextBoxColumn();
             DGV_Geonet = new DoubleBufferedDataGridView();
-            Item_Point = new Majorsilence.Forms.DataGridViewComboBoxColumn();
+            Item_Point = new System.Windows.Forms.DataGridViewComboBoxColumn();
             ((System.ComponentModel.ISupportInitialize)DGV_Geonet).BeginInit();
             SuspendLayout();
             // 
             // B_Save
             // 
-            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(435, 381);
-            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 6;
@@ -59,9 +59,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(341, 381);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 5;
@@ -72,7 +72,7 @@ namespace PKHeX.WinForms
             // B_SetAllLocations
             // 
             B_SetAllLocations.Location = new System.Drawing.Point(13, 12);
-            B_SetAllLocations.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_SetAllLocations.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_SetAllLocations.Name = "B_SetAllLocations";
             B_SetAllLocations.Size = new System.Drawing.Size(160, 27);
             B_SetAllLocations.TabIndex = 0;
@@ -83,7 +83,7 @@ namespace PKHeX.WinForms
             // B_SetAllLegalLocations
             // 
             B_SetAllLegalLocations.Location = new System.Drawing.Point(185, 12);
-            B_SetAllLegalLocations.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_SetAllLegalLocations.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_SetAllLegalLocations.Name = "B_SetAllLegalLocations";
             B_SetAllLegalLocations.Size = new System.Drawing.Size(160, 27);
             B_SetAllLegalLocations.TabIndex = 1;
@@ -94,7 +94,7 @@ namespace PKHeX.WinForms
             // B_ClearLocations
             // 
             B_ClearLocations.Location = new System.Drawing.Point(357, 12);
-            B_ClearLocations.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_ClearLocations.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_ClearLocations.Name = "B_ClearLocations";
             B_ClearLocations.Size = new System.Drawing.Size(160, 27);
             B_ClearLocations.TabIndex = 2;
@@ -104,10 +104,10 @@ namespace PKHeX.WinForms
             // 
             // CHK_GlobalFlag
             // 
-            CHK_GlobalFlag.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            CHK_GlobalFlag.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             CHK_GlobalFlag.AutoSize = true;
             CHK_GlobalFlag.Location = new System.Drawing.Point(13, 355);
-            CHK_GlobalFlag.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CHK_GlobalFlag.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CHK_GlobalFlag.Name = "CHK_GlobalFlag";
             CHK_GlobalFlag.Size = new System.Drawing.Size(131, 19);
             CHK_GlobalFlag.TabIndex = 4;
@@ -120,17 +120,17 @@ namespace PKHeX.WinForms
             DGV_Geonet.AllowUserToDeleteRows = false;
             DGV_Geonet.AllowUserToResizeColumns = false;
             DGV_Geonet.AllowUserToResizeRows = false;
-            DGV_Geonet.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            DGV_Geonet.CellBorderStyle = Majorsilence.Forms.DataGridViewCellBorderStyle.None;
-            DGV_Geonet.ColumnHeadersBorderStyle = Majorsilence.Forms.DataGridViewHeaderBorderStyle.Single;
-            DGV_Geonet.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            DGV_Geonet.Columns.AddRange(new Majorsilence.Forms.DataGridViewColumn[] { Item_CountryIndex, Item_Country, Item_RegionIndex, Item_Region, Item_Point });
-            DGV_Geonet.EditMode = Majorsilence.Forms.DataGridViewEditMode.EditOnEnter;
+            DGV_Geonet.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            DGV_Geonet.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
+            DGV_Geonet.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
+            DGV_Geonet.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            DGV_Geonet.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] { Item_CountryIndex, Item_Country, Item_RegionIndex, Item_Region, Item_Point });
+            DGV_Geonet.EditMode = System.Windows.Forms.DataGridViewEditMode.EditOnEnter;
             DGV_Geonet.Location = new System.Drawing.Point(13, 45);
             DGV_Geonet.MultiSelect = false;
             DGV_Geonet.Name = "DGV_Geonet";
             DGV_Geonet.RowHeadersVisible = false;
-            DGV_Geonet.SelectionMode = Majorsilence.Forms.DataGridViewSelectionMode.CellSelect;
+            DGV_Geonet.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.CellSelect;
             DGV_Geonet.Size = new System.Drawing.Size(505, 304);
             DGV_Geonet.StandardTab = true;
             DGV_Geonet.TabIndex = 3;
@@ -140,51 +140,51 @@ namespace PKHeX.WinForms
             Item_CountryIndex.HeaderText = "CountryIndex";
             Item_CountryIndex.Name = "Item_CountryIndex";
             Item_CountryIndex.ReadOnly = true;
-            Item_CountryIndex.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.NotSortable;
+            Item_CountryIndex.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
             Item_CountryIndex.Visible = false;
             // 
             // Item_Country
             // 
-            Item_Country.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            Item_Country.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
             Item_Country.FillWeight = 150F;
             Item_Country.HeaderText = "Country";
             Item_Country.MinimumWidth = 50;
             Item_Country.Name = "Item_Country";
             Item_Country.ReadOnly = true;
-            Item_Country.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.NotSortable;
+            Item_Country.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
             // 
             // Item_RegionIndex
             // 
             Item_RegionIndex.HeaderText = "RegionIndex";
             Item_RegionIndex.Name = "Item_RegionIndex";
             Item_RegionIndex.ReadOnly = true;
-            Item_RegionIndex.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.NotSortable;
+            Item_RegionIndex.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
             Item_RegionIndex.Visible = false;
             // 
             // Item_Region
             // 
-            Item_Region.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            Item_Region.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
             Item_Region.FillWeight = 150F;
             Item_Region.HeaderText = "Region";
             Item_Region.MinimumWidth = 50;
             Item_Region.Name = "Item_Region";
             Item_Region.ReadOnly = true;
-            Item_Region.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.NotSortable;
+            Item_Region.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.NotSortable;
             // 
             // Item_Point
             // 
-            Item_Point.DisplayStyle = Majorsilence.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
+            Item_Point.DisplayStyle = System.Windows.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
             Item_Point.FillWeight = 50F;
-            Item_Point.FlatStyle = Majorsilence.Forms.FlatStyle.Flat;
+            Item_Point.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             Item_Point.HeaderText = "Point";
             Item_Point.MinimumWidth = 50;
             Item_Point.Name = "Item_Point";
-            Item_Point.Resizable = Majorsilence.Forms.DataGridViewTriState.True;
+            Item_Point.Resizable = System.Windows.Forms.DataGridViewTriState.True;
             Item_Point.Width = 50;
             // 
             // SAV_Geonet4
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(530, 417);
             Controls.Add(DGV_Geonet);
             Controls.Add(CHK_GlobalFlag);
@@ -194,10 +194,10 @@ namespace PKHeX.WinForms
             Controls.Add(B_Cancel);
             Controls.Add(B_Save);
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(2);
+            Margin = new System.Windows.Forms.Padding(2);
             MaximizeBox = false;
             Name = "SAV_Geonet4";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Geonet Editor";
             ((System.ComponentModel.ISupportInitialize)DGV_Geonet).EndInit();
             ResumeLayout(false);
@@ -205,17 +205,17 @@ namespace PKHeX.WinForms
         }
 
         #endregion
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.Button B_SetAllLocations;
-        private Majorsilence.Forms.Button B_SetAllLegalLocations;
-        private Majorsilence.Forms.Button B_ClearLocations;
-        private Majorsilence.Forms.CheckBox CHK_GlobalFlag;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.Button B_SetAllLocations;
+        private System.Windows.Forms.Button B_SetAllLegalLocations;
+        private System.Windows.Forms.Button B_ClearLocations;
+        private System.Windows.Forms.CheckBox CHK_GlobalFlag;
         private DoubleBufferedDataGridView DGV_Geonet;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn Item_Country;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn Item_Region;
-        private Majorsilence.Forms.DataGridViewComboBoxColumn Item_Point;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn Item_CountryIndex;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn Item_RegionIndex;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Item_Country;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Item_Region;
+        private System.Windows.Forms.DataGridViewComboBoxColumn Item_Point;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Item_CountryIndex;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Item_RegionIndex;
     }
 }

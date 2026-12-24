@@ -1,4 +1,4 @@
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace PKHeX.WinForms
 {
@@ -174,16 +174,16 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.TableLayoutPanel TLP_Main;
-        private Majorsilence.Forms.Label L_Position0;
-        private Majorsilence.Forms.NumericUpDown NUD_Position0;
-        private Majorsilence.Forms.Label L_Position1;
-        private Majorsilence.Forms.NumericUpDown NUD_Position1;
-        private Majorsilence.Forms.Label L_Position2;
-        private Majorsilence.Forms.NumericUpDown NUD_Position2;
-        private Majorsilence.Forms.Label L_UnusedPosition;
-        private Majorsilence.Forms.NumericUpDown NUD_PositionUnused;
-        private Majorsilence.Forms.Label L_InteractedToday;
-        private Majorsilence.Forms.CheckBox CHK_InteractedToday;
+        private System.Windows.Forms.TableLayoutPanel TLP_Main;
+        private System.Windows.Forms.Label L_Position0;
+        private System.Windows.Forms.NumericUpDown NUD_Position0;
+        private System.Windows.Forms.Label L_Position1;
+        private System.Windows.Forms.NumericUpDown NUD_Position1;
+        private System.Windows.Forms.Label L_Position2;
+        private System.Windows.Forms.NumericUpDown NUD_Position2;
+        private System.Windows.Forms.Label L_UnusedPosition;
+        private System.Windows.Forms.NumericUpDown NUD_PositionUnused;
+        private System.Windows.Forms.Label L_InteractedToday;
+        private System.Windows.Forms.CheckBox CHK_InteractedToday;
     }
 }

@@ -30,52 +30,52 @@ namespace PKHeX.WinForms
         public void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            Majorsilence.Forms.ComponentResourceManager resources = new Majorsilence.Forms.ComponentResourceManager(typeof(Main));
-            menuStrip1 = new Majorsilence.Forms.MenuStrip();
-            Menu_File = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Open = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Save = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_ExportSAV = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Exit = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Tools = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Showdown = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_ShowdownImportPKM = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_ShowdownExportPKM = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_ShowdownExportParty = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_ShowdownExportCurrentBox = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Data = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_LoadBoxes = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_DumpBoxes = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_DumpBox = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Report = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Database = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_MGDatabase = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_EncDatabase = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_BatchEditor = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Folder = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Options = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Language = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Undo = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Redo = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_Settings = new Majorsilence.Forms.ToolStripMenuItem();
-            Menu_About = new Majorsilence.Forms.ToolStripMenuItem();
-            L_UpdateAvailable = new Majorsilence.Forms.LinkLabel();
-            toolTip = new Majorsilence.Forms.ToolTip(components);
-            splitContainer1 = new Majorsilence.Forms.SplitContainer();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Main));
+            menuStrip1 = new System.Windows.Forms.MenuStrip();
+            Menu_File = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Open = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Save = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_ExportSAV = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Exit = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Tools = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Showdown = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_ShowdownImportPKM = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_ShowdownExportPKM = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_ShowdownExportParty = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_ShowdownExportCurrentBox = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Data = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_LoadBoxes = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_DumpBoxes = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_DumpBox = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Report = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Database = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_MGDatabase = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_EncDatabase = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_BatchEditor = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Folder = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Options = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Language = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Undo = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Redo = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_Settings = new System.Windows.Forms.ToolStripMenuItem();
+            Menu_About = new System.Windows.Forms.ToolStripMenuItem();
+            L_UpdateAvailable = new System.Windows.Forms.LinkLabel();
+            toolTip = new System.Windows.Forms.ToolTip(components);
+            splitContainer1 = new System.Windows.Forms.SplitContainer();
             dragout = new PKHeX.WinForms.Controls.SelectablePictureBox();
-            PB_Legal = new Majorsilence.Forms.PictureBox();
+            PB_Legal = new System.Windows.Forms.PictureBox();
             PKME_Tabs = new PKHeX.WinForms.Controls.PKMEditor();
             C_SAV = new PKHeX.WinForms.Controls.SAVEditor();
-            splitContainer2 = new Majorsilence.Forms.SplitContainer();
-            toolStripSeparator1 = new Majorsilence.Forms.ToolStripSeparator();
-            toolStripSeparator2 = new Majorsilence.Forms.ToolStripSeparator();
-            toolStripSeparator3 = new Majorsilence.Forms.ToolStripSeparator();
-            toolStripSeparator4 = new Majorsilence.Forms.ToolStripSeparator();
-            toolStripSeparator5 = new Majorsilence.Forms.ToolStripSeparator();
-            toolStripSeparator6 = new Majorsilence.Forms.ToolStripSeparator();
-            toolStripSeparator7 = new Majorsilence.Forms.ToolStripSeparator();
-            toolStripSeparator8 = new Majorsilence.Forms.ToolStripSeparator();
-            toolStripSeparator9 = new Majorsilence.Forms.ToolStripSeparator();
+            splitContainer2 = new System.Windows.Forms.SplitContainer();
+            toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
+            toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
+            toolStripSeparator3 = new System.Windows.Forms.ToolStripSeparator();
+            toolStripSeparator4 = new System.Windows.Forms.ToolStripSeparator();
+            toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
+            toolStripSeparator6 = new System.Windows.Forms.ToolStripSeparator();
+            toolStripSeparator7 = new System.Windows.Forms.ToolStripSeparator();
+            toolStripSeparator8 = new System.Windows.Forms.ToolStripSeparator();
+            toolStripSeparator9 = new System.Windows.Forms.ToolStripSeparator();
             menuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
             splitContainer1.Panel1.SuspendLayout();
@@ -94,17 +94,17 @@ namespace PKHeX.WinForms
             menuStrip1.AccessibleDescription = "Main Window Menustrip";
             menuStrip1.AccessibleName = "Main Window Menustrip";
             menuStrip1.BackColor = System.Drawing.Color.Transparent;
-            menuStrip1.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] { Menu_File, Menu_Tools, Menu_Options });
+            menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { Menu_File, Menu_Tools, Menu_Options });
             menuStrip1.Location = new System.Drawing.Point(0, 0);
             menuStrip1.Name = "menuStrip1";
-            menuStrip1.Padding = new Majorsilence.Forms.Padding(7, 2, 0, 2);
+            menuStrip1.Padding = new System.Windows.Forms.Padding(7, 2, 0, 2);
             menuStrip1.Size = new System.Drawing.Size(864, 25);
             menuStrip1.TabIndex = 1;
             menuStrip1.Text = "menuStrip1";
             // 
             // Menu_File
             // 
-            Menu_File.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] { Menu_Open, toolStripSeparator9, Menu_Save, Menu_ExportSAV, toolStripSeparator3, Menu_Exit });
+            Menu_File.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { Menu_Open, toolStripSeparator9, Menu_Save, Menu_ExportSAV, toolStripSeparator3, Menu_Exit });
             Menu_File.Name = "Menu_File";
             Menu_File.Size = new System.Drawing.Size(39, 21);
             Menu_File.Text = "File";
@@ -113,7 +113,7 @@ namespace PKHeX.WinForms
             // 
             Menu_Open.Image = Properties.Resources.open;
             Menu_Open.Name = "Menu_Open";
-            Menu_Open.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.O;
+            Menu_Open.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.O;
             Menu_Open.ShowShortcutKeys = false;
             Menu_Open.Size = new System.Drawing.Size(180, 22);
             Menu_Open.Text = "&Open...";
@@ -123,7 +123,7 @@ namespace PKHeX.WinForms
             // 
             Menu_Save.Image = Properties.Resources.savePKM;
             Menu_Save.Name = "Menu_Save";
-            Menu_Save.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.S;
+            Menu_Save.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.S;
             Menu_Save.ShowShortcutKeys = false;
             Menu_Save.Size = new System.Drawing.Size(180, 22);
             Menu_Save.Text = "&Save PKM...";
@@ -133,7 +133,7 @@ namespace PKHeX.WinForms
             // 
             Menu_ExportSAV.Image = Properties.Resources.saveSAV;
             Menu_ExportSAV.Name = "Menu_ExportSAV";
-            Menu_ExportSAV.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.E;
+            Menu_ExportSAV.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.E;
             Menu_ExportSAV.ShowShortcutKeys = false;
             Menu_ExportSAV.Size = new System.Drawing.Size(180, 22);
             Menu_ExportSAV.Text = "&Export SAV...";
@@ -143,7 +143,7 @@ namespace PKHeX.WinForms
             // 
             Menu_Exit.Image = Properties.Resources.exit;
             Menu_Exit.Name = "Menu_Exit";
-            Menu_Exit.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.Q;
+            Menu_Exit.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Q;
             Menu_Exit.ShowShortcutKeys = false;
             Menu_Exit.Size = new System.Drawing.Size(180, 22);
             Menu_Exit.Text = "&Quit";
@@ -151,14 +151,14 @@ namespace PKHeX.WinForms
             // 
             // Menu_Tools
             // 
-            Menu_Tools.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] { Menu_Showdown, Menu_Data, toolStripSeparator7, Menu_Folder });
+            Menu_Tools.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { Menu_Showdown, Menu_Data, toolStripSeparator7, Menu_Folder });
             Menu_Tools.Name = "Menu_Tools";
             Menu_Tools.Size = new System.Drawing.Size(51, 21);
             Menu_Tools.Text = "Tools";
             // 
             // Menu_Showdown
             // 
-            Menu_Showdown.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] { Menu_ShowdownImportPKM, toolStripSeparator8, Menu_ShowdownExportPKM, Menu_ShowdownExportParty, Menu_ShowdownExportCurrentBox });
+            Menu_Showdown.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { Menu_ShowdownImportPKM, toolStripSeparator8, Menu_ShowdownExportPKM, Menu_ShowdownExportParty, Menu_ShowdownExportCurrentBox });
             Menu_Showdown.Image = Properties.Resources.showdown;
             Menu_Showdown.Name = "Menu_Showdown";
             Menu_Showdown.Size = new System.Drawing.Size(180, 22);
@@ -168,7 +168,7 @@ namespace PKHeX.WinForms
             // 
             Menu_ShowdownImportPKM.Image = Properties.Resources.import;
             Menu_ShowdownImportPKM.Name = "Menu_ShowdownImportPKM";
-            Menu_ShowdownImportPKM.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.T;
+            Menu_ShowdownImportPKM.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.T;
             Menu_ShowdownImportPKM.ShowShortcutKeys = false;
             Menu_ShowdownImportPKM.Size = new System.Drawing.Size(264, 22);
             Menu_ShowdownImportPKM.Text = "Import Set from Clipboard";
@@ -178,7 +178,7 @@ namespace PKHeX.WinForms
             // 
             Menu_ShowdownExportPKM.Image = Properties.Resources.export;
             Menu_ShowdownExportPKM.Name = "Menu_ShowdownExportPKM";
-            Menu_ShowdownExportPKM.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.Shift | Majorsilence.Forms.Keys.T;
+            Menu_ShowdownExportPKM.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift | System.Windows.Forms.Keys.T;
             Menu_ShowdownExportPKM.ShowShortcutKeys = false;
             Menu_ShowdownExportPKM.Size = new System.Drawing.Size(264, 22);
             Menu_ShowdownExportPKM.Text = "Export Set to Clipboard";
@@ -202,7 +202,7 @@ namespace PKHeX.WinForms
             // 
             // Menu_Data
             // 
-            Menu_Data.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] { Menu_LoadBoxes, Menu_DumpBoxes, Menu_DumpBox, toolStripSeparator4, Menu_Report, toolStripSeparator6, Menu_Database, Menu_MGDatabase, Menu_EncDatabase, toolStripSeparator5, Menu_BatchEditor });
+            Menu_Data.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { Menu_LoadBoxes, Menu_DumpBoxes, Menu_DumpBox, toolStripSeparator4, Menu_Report, toolStripSeparator6, Menu_Database, Menu_MGDatabase, Menu_EncDatabase, toolStripSeparator5, Menu_BatchEditor });
             Menu_Data.Image = Properties.Resources.data;
             Menu_Data.Name = "Menu_Data";
             Menu_Data.Size = new System.Drawing.Size(180, 22);
@@ -236,7 +236,7 @@ namespace PKHeX.WinForms
             // 
             Menu_Report.Image = Properties.Resources.report;
             Menu_Report.Name = "Menu_Report";
-            Menu_Report.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.R;
+            Menu_Report.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.R;
             Menu_Report.ShowShortcutKeys = false;
             Menu_Report.Size = new System.Drawing.Size(197, 22);
             Menu_Report.Text = "Box Data &Report";
@@ -246,7 +246,7 @@ namespace PKHeX.WinForms
             // 
             Menu_Database.Image = Properties.Resources.database;
             Menu_Database.Name = "Menu_Database";
-            Menu_Database.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.D;
+            Menu_Database.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.D;
             Menu_Database.ShowShortcutKeys = false;
             Menu_Database.Size = new System.Drawing.Size(197, 22);
             Menu_Database.Text = "PKM &Database";
@@ -256,7 +256,7 @@ namespace PKHeX.WinForms
             // 
             Menu_MGDatabase.Image = Properties.Resources.gift;
             Menu_MGDatabase.Name = "Menu_MGDatabase";
-            Menu_MGDatabase.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.G;
+            Menu_MGDatabase.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.G;
             Menu_MGDatabase.ShowShortcutKeys = false;
             Menu_MGDatabase.Size = new System.Drawing.Size(197, 22);
             Menu_MGDatabase.Text = "&Mystery Gift Database";
@@ -266,7 +266,7 @@ namespace PKHeX.WinForms
             // 
             Menu_EncDatabase.Image = Properties.Resources.users;
             Menu_EncDatabase.Name = "Menu_EncDatabase";
-            Menu_EncDatabase.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.N;
+            Menu_EncDatabase.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.N;
             Menu_EncDatabase.ShowShortcutKeys = false;
             Menu_EncDatabase.Size = new System.Drawing.Size(197, 22);
             Menu_EncDatabase.Text = "E&ncounter Database";
@@ -276,7 +276,7 @@ namespace PKHeX.WinForms
             // 
             Menu_BatchEditor.Image = Properties.Resources.settings;
             Menu_BatchEditor.Name = "Menu_BatchEditor";
-            Menu_BatchEditor.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.M;
+            Menu_BatchEditor.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.M;
             Menu_BatchEditor.ShowShortcutKeys = false;
             Menu_BatchEditor.Size = new System.Drawing.Size(197, 22);
             Menu_BatchEditor.Text = "Batch Editor";
@@ -286,7 +286,7 @@ namespace PKHeX.WinForms
             // 
             Menu_Folder.Image = Properties.Resources.folder;
             Menu_Folder.Name = "Menu_Folder";
-            Menu_Folder.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.F;
+            Menu_Folder.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.F;
             Menu_Folder.ShowShortcutKeys = false;
             Menu_Folder.Size = new System.Drawing.Size(180, 22);
             Menu_Folder.Text = "Open Folder";
@@ -294,7 +294,7 @@ namespace PKHeX.WinForms
             // 
             // Menu_Options
             // 
-            Menu_Options.DropDownItems.AddRange(new Majorsilence.Forms.ToolStripItem[] { Menu_Language, toolStripSeparator1, Menu_Undo, Menu_Redo, toolStripSeparator2, Menu_Settings, Menu_About });
+            Menu_Options.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { Menu_Language, toolStripSeparator1, Menu_Undo, Menu_Redo, toolStripSeparator2, Menu_Settings, Menu_About });
             Menu_Options.Name = "Menu_Options";
             Menu_Options.Size = new System.Drawing.Size(66, 21);
             Menu_Options.Text = "Options";
@@ -310,7 +310,7 @@ namespace PKHeX.WinForms
             Menu_Undo.Enabled = false;
             Menu_Undo.Image = Properties.Resources.bak;
             Menu_Undo.Name = "Menu_Undo";
-            Menu_Undo.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.U;
+            Menu_Undo.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.U;
             Menu_Undo.ShowShortcutKeys = false;
             Menu_Undo.Size = new System.Drawing.Size(180, 22);
             Menu_Undo.Text = "Undo Last Change";
@@ -321,7 +321,7 @@ namespace PKHeX.WinForms
             Menu_Redo.Enabled = false;
             Menu_Redo.Image = Properties.Resources.redo;
             Menu_Redo.Name = "Menu_Redo";
-            Menu_Redo.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.Y;
+            Menu_Redo.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Y;
             Menu_Redo.ShowShortcutKeys = false;
             Menu_Redo.Size = new System.Drawing.Size(180, 22);
             Menu_Redo.Text = "Redo Last Change";
@@ -331,7 +331,7 @@ namespace PKHeX.WinForms
             // 
             Menu_Settings.Image = Properties.Resources.settings;
             Menu_Settings.Name = "Menu_Settings";
-            Menu_Settings.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.Shift | Majorsilence.Forms.Keys.S;
+            Menu_Settings.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Shift | System.Windows.Forms.Keys.S;
             Menu_Settings.ShowShortcutKeys = false;
             Menu_Settings.Size = new System.Drawing.Size(180, 22);
             Menu_Settings.Text = "Settings";
@@ -341,7 +341,7 @@ namespace PKHeX.WinForms
             // 
             Menu_About.Image = Properties.Resources.about;
             Menu_About.Name = "Menu_About";
-            Menu_About.ShortcutKeys = Majorsilence.Forms.Keys.Control | Majorsilence.Forms.Keys.P;
+            Menu_About.ShortcutKeys = System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.P;
             Menu_About.ShowShortcutKeys = false;
             Menu_About.Size = new System.Drawing.Size(180, 22);
             Menu_About.Text = "About &PKHeX";
@@ -350,24 +350,24 @@ namespace PKHeX.WinForms
             // L_UpdateAvailable
             // 
             L_UpdateAvailable.AccessibleDescription = "If an update is available, link label can be clicked to open new download link.";
-            L_UpdateAvailable.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            L_UpdateAvailable.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             L_UpdateAvailable.Enabled = false;
-            L_UpdateAvailable.LinkColor = Majorsilence.Forms.SystemColors.HotTrack;
+            L_UpdateAvailable.LinkColor = System.Drawing.SystemColors.HotTrack;
             L_UpdateAvailable.Location = new System.Drawing.Point(572, 0);
-            L_UpdateAvailable.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_UpdateAvailable.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_UpdateAvailable.Name = "L_UpdateAvailable";
             L_UpdateAvailable.Size = new System.Drawing.Size(288, 24);
             L_UpdateAvailable.TabIndex = 102;
             L_UpdateAvailable.TabStop = true;
             L_UpdateAvailable.Text = "You are using the latest version!";
-            L_UpdateAvailable.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_UpdateAvailable.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             L_UpdateAvailable.Visible = false;
             // 
             // splitContainer1
             // 
-            splitContainer1.Dock = Majorsilence.Forms.DockStyle.Fill;
+            splitContainer1.Dock = System.Windows.Forms.DockStyle.Fill;
             splitContainer1.Location = new System.Drawing.Point(0, 0);
-            splitContainer1.Margin = new Majorsilence.Forms.Padding(8);
+            splitContainer1.Margin = new System.Windows.Forms.Padding(8);
             splitContainer1.Name = "splitContainer1";
             // 
             // splitContainer1.Panel1
@@ -382,7 +382,7 @@ namespace PKHeX.WinForms
             // splitContainer1.Panel2
             // 
             splitContainer1.Panel2.Controls.Add(C_SAV);
-            splitContainer1.Panel2.Padding = new Majorsilence.Forms.Padding(0, 0, 1, 3);
+            splitContainer1.Panel2.Padding = new System.Windows.Forms.Padding(0, 0, 1, 3);
             splitContainer1.Size = new System.Drawing.Size(864, 383);
             splitContainer1.SplitterDistance = 400;
             splitContainer1.SplitterWidth = 1;
@@ -392,10 +392,10 @@ namespace PKHeX.WinForms
             // 
             dragout.BackColor = System.Drawing.Color.Transparent;
             dragout.Location = new System.Drawing.Point(24, 0);
-            dragout.Margin = new Majorsilence.Forms.Padding(0);
+            dragout.Margin = new System.Windows.Forms.Padding(0);
             dragout.Name = "dragout";
             dragout.Size = new System.Drawing.Size(72, 56);
-            dragout.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.CenterImage;
+            dragout.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
             dragout.TabIndex = 107;
             dragout.TabStop = false;
             dragout.DragDrop += DragoutDrop;
@@ -408,10 +408,10 @@ namespace PKHeX.WinForms
             // 
             PB_Legal.Image = Properties.Resources.valid;
             PB_Legal.Location = new System.Drawing.Point(0, 0);
-            PB_Legal.Margin = new Majorsilence.Forms.Padding(0);
+            PB_Legal.Margin = new System.Windows.Forms.Padding(0);
             PB_Legal.Name = "PB_Legal";
             PB_Legal.Size = new System.Drawing.Size(24, 24);
-            PB_Legal.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.CenterImage;
+            PB_Legal.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
             PB_Legal.TabIndex = 108;
             PB_Legal.TabStop = false;
             PB_Legal.Click += ClickLegality;
@@ -421,10 +421,10 @@ namespace PKHeX.WinForms
             PKME_Tabs.AccessibleDescription = "Pokémon Editor Pane";
             PKME_Tabs.AccessibleName = "Pokémon Editor Pane";
             PKME_Tabs.ChangingFields = false;
-            PKME_Tabs.Dock = Majorsilence.Forms.DockStyle.Fill;
+            PKME_Tabs.Dock = System.Windows.Forms.DockStyle.Fill;
             PKME_Tabs.HaX = false;
             PKME_Tabs.Location = new System.Drawing.Point(0, 0);
-            PKME_Tabs.Margin = new Majorsilence.Forms.Padding(0);
+            PKME_Tabs.Margin = new System.Windows.Forms.Padding(0);
             PKME_Tabs.Name = "PKME_Tabs";
             PKME_Tabs.Size = new System.Drawing.Size(400, 383);
             PKME_Tabs.TabIndex = 103;
@@ -439,10 +439,10 @@ namespace PKHeX.WinForms
             // 
             C_SAV.AccessibleDescription = "Save File Editor Pane";
             C_SAV.AccessibleName = "Save File Editor Pane";
-            C_SAV.Dock = Majorsilence.Forms.DockStyle.Fill;
+            C_SAV.Dock = System.Windows.Forms.DockStyle.Fill;
             C_SAV.FlagIllegal = false;
             C_SAV.Location = new System.Drawing.Point(0, 0);
-            C_SAV.Margin = new Majorsilence.Forms.Padding(0, 0, 1, 3);
+            C_SAV.Margin = new System.Windows.Forms.Padding(0, 0, 1, 3);
             C_SAV.Menu_Redo = null;
             C_SAV.Menu_Undo = null;
             C_SAV.Name = "C_SAV";
@@ -454,12 +454,12 @@ namespace PKHeX.WinForms
             // 
             // splitContainer2
             // 
-            splitContainer2.Dock = Majorsilence.Forms.DockStyle.Fill;
+            splitContainer2.Dock = System.Windows.Forms.DockStyle.Fill;
             splitContainer2.IsSplitterFixed = true;
             splitContainer2.Location = new System.Drawing.Point(0, 0);
-            splitContainer2.Margin = new Majorsilence.Forms.Padding(0);
+            splitContainer2.Margin = new System.Windows.Forms.Padding(0);
             splitContainer2.Name = "splitContainer2";
-            splitContainer2.Orientation = Majorsilence.Forms.Orientation.Horizontal;
+            splitContainer2.Orientation = System.Windows.Forms.Orientation.Horizontal;
             // 
             // splitContainer2.Panel1
             // 
@@ -524,16 +524,16 @@ namespace PKHeX.WinForms
             // 
             AllowDrop = true;
             AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Dpi;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             ClientSize = new System.Drawing.Size(864, 409);
             Controls.Add(splitContainer2);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
             KeyPreview = true;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             Name = "Main";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterScreen;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             Text = "PKHeX";
             FormClosing += Main_FormClosing;
             DragDrop += Main_DragDrop;
@@ -556,50 +556,50 @@ namespace PKHeX.WinForms
         #endregion
         public Controls.PKMEditor PKME_Tabs;
         private Controls.SAVEditor C_SAV;
-        private Majorsilence.Forms.LinkLabel L_UpdateAvailable;
+        private System.Windows.Forms.LinkLabel L_UpdateAvailable;
 
-        private Majorsilence.Forms.MenuStrip menuStrip1;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_File;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Open;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Save;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Exit;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Tools;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Options;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Language;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_About;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_ExportSAV;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Showdown;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_ShowdownExportPKM;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_ShowdownImportPKM;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_ShowdownExportParty;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Folder;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Data;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_LoadBoxes;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Report;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Database;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_DumpBoxes;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_DumpBox;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_BatchEditor;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_MGDatabase;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Undo;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Redo;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_Settings;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_ShowdownExportCurrentBox;
-        private Majorsilence.Forms.ToolStripMenuItem Menu_EncDatabase;
-        private Majorsilence.Forms.ToolTip toolTip;
-        private Majorsilence.Forms.SplitContainer splitContainer1;
-        private Majorsilence.Forms.SplitContainer splitContainer2;
+        private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem Menu_File;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Open;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Save;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Exit;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Tools;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Options;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Language;
+        private System.Windows.Forms.ToolStripMenuItem Menu_About;
+        private System.Windows.Forms.ToolStripMenuItem Menu_ExportSAV;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Showdown;
+        private System.Windows.Forms.ToolStripMenuItem Menu_ShowdownExportPKM;
+        private System.Windows.Forms.ToolStripMenuItem Menu_ShowdownImportPKM;
+        private System.Windows.Forms.ToolStripMenuItem Menu_ShowdownExportParty;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Folder;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Data;
+        private System.Windows.Forms.ToolStripMenuItem Menu_LoadBoxes;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Report;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Database;
+        private System.Windows.Forms.ToolStripMenuItem Menu_DumpBoxes;
+        private System.Windows.Forms.ToolStripMenuItem Menu_DumpBox;
+        private System.Windows.Forms.ToolStripMenuItem Menu_BatchEditor;
+        private System.Windows.Forms.ToolStripMenuItem Menu_MGDatabase;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Undo;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Redo;
+        private System.Windows.Forms.ToolStripMenuItem Menu_Settings;
+        private System.Windows.Forms.ToolStripMenuItem Menu_ShowdownExportCurrentBox;
+        private System.Windows.Forms.ToolStripMenuItem Menu_EncDatabase;
+        private System.Windows.Forms.ToolTip toolTip;
+        private System.Windows.Forms.SplitContainer splitContainer1;
+        private System.Windows.Forms.SplitContainer splitContainer2;
         private PKHeX.WinForms.Controls.SelectablePictureBox dragout;
-        private Majorsilence.Forms.PictureBox PB_Legal;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator3;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator8;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator4;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator6;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator5;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator7;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator1;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator2;
-        private Majorsilence.Forms.ToolStripSeparator toolStripSeparator9;
+        private System.Windows.Forms.PictureBox PB_Legal;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator3;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator8;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator4;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator6;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator5;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator7;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator9;
     }
 }
 

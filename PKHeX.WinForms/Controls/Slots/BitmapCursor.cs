@@ -1,7 +1,7 @@
 using System;
-using Majorsilence.Forms.Drawing;
+using System.Drawing;
 using System.Runtime.InteropServices;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace PKHeX.WinForms.Controls;
 

@@ -1,6 +1,4 @@
 using System.Drawing;
-using SystemColors = Majorsilence.Forms.SystemColors;
-using Majorsilence.Forms.Drawing;
 
 namespace PKHeX.WinForms
 {
@@ -32,17 +30,17 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            Majorsilence.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new Majorsilence.Forms.DataGridViewCellStyle();
-            Majorsilence.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new Majorsilence.Forms.DataGridViewCellStyle();
-            FLP_Buttons = new Majorsilence.Forms.FlowLayoutPanel();
-            TC_Tabs = new Majorsilence.Forms.TabControl();
-            Tab_Recent = new Majorsilence.Forms.TabPage();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            FLP_Buttons = new System.Windows.Forms.FlowLayoutPanel();
+            TC_Tabs = new System.Windows.Forms.TabControl();
+            Tab_Recent = new System.Windows.Forms.TabPage();
             dgDataRecent = new PKHeX.WinForms.Controls.DoubleBufferedDataGridView();
-            Tab_Backup = new Majorsilence.Forms.TabPage();
+            Tab_Backup = new System.Windows.Forms.TabPage();
             dgDataBackup = new PKHeX.WinForms.Controls.DoubleBufferedDataGridView();
-            Tab_Folders = new Majorsilence.Forms.TabPage();
-            CB_FilterColumn = new Majorsilence.Forms.ComboBox();
-            TB_FilterTextContains = new Majorsilence.Forms.TextBox();
+            Tab_Folders = new System.Windows.Forms.TabPage();
+            CB_FilterColumn = new System.Windows.Forms.ComboBox();
+            TB_FilterTextContains = new System.Windows.Forms.TextBox();
             TC_Tabs.SuspendLayout();
             Tab_Recent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgDataRecent).BeginInit();
@@ -54,10 +52,10 @@ namespace PKHeX.WinForms
             // FLP_Buttons
             // 
             FLP_Buttons.AutoScroll = true;
-            FLP_Buttons.Dock = Majorsilence.Forms.DockStyle.Fill;
+            FLP_Buttons.Dock = System.Windows.Forms.DockStyle.Fill;
             FLP_Buttons.Location = new Point(0, 0);
             FLP_Buttons.Name = "FLP_Buttons";
-            FLP_Buttons.Padding = new Majorsilence.Forms.Padding(3);
+            FLP_Buttons.Padding = new System.Windows.Forms.Padding(3);
             FLP_Buttons.Size = new Size(616, 331);
             FLP_Buttons.TabIndex = 0;
             // 
@@ -66,7 +64,7 @@ namespace PKHeX.WinForms
             TC_Tabs.Controls.Add(Tab_Recent);
             TC_Tabs.Controls.Add(Tab_Backup);
             TC_Tabs.Controls.Add(Tab_Folders);
-            TC_Tabs.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TC_Tabs.Dock = System.Windows.Forms.DockStyle.Fill;
             TC_Tabs.Location = new Point(0, 0);
             TC_Tabs.Name = "TC_Tabs";
             TC_Tabs.SelectedIndex = 0;
@@ -92,15 +90,15 @@ namespace PKHeX.WinForms
             dgDataRecent.AllowUserToResizeRows = false;
             dataGridViewCellStyle1.BackColor = SystemColors.ControlLight;
             dgDataRecent.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            dgDataRecent.ClipboardCopyMode = Majorsilence.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
-            dgDataRecent.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dgDataRecent.Dock = Majorsilence.Forms.DockStyle.Fill;
+            dgDataRecent.ClipboardCopyMode = System.Windows.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
+            dgDataRecent.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgDataRecent.Dock = System.Windows.Forms.DockStyle.Fill;
             dgDataRecent.Location = new Point(0, 0);
-            dgDataRecent.Margin = new Majorsilence.Forms.Padding(0);
+            dgDataRecent.Margin = new System.Windows.Forms.Padding(0);
             dgDataRecent.MultiSelect = false;
             dgDataRecent.Name = "dgDataRecent";
             dgDataRecent.RowHeadersVisible = false;
-            dgDataRecent.SelectionMode = Majorsilence.Forms.DataGridViewSelectionMode.FullRowSelect;
+            dgDataRecent.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             dgDataRecent.Size = new Size(616, 331);
             dgDataRecent.TabIndex = 2;
             dgDataRecent.CellMouseDown += DataGridCellMouseDown;
@@ -124,14 +122,14 @@ namespace PKHeX.WinForms
             dgDataBackup.AllowUserToResizeRows = false;
             dataGridViewCellStyle2.BackColor = SystemColors.ControlLight;
             dgDataBackup.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle2;
-            dgDataBackup.ClipboardCopyMode = Majorsilence.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
-            dgDataBackup.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dgDataBackup.Dock = Majorsilence.Forms.DockStyle.Fill;
+            dgDataBackup.ClipboardCopyMode = System.Windows.Forms.DataGridViewClipboardCopyMode.EnableAlwaysIncludeHeaderText;
+            dgDataBackup.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            dgDataBackup.Dock = System.Windows.Forms.DockStyle.Fill;
             dgDataBackup.Location = new Point(0, 0);
             dgDataBackup.MultiSelect = false;
             dgDataBackup.Name = "dgDataBackup";
             dgDataBackup.RowHeadersVisible = false;
-            dgDataBackup.SelectionMode = Majorsilence.Forms.DataGridViewSelectionMode.FullRowSelect;
+            dgDataBackup.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             dgDataBackup.Size = new Size(616, 331);
             dgDataBackup.TabIndex = 1;
             dgDataBackup.CellMouseDown += DataGridCellMouseDown;
@@ -148,7 +146,7 @@ namespace PKHeX.WinForms
             // 
             // CB_FilterColumn
             // 
-            CB_FilterColumn.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_FilterColumn.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_FilterColumn.Location = new Point(327, 0);
             CB_FilterColumn.Name = "CB_FilterColumn";
             CB_FilterColumn.Size = new Size(121, 25);
@@ -157,7 +155,7 @@ namespace PKHeX.WinForms
             // 
             // TB_FilterTextContains
             // 
-            TB_FilterTextContains.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            TB_FilterTextContains.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             TB_FilterTextContains.Location = new Point(449, 0);
             TB_FilterTextContains.Name = "TB_FilterTextContains";
             TB_FilterTextContains.Size = new Size(175, 25);
@@ -166,7 +164,7 @@ namespace PKHeX.WinForms
             // 
             // SAV_FolderList
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new Size(624, 361);
             Controls.Add(TB_FilterTextContains);
             Controls.Add(CB_FilterColumn);
@@ -177,7 +175,7 @@ namespace PKHeX.WinForms
             MinimizeBox = false;
             MinimumSize = new Size(640, 400);
             Name = "SAV_FolderList";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Folder List";
             KeyDown += OnKeyDown;
             TC_Tabs.ResumeLayout(false);
@@ -193,14 +191,14 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.FlowLayoutPanel FLP_Buttons;
-        private Majorsilence.Forms.TabControl TC_Tabs;
-        private Majorsilence.Forms.TabPage Tab_Folders;
-        private Majorsilence.Forms.TabPage Tab_Recent;
-        private Majorsilence.Forms.TabPage Tab_Backup;
+        private System.Windows.Forms.FlowLayoutPanel FLP_Buttons;
+        private System.Windows.Forms.TabControl TC_Tabs;
+        private System.Windows.Forms.TabPage Tab_Folders;
+        private System.Windows.Forms.TabPage Tab_Recent;
+        private System.Windows.Forms.TabPage Tab_Backup;
         private PKHeX.WinForms.Controls.DoubleBufferedDataGridView dgDataBackup;
         private PKHeX.WinForms.Controls.DoubleBufferedDataGridView dgDataRecent;
-        private Majorsilence.Forms.ComboBox CB_FilterColumn;
-        private Majorsilence.Forms.TextBox TB_FilterTextContains;
+        private System.Windows.Forms.ComboBox CB_FilterColumn;
+        private System.Windows.Forms.TextBox TB_FilterTextContains;
     }
 }

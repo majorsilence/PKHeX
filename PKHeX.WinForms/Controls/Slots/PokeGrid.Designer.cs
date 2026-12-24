@@ -32,9 +32,9 @@ namespace PKHeX.WinForms.Controls
             // 
             // PokeGrid
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
-            BackgroundImageLayout = Majorsilence.Forms.ImageLayout.Stretch;
-            Margin = new Majorsilence.Forms.Padding(0);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            Margin = new System.Windows.Forms.Padding(0);
             Name = "PokeGrid";
             Size = new System.Drawing.Size(80, 50);
             ResumeLayout(false);

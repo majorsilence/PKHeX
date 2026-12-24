@@ -1,10 +1,8 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
-using ContentAlignment = Majorsilence.Forms.ContentAlignment;
-using Majorsilence.Forms.Drawing;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 
 namespace PKHeX.WinForms;

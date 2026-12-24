@@ -1,7 +1,7 @@
 using PKHeX.Core;
 using PKHeX.Drawing.Misc.Properties;
 using System;
-using Majorsilence.Forms.Drawing;
+using System.Drawing;
 
 namespace PKHeX.Drawing.Misc;
 

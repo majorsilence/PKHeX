@@ -28,9 +28,9 @@ namespace PKHeX.WinForms.Controls
         /// </summary>
         private void InitializeComponent()
         {
-            B_BoxRight = new Majorsilence.Forms.Button();
-            B_BoxLeft = new Majorsilence.Forms.Button();
-            CB_BoxSelect = new Majorsilence.Forms.ComboBox();
+            B_BoxRight = new System.Windows.Forms.Button();
+            B_BoxLeft = new System.Windows.Forms.Button();
+            CB_BoxSelect = new System.Windows.Forms.ComboBox();
             BoxPokeGrid = new PokeGrid();
             SuspendLayout();
             // 
@@ -38,7 +38,7 @@ namespace PKHeX.WinForms.Controls
             // 
             B_BoxRight.Image = Properties.Resources.right;
             B_BoxRight.Location = new System.Drawing.Point(194, 0);
-            B_BoxRight.Margin = new Majorsilence.Forms.Padding(0);
+            B_BoxRight.Margin = new System.Windows.Forms.Padding(0);
             B_BoxRight.Name = "B_BoxRight";
             B_BoxRight.Size = new System.Drawing.Size(32, 24);
             B_BoxRight.TabIndex = 2;
@@ -49,7 +49,7 @@ namespace PKHeX.WinForms.Controls
             // 
             B_BoxLeft.Image = Properties.Resources.left;
             B_BoxLeft.Location = new System.Drawing.Point(30, 0);
-            B_BoxLeft.Margin = new Majorsilence.Forms.Padding(0);
+            B_BoxLeft.Margin = new System.Windows.Forms.Padding(0);
             B_BoxLeft.Name = "B_BoxLeft";
             B_BoxLeft.Size = new System.Drawing.Size(32, 24);
             B_BoxLeft.TabIndex = 0;
@@ -58,11 +58,11 @@ namespace PKHeX.WinForms.Controls
             // 
             // CB_BoxSelect
             // 
-            CB_BoxSelect.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_BoxSelect.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_BoxSelect.FormattingEnabled = true;
             CB_BoxSelect.Items.AddRange(new object[] { "Box 1", "Box 2", "Box 3", "Box 4", "Box 5", "Box 6", "Box 7", "Box 8", "Box 9", "Box 10", "Box 11", "Box 12", "Box 13", "Box 14", "Box 15", "Box 16", "Box 17", "Box 18", "Box 19", "Box 20", "Box 21", "Box 22", "Box 23", "Box 24", "Box 25", "Box 26", "Box 27", "Box 28", "Box 29", "Box 30", "Box 31" });
             CB_BoxSelect.Location = new System.Drawing.Point(64, 0);
-            CB_BoxSelect.Margin = new Majorsilence.Forms.Padding(0);
+            CB_BoxSelect.Margin = new System.Windows.Forms.Padding(0);
             CB_BoxSelect.MinimumSize = new System.Drawing.Size(128, 0);
             CB_BoxSelect.Name = "CB_BoxSelect";
             CB_BoxSelect.Size = new System.Drawing.Size(128, 25);
@@ -71,16 +71,16 @@ namespace PKHeX.WinForms.Controls
             // 
             // BoxPokeGrid
             // 
-            BoxPokeGrid.BackgroundImageLayout = Majorsilence.Forms.ImageLayout.Stretch;
+            BoxPokeGrid.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             BoxPokeGrid.Location = new System.Drawing.Point(0, 27);
-            BoxPokeGrid.Margin = new Majorsilence.Forms.Padding(0);
+            BoxPokeGrid.Margin = new System.Windows.Forms.Padding(0);
             BoxPokeGrid.Name = "BoxPokeGrid";
             BoxPokeGrid.Size = new System.Drawing.Size(251, 160);
             BoxPokeGrid.TabIndex = 3;
             // 
             // BoxEditor
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             AutoSize = true;
             Controls.Add(BoxPokeGrid);
             Controls.Add(B_BoxRight);
@@ -92,9 +92,9 @@ namespace PKHeX.WinForms.Controls
         }
 
         #endregion
-        public Majorsilence.Forms.Button B_BoxRight;
-        public Majorsilence.Forms.Button B_BoxLeft;
-        public Majorsilence.Forms.ComboBox CB_BoxSelect;
+        public System.Windows.Forms.Button B_BoxRight;
+        public System.Windows.Forms.Button B_BoxLeft;
+        public System.Windows.Forms.ComboBox CB_BoxSelect;
         public PokeGrid BoxPokeGrid;
     }
 }

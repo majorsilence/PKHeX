@@ -15,47 +15,47 @@ namespace PKHeX.WinForms
 
         private void InitializeComponent()
         {
-            Majorsilence.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new Majorsilence.Forms.DataGridViewCellStyle();
-            ButtonPanel = new Majorsilence.Forms.FlowLayoutPanel();
-            B_Save = new Majorsilence.Forms.Button();
-            B_Cancel = new Majorsilence.Forms.Button();
-            TC_Main = new Majorsilence.Forms.TabControl();
-            Tab_General = new Majorsilence.Forms.TabPage();
-            TLP_Main = new Majorsilence.Forms.TableLayoutPanel();
-            L_UploadCount = new Majorsilence.Forms.Label();
-            L_UploadDate = new Majorsilence.Forms.Label();
-            L_UploadStatus = new Majorsilence.Forms.Label();
-            NUD_UploadCount = new Majorsilence.Forms.NumericUpDown();
-            CHK_IsSlotPresent = new Majorsilence.Forms.CheckBox();
-            L_Musical = new Majorsilence.Forms.Label();
-            L_CGearSkin = new Majorsilence.Forms.Label();
-            L_DexSkin = new Majorsilence.Forms.Label();
-            NUD_DexSkin = new Majorsilence.Forms.NumericUpDown();
-            NUD_CGearSkin = new Majorsilence.Forms.NumericUpDown();
-            NUD_Musical = new Majorsilence.Forms.NumericUpDown();
-            CHK_IsRegistered = new Majorsilence.Forms.CheckBox();
-            CHK_IsFullAccess = new Majorsilence.Forms.CheckBox();
-            NUD_UploadStatus = new Majorsilence.Forms.NumericUpDown();
-            FLP_Date = new Majorsilence.Forms.FlowLayoutPanel();
-            CHK_DateSet = new Majorsilence.Forms.CheckBox();
-            CAL_UploadDate = new Majorsilence.Forms.DateTimePicker();
-            Tab_Items = new Majorsilence.Forms.TabPage();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            ButtonPanel = new System.Windows.Forms.FlowLayoutPanel();
+            B_Save = new System.Windows.Forms.Button();
+            B_Cancel = new System.Windows.Forms.Button();
+            TC_Main = new System.Windows.Forms.TabControl();
+            Tab_General = new System.Windows.Forms.TabPage();
+            TLP_Main = new System.Windows.Forms.TableLayoutPanel();
+            L_UploadCount = new System.Windows.Forms.Label();
+            L_UploadDate = new System.Windows.Forms.Label();
+            L_UploadStatus = new System.Windows.Forms.Label();
+            NUD_UploadCount = new System.Windows.Forms.NumericUpDown();
+            CHK_IsSlotPresent = new System.Windows.Forms.CheckBox();
+            L_Musical = new System.Windows.Forms.Label();
+            L_CGearSkin = new System.Windows.Forms.Label();
+            L_DexSkin = new System.Windows.Forms.Label();
+            NUD_DexSkin = new System.Windows.Forms.NumericUpDown();
+            NUD_CGearSkin = new System.Windows.Forms.NumericUpDown();
+            NUD_Musical = new System.Windows.Forms.NumericUpDown();
+            CHK_IsRegistered = new System.Windows.Forms.CheckBox();
+            CHK_IsFullAccess = new System.Windows.Forms.CheckBox();
+            NUD_UploadStatus = new System.Windows.Forms.NumericUpDown();
+            FLP_Date = new System.Windows.Forms.FlowLayoutPanel();
+            CHK_DateSet = new System.Windows.Forms.CheckBox();
+            CAL_UploadDate = new System.Windows.Forms.DateTimePicker();
+            Tab_Items = new System.Windows.Forms.TabPage();
             DGV_Items = new PKHeX.WinForms.Controls.DoubleBufferedDataGridView();
-            Tab_Furniture = new Majorsilence.Forms.TabPage();
-            TLP_Furniture = new Majorsilence.Forms.TableLayoutPanel();
-            TB_Furniture5 = new Majorsilence.Forms.TextBox();
-            TB_Furniture4 = new Majorsilence.Forms.TextBox();
-            TB_Furniture3 = new Majorsilence.Forms.TextBox();
-            TB_Furniture2 = new Majorsilence.Forms.TextBox();
-            NUD_Furniture1 = new Majorsilence.Forms.NumericUpDown();
-            NUD_Furniture2 = new Majorsilence.Forms.NumericUpDown();
-            NUD_Furniture3 = new Majorsilence.Forms.NumericUpDown();
-            NUD_Furniture4 = new Majorsilence.Forms.NumericUpDown();
-            NUD_Furniture5 = new Majorsilence.Forms.NumericUpDown();
-            TB_Furniture1 = new Majorsilence.Forms.TextBox();
-            CHK_FurnitureSynchronized = new Majorsilence.Forms.CheckBox();
-            NUD_FurnitureSelected = new Majorsilence.Forms.NumericUpDown();
-            L_FurnitureSelected = new Majorsilence.Forms.Label();
+            Tab_Furniture = new System.Windows.Forms.TabPage();
+            TLP_Furniture = new System.Windows.Forms.TableLayoutPanel();
+            TB_Furniture5 = new System.Windows.Forms.TextBox();
+            TB_Furniture4 = new System.Windows.Forms.TextBox();
+            TB_Furniture3 = new System.Windows.Forms.TextBox();
+            TB_Furniture2 = new System.Windows.Forms.TextBox();
+            NUD_Furniture1 = new System.Windows.Forms.NumericUpDown();
+            NUD_Furniture2 = new System.Windows.Forms.NumericUpDown();
+            NUD_Furniture3 = new System.Windows.Forms.NumericUpDown();
+            NUD_Furniture4 = new System.Windows.Forms.NumericUpDown();
+            NUD_Furniture5 = new System.Windows.Forms.NumericUpDown();
+            TB_Furniture1 = new System.Windows.Forms.TextBox();
+            CHK_FurnitureSynchronized = new System.Windows.Forms.CheckBox();
+            NUD_FurnitureSelected = new System.Windows.Forms.NumericUpDown();
+            L_FurnitureSelected = new System.Windows.Forms.Label();
             ButtonPanel.SuspendLayout();
             TC_Main.SuspendLayout();
             Tab_General.SuspendLayout();
@@ -83,11 +83,11 @@ namespace PKHeX.WinForms
             ButtonPanel.AutoSize = true;
             ButtonPanel.Controls.Add(B_Save);
             ButtonPanel.Controls.Add(B_Cancel);
-            ButtonPanel.Dock = Majorsilence.Forms.DockStyle.Bottom;
+            ButtonPanel.Dock = System.Windows.Forms.DockStyle.Bottom;
             ButtonPanel.Location = new System.Drawing.Point(0, 332);
             ButtonPanel.Name = "ButtonPanel";
-            ButtonPanel.Padding = new Majorsilence.Forms.Padding(8);
-            ButtonPanel.RightToLeft = Majorsilence.Forms.RightToLeft.Yes;
+            ButtonPanel.Padding = new System.Windows.Forms.Padding(8);
+            ButtonPanel.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             ButtonPanel.Size = new System.Drawing.Size(424, 49);
             ButtonPanel.TabIndex = 1;
             ButtonPanel.WrapContents = false;
@@ -119,7 +119,7 @@ namespace PKHeX.WinForms
             TC_Main.Controls.Add(Tab_General);
             TC_Main.Controls.Add(Tab_Items);
             TC_Main.Controls.Add(Tab_Furniture);
-            TC_Main.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TC_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             TC_Main.Location = new System.Drawing.Point(0, 0);
             TC_Main.Name = "TC_Main";
             TC_Main.SelectedIndex = 0;
@@ -130,9 +130,9 @@ namespace PKHeX.WinForms
             // 
             Tab_General.Controls.Add(TLP_Main);
             Tab_General.Location = new System.Drawing.Point(4, 26);
-            Tab_General.Margin = new Majorsilence.Forms.Padding(0);
+            Tab_General.Margin = new System.Windows.Forms.Padding(0);
             Tab_General.Name = "Tab_General";
-            Tab_General.Padding = new Majorsilence.Forms.Padding(8);
+            Tab_General.Padding = new System.Windows.Forms.Padding(8);
             Tab_General.Size = new System.Drawing.Size(416, 302);
             Tab_General.TabIndex = 0;
             Tab_General.Text = "General";
@@ -141,9 +141,9 @@ namespace PKHeX.WinForms
             // TLP_Main
             // 
             TLP_Main.ColumnCount = 2;
-            TLP_Main.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            TLP_Main.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 100F));
-            TLP_Main.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Absolute, 20F));
+            TLP_Main.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_Main.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            TLP_Main.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
             TLP_Main.Controls.Add(L_UploadCount, 0, 1);
             TLP_Main.Controls.Add(L_UploadDate, 0, 0);
             TLP_Main.Controls.Add(L_UploadStatus, 0, 2);
@@ -159,27 +159,27 @@ namespace PKHeX.WinForms
             TLP_Main.Controls.Add(CHK_IsFullAccess, 1, 5);
             TLP_Main.Controls.Add(NUD_UploadStatus, 1, 2);
             TLP_Main.Controls.Add(FLP_Date, 1, 0);
-            TLP_Main.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TLP_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             TLP_Main.Location = new System.Drawing.Point(8, 8);
-            TLP_Main.Margin = new Majorsilence.Forms.Padding(0);
+            TLP_Main.Margin = new System.Windows.Forms.Padding(0);
             TLP_Main.Name = "TLP_Main";
             TLP_Main.RowCount = 10;
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Percent, 100F));
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             TLP_Main.Size = new System.Drawing.Size(400, 286);
             TLP_Main.TabIndex = 3;
             // 
             // L_UploadCount
             // 
-            L_UploadCount.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_UploadCount.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_UploadCount.AutoSize = true;
             L_UploadCount.Location = new System.Drawing.Point(4, 38);
             L_UploadCount.Name = "L_UploadCount";
@@ -189,7 +189,7 @@ namespace PKHeX.WinForms
             // 
             // L_UploadDate
             // 
-            L_UploadDate.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_UploadDate.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_UploadDate.AutoSize = true;
             L_UploadDate.Location = new System.Drawing.Point(11, 7);
             L_UploadDate.Name = "L_UploadDate";
@@ -199,7 +199,7 @@ namespace PKHeX.WinForms
             // 
             // L_UploadStatus
             // 
-            L_UploadStatus.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_UploadStatus.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_UploadStatus.AutoSize = true;
             L_UploadStatus.Location = new System.Drawing.Point(3, 69);
             L_UploadStatus.Name = "L_UploadStatus";
@@ -209,7 +209,7 @@ namespace PKHeX.WinForms
             // 
             // NUD_UploadCount
             // 
-            NUD_UploadCount.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            NUD_UploadCount.Anchor = System.Windows.Forms.AnchorStyles.Left;
             NUD_UploadCount.Location = new System.Drawing.Point(102, 34);
             NUD_UploadCount.Maximum = new decimal(new int[] { int.MaxValue, 0, 0, 0 });
             NUD_UploadCount.Minimum = new decimal(new int[] { int.MinValue, 0, 0, int.MinValue });
@@ -219,7 +219,7 @@ namespace PKHeX.WinForms
             // 
             // CHK_IsSlotPresent
             // 
-            CHK_IsSlotPresent.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CHK_IsSlotPresent.Anchor = System.Windows.Forms.AnchorStyles.Left;
             CHK_IsSlotPresent.AutoSize = true;
             CHK_IsSlotPresent.Location = new System.Drawing.Point(102, 96);
             CHK_IsSlotPresent.Name = "CHK_IsSlotPresent";
@@ -230,7 +230,7 @@ namespace PKHeX.WinForms
             // 
             // L_Musical
             // 
-            L_Musical.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_Musical.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_Musical.AutoSize = true;
             L_Musical.Location = new System.Drawing.Point(41, 181);
             L_Musical.Name = "L_Musical";
@@ -240,7 +240,7 @@ namespace PKHeX.WinForms
             // 
             // L_CGearSkin
             // 
-            L_CGearSkin.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_CGearSkin.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_CGearSkin.AutoSize = true;
             L_CGearSkin.Location = new System.Drawing.Point(22, 212);
             L_CGearSkin.Name = "L_CGearSkin";
@@ -250,7 +250,7 @@ namespace PKHeX.WinForms
             // 
             // L_DexSkin
             // 
-            L_DexSkin.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_DexSkin.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_DexSkin.AutoSize = true;
             L_DexSkin.Location = new System.Drawing.Point(9, 243);
             L_DexSkin.Name = "L_DexSkin";
@@ -260,7 +260,7 @@ namespace PKHeX.WinForms
             // 
             // NUD_DexSkin
             // 
-            NUD_DexSkin.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            NUD_DexSkin.Anchor = System.Windows.Forms.AnchorStyles.Left;
             NUD_DexSkin.Location = new System.Drawing.Point(102, 239);
             NUD_DexSkin.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             NUD_DexSkin.Name = "NUD_DexSkin";
@@ -269,7 +269,7 @@ namespace PKHeX.WinForms
             // 
             // NUD_CGearSkin
             // 
-            NUD_CGearSkin.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            NUD_CGearSkin.Anchor = System.Windows.Forms.AnchorStyles.Left;
             NUD_CGearSkin.Location = new System.Drawing.Point(102, 208);
             NUD_CGearSkin.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             NUD_CGearSkin.Name = "NUD_CGearSkin";
@@ -278,7 +278,7 @@ namespace PKHeX.WinForms
             // 
             // NUD_Musical
             // 
-            NUD_Musical.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            NUD_Musical.Anchor = System.Windows.Forms.AnchorStyles.Left;
             NUD_Musical.Location = new System.Drawing.Point(102, 177);
             NUD_Musical.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             NUD_Musical.Name = "NUD_Musical";
@@ -287,7 +287,7 @@ namespace PKHeX.WinForms
             // 
             // CHK_IsRegistered
             // 
-            CHK_IsRegistered.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CHK_IsRegistered.Anchor = System.Windows.Forms.AnchorStyles.Left;
             CHK_IsRegistered.AutoSize = true;
             CHK_IsRegistered.Location = new System.Drawing.Point(102, 123);
             CHK_IsRegistered.Name = "CHK_IsRegistered";
@@ -298,7 +298,7 @@ namespace PKHeX.WinForms
             // 
             // CHK_IsFullAccess
             // 
-            CHK_IsFullAccess.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CHK_IsFullAccess.Anchor = System.Windows.Forms.AnchorStyles.Left;
             CHK_IsFullAccess.AutoSize = true;
             CHK_IsFullAccess.Location = new System.Drawing.Point(102, 150);
             CHK_IsFullAccess.Name = "CHK_IsFullAccess";
@@ -309,7 +309,7 @@ namespace PKHeX.WinForms
             // 
             // NUD_UploadStatus
             // 
-            NUD_UploadStatus.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            NUD_UploadStatus.Anchor = System.Windows.Forms.AnchorStyles.Left;
             NUD_UploadStatus.Location = new System.Drawing.Point(102, 65);
             NUD_UploadStatus.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             NUD_UploadStatus.Name = "NUD_UploadStatus";
@@ -321,19 +321,19 @@ namespace PKHeX.WinForms
             FLP_Date.AutoSize = true;
             FLP_Date.Controls.Add(CHK_DateSet);
             FLP_Date.Controls.Add(CAL_UploadDate);
-            FLP_Date.Dock = Majorsilence.Forms.DockStyle.Fill;
+            FLP_Date.Dock = System.Windows.Forms.DockStyle.Fill;
             FLP_Date.Location = new System.Drawing.Point(99, 0);
-            FLP_Date.Margin = new Majorsilence.Forms.Padding(0);
+            FLP_Date.Margin = new System.Windows.Forms.Padding(0);
             FLP_Date.Name = "FLP_Date";
             FLP_Date.Size = new System.Drawing.Size(301, 31);
             FLP_Date.TabIndex = 16;
             // 
             // CHK_DateSet
             // 
-            CHK_DateSet.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CHK_DateSet.Anchor = System.Windows.Forms.AnchorStyles.Left;
             CHK_DateSet.AutoSize = true;
             CHK_DateSet.Location = new System.Drawing.Point(0, 5);
-            CHK_DateSet.Margin = new Majorsilence.Forms.Padding(0);
+            CHK_DateSet.Margin = new System.Windows.Forms.Padding(0);
             CHK_DateSet.Name = "CHK_DateSet";
             CHK_DateSet.Size = new System.Drawing.Size(45, 21);
             CHK_DateSet.TabIndex = 4;
@@ -343,7 +343,7 @@ namespace PKHeX.WinForms
             // 
             // CAL_UploadDate
             // 
-            CAL_UploadDate.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CAL_UploadDate.Anchor = System.Windows.Forms.AnchorStyles.Left;
             CAL_UploadDate.Location = new System.Drawing.Point(48, 3);
             CAL_UploadDate.MaxDate = new System.DateTime(2099, 12, 31, 0, 0, 0, 0);
             CAL_UploadDate.MinDate = new System.DateTime(2000, 1, 1, 0, 0, 0, 0);
@@ -363,10 +363,10 @@ namespace PKHeX.WinForms
             // 
             // DGV_Items
             // 
-            dataGridViewCellStyle3.BackColor = Majorsilence.Forms.SystemColors.ControlLight;
+            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.ControlLight;
             DGV_Items.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle3;
-            DGV_Items.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            DGV_Items.Dock = Majorsilence.Forms.DockStyle.Fill;
+            DGV_Items.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            DGV_Items.Dock = System.Windows.Forms.DockStyle.Fill;
             DGV_Items.Location = new System.Drawing.Point(0, 0);
             DGV_Items.Name = "DGV_Items";
             DGV_Items.Size = new System.Drawing.Size(396, 302);
@@ -377,7 +377,7 @@ namespace PKHeX.WinForms
             Tab_Furniture.Controls.Add(TLP_Furniture);
             Tab_Furniture.Location = new System.Drawing.Point(4, 26);
             Tab_Furniture.Name = "Tab_Furniture";
-            Tab_Furniture.Padding = new Majorsilence.Forms.Padding(3);
+            Tab_Furniture.Padding = new System.Windows.Forms.Padding(3);
             Tab_Furniture.Size = new System.Drawing.Size(416, 302);
             Tab_Furniture.TabIndex = 2;
             Tab_Furniture.Text = "Furniture";
@@ -386,8 +386,8 @@ namespace PKHeX.WinForms
             // TLP_Furniture
             // 
             TLP_Furniture.ColumnCount = 2;
-            TLP_Furniture.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            TLP_Furniture.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 100F));
+            TLP_Furniture.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_Furniture.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             TLP_Furniture.Controls.Add(TB_Furniture5, 1, 4);
             TLP_Furniture.Controls.Add(TB_Furniture4, 1, 3);
             TLP_Furniture.Controls.Add(TB_Furniture3, 1, 2);
@@ -401,20 +401,20 @@ namespace PKHeX.WinForms
             TLP_Furniture.Controls.Add(CHK_FurnitureSynchronized, 1, 5);
             TLP_Furniture.Controls.Add(NUD_FurnitureSelected, 1, 6);
             TLP_Furniture.Controls.Add(L_FurnitureSelected, 0, 6);
-            TLP_Furniture.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TLP_Furniture.Dock = System.Windows.Forms.DockStyle.Fill;
             TLP_Furniture.Location = new System.Drawing.Point(3, 3);
-            TLP_Furniture.Margin = new Majorsilence.Forms.Padding(0);
+            TLP_Furniture.Margin = new System.Windows.Forms.Padding(0);
             TLP_Furniture.Name = "TLP_Furniture";
-            TLP_Furniture.Padding = new Majorsilence.Forms.Padding(8);
+            TLP_Furniture.Padding = new System.Windows.Forms.Padding(8);
             TLP_Furniture.RowCount = 8;
-            TLP_Furniture.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Furniture.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Furniture.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Furniture.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Furniture.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Furniture.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Furniture.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Furniture.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Percent, 100F));
+            TLP_Furniture.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Furniture.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Furniture.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Furniture.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Furniture.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Furniture.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Furniture.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Furniture.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             TLP_Furniture.Size = new System.Drawing.Size(410, 296);
             TLP_Furniture.TabIndex = 0;
             // 
@@ -513,7 +513,7 @@ namespace PKHeX.WinForms
             // 
             // L_FurnitureSelected
             // 
-            L_FurnitureSelected.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_FurnitureSelected.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_FurnitureSelected.AutoSize = true;
             L_FurnitureSelected.Location = new System.Drawing.Point(15, 197);
             L_FurnitureSelected.Name = "L_FurnitureSelected";
@@ -524,7 +524,7 @@ namespace PKHeX.WinForms
             // SAV_GlobalLink5
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             ClientSize = new System.Drawing.Size(424, 381);
             Controls.Add(TC_Main);
             Controls.Add(ButtonPanel);
@@ -532,7 +532,7 @@ namespace PKHeX.WinForms
             MaximizeBox = false;
             MinimumSize = new System.Drawing.Size(440, 420);
             Name = "SAV_GlobalLink5";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Global Link";
             ButtonPanel.ResumeLayout(false);
             ButtonPanel.PerformLayout();
@@ -563,45 +563,45 @@ namespace PKHeX.WinForms
         }
 
         #endregion
-        private Majorsilence.Forms.FlowLayoutPanel ButtonPanel;
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.TabControl TC_Main;
-        private Majorsilence.Forms.TabPage Tab_General;
-        private Majorsilence.Forms.TableLayoutPanel TLP_Main;
-        private Majorsilence.Forms.Label L_UploadCount;
-        private Majorsilence.Forms.Label L_UploadDate;
-        private Majorsilence.Forms.Label L_UploadStatus;
-        private Majorsilence.Forms.TabPage Tab_Items;
-        private Majorsilence.Forms.NumericUpDown NUD_UploadCount;
-        private Majorsilence.Forms.CheckBox CHK_IsSlotPresent;
-        private Majorsilence.Forms.TabPage Tab_Furniture;
-        private Majorsilence.Forms.Label L_Musical;
-        private Majorsilence.Forms.Label L_CGearSkin;
-        private Majorsilence.Forms.Label L_DexSkin;
-        private Majorsilence.Forms.NumericUpDown NUD_DexSkin;
-        private Majorsilence.Forms.NumericUpDown NUD_CGearSkin;
-        private Majorsilence.Forms.NumericUpDown NUD_Musical;
-        private Majorsilence.Forms.CheckBox CHK_IsRegistered;
-        private Majorsilence.Forms.CheckBox CHK_IsFullAccess;
-        private Majorsilence.Forms.NumericUpDown NUD_UploadStatus;
+        private System.Windows.Forms.FlowLayoutPanel ButtonPanel;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.TabControl TC_Main;
+        private System.Windows.Forms.TabPage Tab_General;
+        private System.Windows.Forms.TableLayoutPanel TLP_Main;
+        private System.Windows.Forms.Label L_UploadCount;
+        private System.Windows.Forms.Label L_UploadDate;
+        private System.Windows.Forms.Label L_UploadStatus;
+        private System.Windows.Forms.TabPage Tab_Items;
+        private System.Windows.Forms.NumericUpDown NUD_UploadCount;
+        private System.Windows.Forms.CheckBox CHK_IsSlotPresent;
+        private System.Windows.Forms.TabPage Tab_Furniture;
+        private System.Windows.Forms.Label L_Musical;
+        private System.Windows.Forms.Label L_CGearSkin;
+        private System.Windows.Forms.Label L_DexSkin;
+        private System.Windows.Forms.NumericUpDown NUD_DexSkin;
+        private System.Windows.Forms.NumericUpDown NUD_CGearSkin;
+        private System.Windows.Forms.NumericUpDown NUD_Musical;
+        private System.Windows.Forms.CheckBox CHK_IsRegistered;
+        private System.Windows.Forms.CheckBox CHK_IsFullAccess;
+        private System.Windows.Forms.NumericUpDown NUD_UploadStatus;
         private Controls.DoubleBufferedDataGridView DGV_Items;
-        private Majorsilence.Forms.TableLayoutPanel TLP_Furniture;
-        private Majorsilence.Forms.NumericUpDown NUD_Furniture1;
-        private Majorsilence.Forms.NumericUpDown NUD_Furniture2;
-        private Majorsilence.Forms.NumericUpDown NUD_Furniture3;
-        private Majorsilence.Forms.NumericUpDown NUD_Furniture4;
-        private Majorsilence.Forms.NumericUpDown NUD_Furniture5;
-        private Majorsilence.Forms.TextBox TB_Furniture1;
-        private Majorsilence.Forms.TextBox TB_Furniture5;
-        private Majorsilence.Forms.TextBox TB_Furniture4;
-        private Majorsilence.Forms.TextBox TB_Furniture3;
-        private Majorsilence.Forms.TextBox TB_Furniture2;
-        private Majorsilence.Forms.CheckBox CHK_FurnitureSynchronized;
-        private Majorsilence.Forms.NumericUpDown NUD_FurnitureSelected;
-        private Majorsilence.Forms.Label L_FurnitureSelected;
-        private Majorsilence.Forms.FlowLayoutPanel FLP_Date;
-        private Majorsilence.Forms.CheckBox CHK_DateSet;
-        private Majorsilence.Forms.DateTimePicker CAL_UploadDate;
+        private System.Windows.Forms.TableLayoutPanel TLP_Furniture;
+        private System.Windows.Forms.NumericUpDown NUD_Furniture1;
+        private System.Windows.Forms.NumericUpDown NUD_Furniture2;
+        private System.Windows.Forms.NumericUpDown NUD_Furniture3;
+        private System.Windows.Forms.NumericUpDown NUD_Furniture4;
+        private System.Windows.Forms.NumericUpDown NUD_Furniture5;
+        private System.Windows.Forms.TextBox TB_Furniture1;
+        private System.Windows.Forms.TextBox TB_Furniture5;
+        private System.Windows.Forms.TextBox TB_Furniture4;
+        private System.Windows.Forms.TextBox TB_Furniture3;
+        private System.Windows.Forms.TextBox TB_Furniture2;
+        private System.Windows.Forms.CheckBox CHK_FurnitureSynchronized;
+        private System.Windows.Forms.NumericUpDown NUD_FurnitureSelected;
+        private System.Windows.Forms.Label L_FurnitureSelected;
+        private System.Windows.Forms.FlowLayoutPanel FLP_Date;
+        private System.Windows.Forms.CheckBox CHK_DateSet;
+        private System.Windows.Forms.DateTimePicker CAL_UploadDate;
     }
 }

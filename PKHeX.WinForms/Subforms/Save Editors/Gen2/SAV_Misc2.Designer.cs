@@ -28,16 +28,16 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Save = new Majorsilence.Forms.Button();
-            B_Cancel = new Majorsilence.Forms.Button();
-            B_VirtualConsoleGSBall = new Majorsilence.Forms.Button();
+            B_Save = new System.Windows.Forms.Button();
+            B_Cancel = new System.Windows.Forms.Button();
+            B_VirtualConsoleGSBall = new System.Windows.Forms.Button();
             SuspendLayout();
             // 
             // B_Save
             // 
-            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(248, 220);
-            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 73;
@@ -47,9 +47,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(154, 220);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 72;
@@ -69,25 +69,25 @@ namespace PKHeX.WinForms
             // 
             // SAV_Misc2
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(344, 261);
             Controls.Add(B_VirtualConsoleGSBall);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimumSize = new System.Drawing.Size(231, 167);
             Name = "SAV_Misc2";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Misc Editor";
             ResumeLayout(false);
         }
 
         #endregion
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.Button B_VirtualConsoleGSBall;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.Button B_VirtualConsoleGSBall;
     }
 }

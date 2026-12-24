@@ -28,13 +28,13 @@ namespace PKHeX.WinForms.Controls
         /// </summary>
         private void InitializeComponent()
         {
-            FLP_ShinyLeaf = new Majorsilence.Forms.FlowLayoutPanel();
-            CHK_1 = new Majorsilence.Forms.CheckBox();
-            CHK_2 = new Majorsilence.Forms.CheckBox();
-            CHK_3 = new Majorsilence.Forms.CheckBox();
-            CHK_4 = new Majorsilence.Forms.CheckBox();
-            CHK_5 = new Majorsilence.Forms.CheckBox();
-            CHK_C = new Majorsilence.Forms.CheckBox();
+            FLP_ShinyLeaf = new System.Windows.Forms.FlowLayoutPanel();
+            CHK_1 = new System.Windows.Forms.CheckBox();
+            CHK_2 = new System.Windows.Forms.CheckBox();
+            CHK_3 = new System.Windows.Forms.CheckBox();
+            CHK_4 = new System.Windows.Forms.CheckBox();
+            CHK_5 = new System.Windows.Forms.CheckBox();
+            CHK_C = new System.Windows.Forms.CheckBox();
             FLP_ShinyLeaf.SuspendLayout();
             SuspendLayout();
             // 
@@ -46,9 +46,9 @@ namespace PKHeX.WinForms.Controls
             FLP_ShinyLeaf.Controls.Add(CHK_4);
             FLP_ShinyLeaf.Controls.Add(CHK_5);
             FLP_ShinyLeaf.Controls.Add(CHK_C);
-            FLP_ShinyLeaf.Dock = Majorsilence.Forms.DockStyle.Fill;
+            FLP_ShinyLeaf.Dock = System.Windows.Forms.DockStyle.Fill;
             FLP_ShinyLeaf.Location = new System.Drawing.Point(0, 0);
-            FLP_ShinyLeaf.Margin = new Majorsilence.Forms.Padding(0);
+            FLP_ShinyLeaf.Margin = new System.Windows.Forms.Padding(0);
             FLP_ShinyLeaf.Name = "FLP_ShinyLeaf";
             FLP_ShinyLeaf.Size = new System.Drawing.Size(200, 64);
             FLP_ShinyLeaf.TabIndex = 0;
@@ -57,7 +57,7 @@ namespace PKHeX.WinForms.Controls
             // 
             CHK_1.Image = Properties.Resources.leaf;
             CHK_1.Location = new System.Drawing.Point(0, 0);
-            CHK_1.Margin = new Majorsilence.Forms.Padding(0);
+            CHK_1.Margin = new System.Windows.Forms.Padding(0);
             CHK_1.Name = "CHK_1";
             CHK_1.Size = new System.Drawing.Size(40, 32);
             CHK_1.TabIndex = 0;
@@ -68,7 +68,7 @@ namespace PKHeX.WinForms.Controls
             // 
             CHK_2.Image = Properties.Resources.leaf;
             CHK_2.Location = new System.Drawing.Point(40, 0);
-            CHK_2.Margin = new Majorsilence.Forms.Padding(0);
+            CHK_2.Margin = new System.Windows.Forms.Padding(0);
             CHK_2.Name = "CHK_2";
             CHK_2.Size = new System.Drawing.Size(40, 32);
             CHK_2.TabIndex = 1;
@@ -79,7 +79,7 @@ namespace PKHeX.WinForms.Controls
             // 
             CHK_3.Image = Properties.Resources.leaf;
             CHK_3.Location = new System.Drawing.Point(80, 0);
-            CHK_3.Margin = new Majorsilence.Forms.Padding(0);
+            CHK_3.Margin = new System.Windows.Forms.Padding(0);
             CHK_3.Name = "CHK_3";
             CHK_3.Size = new System.Drawing.Size(40, 32);
             CHK_3.TabIndex = 2;
@@ -90,7 +90,7 @@ namespace PKHeX.WinForms.Controls
             // 
             CHK_4.Image = Properties.Resources.leaf;
             CHK_4.Location = new System.Drawing.Point(120, 0);
-            CHK_4.Margin = new Majorsilence.Forms.Padding(0);
+            CHK_4.Margin = new System.Windows.Forms.Padding(0);
             CHK_4.Name = "CHK_4";
             CHK_4.Size = new System.Drawing.Size(40, 32);
             CHK_4.TabIndex = 3;
@@ -101,7 +101,7 @@ namespace PKHeX.WinForms.Controls
             // 
             CHK_5.Image = Properties.Resources.leaf;
             CHK_5.Location = new System.Drawing.Point(160, 0);
-            CHK_5.Margin = new Majorsilence.Forms.Padding(0);
+            CHK_5.Margin = new System.Windows.Forms.Padding(0);
             CHK_5.Name = "CHK_5";
             CHK_5.Size = new System.Drawing.Size(40, 32);
             CHK_5.TabIndex = 4;
@@ -112,7 +112,7 @@ namespace PKHeX.WinForms.Controls
             // 
             CHK_C.Image = Properties.Resources.crown;
             CHK_C.Location = new System.Drawing.Point(0, 32);
-            CHK_C.Margin = new Majorsilence.Forms.Padding(0);
+            CHK_C.Margin = new System.Windows.Forms.Padding(0);
             CHK_C.Name = "CHK_C";
             CHK_C.Size = new System.Drawing.Size(64, 32);
             CHK_C.TabIndex = 5;
@@ -121,9 +121,9 @@ namespace PKHeX.WinForms.Controls
             // 
             // ShinyLeaf
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             Controls.Add(FLP_ShinyLeaf);
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Name = "ShinyLeaf";
             Size = new System.Drawing.Size(200, 64);
             FLP_ShinyLeaf.ResumeLayout(false);
@@ -132,12 +132,12 @@ namespace PKHeX.WinForms.Controls
 
         #endregion
 
-        private Majorsilence.Forms.FlowLayoutPanel FLP_ShinyLeaf;
-        private Majorsilence.Forms.CheckBox CHK_1;
-        private Majorsilence.Forms.CheckBox CHK_2;
-        private Majorsilence.Forms.CheckBox CHK_3;
-        private Majorsilence.Forms.CheckBox CHK_4;
-        private Majorsilence.Forms.CheckBox CHK_5;
-        private Majorsilence.Forms.CheckBox CHK_C;
+        private System.Windows.Forms.FlowLayoutPanel FLP_ShinyLeaf;
+        private System.Windows.Forms.CheckBox CHK_1;
+        private System.Windows.Forms.CheckBox CHK_2;
+        private System.Windows.Forms.CheckBox CHK_3;
+        private System.Windows.Forms.CheckBox CHK_4;
+        private System.Windows.Forms.CheckBox CHK_5;
+        private System.Windows.Forms.CheckBox CHK_C;
     }
 }

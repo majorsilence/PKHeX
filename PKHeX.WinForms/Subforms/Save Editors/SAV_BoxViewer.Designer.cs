@@ -28,7 +28,7 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_BoxSwap = new Majorsilence.Forms.Button();
+            B_BoxSwap = new System.Windows.Forms.Button();
             Box = new PKHeX.WinForms.Controls.BoxEditor();
             SuspendLayout();
             // 
@@ -49,7 +49,7 @@ namespace PKHeX.WinForms
             Box.ControlsEnabled = true;
             Box.ControlsVisible = true;
             Box.CurrentBox = -1;
-            Box.Dock = Majorsilence.Forms.DockStyle.Fill;
+            Box.Dock = System.Windows.Forms.DockStyle.Fill;
             Box.Editor = null;
             Box.FlagIllegal = false;
             Box.Location = new System.Drawing.Point(0, 0);
@@ -61,24 +61,24 @@ namespace PKHeX.WinForms
             // SAV_BoxViewer
             // 
             AllowDrop = true;
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(249, 183);
             Controls.Add(B_BoxSwap);
             Controls.Add(Box);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedToolWindow;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             Icon = global::PKHeX.WinForms.Properties.Resources.Icon;
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_BoxViewer";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Box Viewer";
-            FormClosing += new Majorsilence.Forms.FormClosingEventHandler(SAV_BoxViewer_FormClosing);
+            FormClosing += new System.Windows.Forms.FormClosingEventHandler(SAV_BoxViewer_FormClosing);
             ResumeLayout(false);
 
         }
 
         #endregion
-        private Majorsilence.Forms.Button B_BoxSwap;
+        private System.Windows.Forms.Button B_BoxSwap;
         public Controls.BoxEditor Box;
     }
 }

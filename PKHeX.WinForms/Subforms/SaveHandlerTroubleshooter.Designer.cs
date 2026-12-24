@@ -28,29 +28,29 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            L_Path = new Majorsilence.Forms.Label();
-            B_Browse = new Majorsilence.Forms.Button();
-            L_Type = new Majorsilence.Forms.Label();
-            CB_Type = new Majorsilence.Forms.ComboBox();
-            L_SubVersion = new Majorsilence.Forms.Label();
-            CB_SubVersion = new Majorsilence.Forms.ComboBox();
-            L_Language = new Majorsilence.Forms.Label();
-            CB_Language = new Majorsilence.Forms.ComboBox();
-            L_Handler = new Majorsilence.Forms.Label();
-            CB_Handler = new Majorsilence.Forms.ComboBox();
-            B_Continue = new Majorsilence.Forms.Button();
-            TLP_Main = new Majorsilence.Forms.TableLayoutPanel();
-            TB_Path = new Majorsilence.Forms.TextBox();
-            L_FileName = new Majorsilence.Forms.Label();
+            L_Path = new System.Windows.Forms.Label();
+            B_Browse = new System.Windows.Forms.Button();
+            L_Type = new System.Windows.Forms.Label();
+            CB_Type = new System.Windows.Forms.ComboBox();
+            L_SubVersion = new System.Windows.Forms.Label();
+            CB_SubVersion = new System.Windows.Forms.ComboBox();
+            L_Language = new System.Windows.Forms.Label();
+            CB_Language = new System.Windows.Forms.ComboBox();
+            L_Handler = new System.Windows.Forms.Label();
+            CB_Handler = new System.Windows.Forms.ComboBox();
+            B_Continue = new System.Windows.Forms.Button();
+            TLP_Main = new System.Windows.Forms.TableLayoutPanel();
+            TB_Path = new System.Windows.Forms.TextBox();
+            L_FileName = new System.Windows.Forms.Label();
             TLP_Main.SuspendLayout();
             SuspendLayout();
             // 
             // L_Path
             // 
-            L_Path.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            L_Path.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             L_Path.AutoSize = true;
             L_Path.Location = new System.Drawing.Point(55, 6);
-            L_Path.Margin = new Majorsilence.Forms.Padding(3, 6, 3, 0);
+            L_Path.Margin = new System.Windows.Forms.Padding(3, 6, 3, 0);
             L_Path.Name = "L_Path";
             L_Path.Size = new System.Drawing.Size(36, 17);
             L_Path.TabIndex = 0;
@@ -61,7 +61,7 @@ namespace PKHeX.WinForms
             B_Browse.AccessibleDescription = "Selects the save file to load.";
             B_Browse.AccessibleName = "Browse Save File";
             B_Browse.AutoSize = true;
-            B_Browse.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
+            B_Browse.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             B_Browse.Location = new System.Drawing.Point(512, 3);
             B_Browse.Name = "B_Browse";
             B_Browse.Size = new System.Drawing.Size(69, 27);
@@ -72,10 +72,10 @@ namespace PKHeX.WinForms
             // 
             // L_Type
             // 
-            L_Type.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_Type.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_Type.AutoSize = true;
             L_Type.Location = new System.Drawing.Point(3, 62);
-            L_Type.Margin = new Majorsilence.Forms.Padding(3, 5, 3, 0);
+            L_Type.Margin = new System.Windows.Forms.Padding(3, 5, 3, 0);
             L_Type.Name = "L_Type";
             L_Type.Size = new System.Drawing.Size(88, 17);
             L_Type.TabIndex = 3;
@@ -85,8 +85,8 @@ namespace PKHeX.WinForms
             // 
             CB_Type.AccessibleDescription = "Selects the target save file type.";
             CB_Type.AccessibleName = "Save File Type";
-            CB_Type.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            CB_Type.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_Type.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            CB_Type.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_Type.FormattingEnabled = true;
             CB_Type.Location = new System.Drawing.Point(97, 56);
             CB_Type.Name = "CB_Type";
@@ -95,10 +95,10 @@ namespace PKHeX.WinForms
             // 
             // L_SubVersion
             // 
-            L_SubVersion.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_SubVersion.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_SubVersion.AutoSize = true;
             L_SubVersion.Location = new System.Drawing.Point(12, 93);
-            L_SubVersion.Margin = new Majorsilence.Forms.Padding(3, 5, 3, 0);
+            L_SubVersion.Margin = new System.Windows.Forms.Padding(3, 5, 3, 0);
             L_SubVersion.Name = "L_SubVersion";
             L_SubVersion.Size = new System.Drawing.Size(79, 17);
             L_SubVersion.TabIndex = 5;
@@ -108,8 +108,8 @@ namespace PKHeX.WinForms
             // 
             CB_SubVersion.AccessibleDescription = "Selects the specific game version within the save file type.";
             CB_SubVersion.AccessibleName = "Save Sub Version";
-            CB_SubVersion.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            CB_SubVersion.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_SubVersion.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            CB_SubVersion.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_SubVersion.FormattingEnabled = true;
             CB_SubVersion.Location = new System.Drawing.Point(97, 87);
             CB_SubVersion.Name = "CB_SubVersion";
@@ -118,10 +118,10 @@ namespace PKHeX.WinForms
             // 
             // L_Language
             // 
-            L_Language.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_Language.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_Language.AutoSize = true;
             L_Language.Location = new System.Drawing.Point(23, 124);
-            L_Language.Margin = new Majorsilence.Forms.Padding(3, 5, 3, 0);
+            L_Language.Margin = new System.Windows.Forms.Padding(3, 5, 3, 0);
             L_Language.Name = "L_Language";
             L_Language.Size = new System.Drawing.Size(68, 17);
             L_Language.TabIndex = 7;
@@ -131,8 +131,8 @@ namespace PKHeX.WinForms
             // 
             CB_Language.AccessibleDescription = "Selects the save language passed to save loading.";
             CB_Language.AccessibleName = "Save Language";
-            CB_Language.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            CB_Language.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_Language.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            CB_Language.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_Language.FormattingEnabled = true;
             CB_Language.Location = new System.Drawing.Point(97, 118);
             CB_Language.Name = "CB_Language";
@@ -141,10 +141,10 @@ namespace PKHeX.WinForms
             // 
             // L_Handler
             // 
-            L_Handler.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_Handler.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_Handler.AutoSize = true;
             L_Handler.Location = new System.Drawing.Point(34, 155);
-            L_Handler.Margin = new Majorsilence.Forms.Padding(3, 5, 3, 0);
+            L_Handler.Margin = new System.Windows.Forms.Padding(3, 5, 3, 0);
             L_Handler.Name = "L_Handler";
             L_Handler.Size = new System.Drawing.Size(57, 17);
             L_Handler.TabIndex = 9;
@@ -154,8 +154,8 @@ namespace PKHeX.WinForms
             // 
             CB_Handler.AccessibleDescription = "Selects the preprocessing save handler.";
             CB_Handler.AccessibleName = "Save Handler";
-            CB_Handler.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            CB_Handler.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_Handler.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            CB_Handler.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_Handler.FormattingEnabled = true;
             CB_Handler.Location = new System.Drawing.Point(97, 149);
             CB_Handler.Name = "CB_Handler";
@@ -166,9 +166,9 @@ namespace PKHeX.WinForms
             // 
             B_Continue.AccessibleDescription = "Attempts to load the selected file with the chosen save handler settings.";
             B_Continue.AccessibleName = "Continue Load";
-            B_Continue.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Continue.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Continue.AutoSize = true;
-            B_Continue.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
+            B_Continue.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             B_Continue.Location = new System.Drawing.Point(512, 183);
             B_Continue.Name = "B_Continue";
             B_Continue.Size = new System.Drawing.Size(69, 27);
@@ -181,9 +181,9 @@ namespace PKHeX.WinForms
             // 
             TLP_Main.AllowDrop = true;
             TLP_Main.ColumnCount = 3;
-            TLP_Main.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            TLP_Main.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 100F));
-            TLP_Main.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
+            TLP_Main.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_Main.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            TLP_Main.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
             TLP_Main.Controls.Add(B_Continue, 2, 6);
             TLP_Main.Controls.Add(CB_Handler, 1, 5);
             TLP_Main.Controls.Add(L_Handler, 0, 5);
@@ -197,17 +197,17 @@ namespace PKHeX.WinForms
             TLP_Main.Controls.Add(TB_Path, 1, 0);
             TLP_Main.Controls.Add(L_Path, 0, 0);
             TLP_Main.Controls.Add(L_FileName, 1, 1);
-            TLP_Main.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TLP_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             TLP_Main.Location = new System.Drawing.Point(0, 0);
             TLP_Main.Name = "TLP_Main";
             TLP_Main.RowCount = 7;
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Absolute, 20F));
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Percent, 100F));
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
             TLP_Main.Size = new System.Drawing.Size(584, 213);
             TLP_Main.TabIndex = 6;
             TLP_Main.DragDrop += SaveHandlerTroubleshooter_DragDrop;
@@ -217,7 +217,7 @@ namespace PKHeX.WinForms
             // 
             TB_Path.AccessibleDescription = "Path to the save file to load with the selected handler.";
             TB_Path.AccessibleName = "Save Path";
-            TB_Path.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            TB_Path.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             TB_Path.Location = new System.Drawing.Point(97, 3);
             TB_Path.Name = "TB_Path";
             TB_Path.ReadOnly = true;
@@ -235,15 +235,15 @@ namespace PKHeX.WinForms
             // SaveHandlerTroubleshooter
             // 
             AllowDrop = true;
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(584, 213);
             Controls.Add(TLP_Main);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SaveHandlerTroubleshooter";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Save Handler Troubleshooter";
             DragDrop += SaveHandlerTroubleshooter_DragDrop;
             DragEnter += SaveHandlerTroubleshooter_DragEnter;
@@ -253,19 +253,19 @@ namespace PKHeX.WinForms
         }
 
         #endregion
-        private Majorsilence.Forms.Label L_Path;
-        private Majorsilence.Forms.Button B_Browse;
-        private Majorsilence.Forms.Label L_Type;
-        private Majorsilence.Forms.ComboBox CB_Type;
-        private Majorsilence.Forms.Label L_SubVersion;
-        private Majorsilence.Forms.ComboBox CB_SubVersion;
-        private Majorsilence.Forms.Label L_Language;
-        private Majorsilence.Forms.ComboBox CB_Language;
-        private Majorsilence.Forms.Label L_Handler;
-        private Majorsilence.Forms.ComboBox CB_Handler;
-        private Majorsilence.Forms.Button B_Continue;
-        private Majorsilence.Forms.TableLayoutPanel TLP_Main;
-        private Majorsilence.Forms.Label L_FileName;
-        private Majorsilence.Forms.TextBox TB_Path;
+        private System.Windows.Forms.Label L_Path;
+        private System.Windows.Forms.Button B_Browse;
+        private System.Windows.Forms.Label L_Type;
+        private System.Windows.Forms.ComboBox CB_Type;
+        private System.Windows.Forms.Label L_SubVersion;
+        private System.Windows.Forms.ComboBox CB_SubVersion;
+        private System.Windows.Forms.Label L_Language;
+        private System.Windows.Forms.ComboBox CB_Language;
+        private System.Windows.Forms.Label L_Handler;
+        private System.Windows.Forms.ComboBox CB_Handler;
+        private System.Windows.Forms.Button B_Continue;
+        private System.Windows.Forms.TableLayoutPanel TLP_Main;
+        private System.Windows.Forms.Label L_FileName;
+        private System.Windows.Forms.TextBox TB_Path;
     }
 }

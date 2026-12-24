@@ -28,17 +28,17 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Cancel = new Majorsilence.Forms.Button();
-            B_Save = new Majorsilence.Forms.Button();
-            PG_Raid = new Majorsilence.Forms.PropertyGrid();
-            CB_Raid = new Majorsilence.Forms.ComboBox();
+            B_Cancel = new System.Windows.Forms.Button();
+            B_Save = new System.Windows.Forms.Button();
+            PG_Raid = new System.Windows.Forms.PropertyGrid();
+            CB_Raid = new System.Windows.Forms.ComboBox();
             SuspendLayout();
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(265, 249);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 0;
@@ -48,9 +48,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(265, 219);
-            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 1;
@@ -60,21 +60,21 @@ namespace PKHeX.WinForms
             // 
             // PG_Raid
             // 
-            PG_Raid.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            PG_Raid.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             PG_Raid.Location = new System.Drawing.Point(14, 37);
-            PG_Raid.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            PG_Raid.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             PG_Raid.Name = "PG_Raid";
-            PG_Raid.PropertySort = Majorsilence.Forms.PropertySort.NoSort;
+            PG_Raid.PropertySort = System.Windows.Forms.PropertySort.NoSort;
             PG_Raid.Size = new System.Drawing.Size(338, 178);
             PG_Raid.TabIndex = 2;
             PG_Raid.ToolbarVisible = false;
             // 
             // CB_Raid
             // 
-            CB_Raid.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_Raid.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_Raid.FormattingEnabled = true;
             CB_Raid.Location = new System.Drawing.Point(14, 6);
-            CB_Raid.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Raid.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Raid.Name = "CB_Raid";
             CB_Raid.Size = new System.Drawing.Size(119, 23);
             CB_Raid.TabIndex = 3;
@@ -82,29 +82,29 @@ namespace PKHeX.WinForms
             // 
             // SAV_RaidSevenStar9
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(366, 290);
             Controls.Add(CB_Raid);
             Controls.Add(PG_Raid);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             MinimumSize = new System.Drawing.Size(382, 329);
             Name = "SAV_RaidSevenStar9";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "7 Star Raid Parameter Editor";
             ResumeLayout(false);
         }
 
         #endregion
 
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.PropertyGrid PG_Raid;
-        private Majorsilence.Forms.ComboBox CB_Raid;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.PropertyGrid PG_Raid;
+        private System.Windows.Forms.ComboBox CB_Raid;
     }
 }

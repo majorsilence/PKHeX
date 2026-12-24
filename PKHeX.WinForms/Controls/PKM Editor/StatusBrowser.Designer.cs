@@ -28,13 +28,13 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            flp = new Majorsilence.Forms.FlowLayoutPanel();
+            flp = new System.Windows.Forms.FlowLayoutPanel();
             SuspendLayout();
             // 
             // flp
             // 
             flp.AutoSize = true;
-            flp.Dock = Majorsilence.Forms.DockStyle.Fill;
+            flp.Dock = System.Windows.Forms.DockStyle.Fill;
             flp.Location = new System.Drawing.Point(0, 0);
             flp.Name = "flp";
             flp.Size = new System.Drawing.Size(127, 88);
@@ -42,14 +42,14 @@ namespace PKHeX.WinForms
             // 
             // StatusBrowser
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             AutoSize = true;
-            AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
+            AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             ClientSize = new System.Drawing.Size(127, 88);
             Controls.Add(flp);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedToolWindow;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             Name = "StatusBrowser";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Status Browser";
             ResumeLayout(false);
             PerformLayout();
@@ -58,6 +58,6 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.FlowLayoutPanel flp;
+        private System.Windows.Forms.FlowLayoutPanel flp;
     }
 }

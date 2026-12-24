@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
-using Majorsilence.Forms.Drawing;
+using System.Drawing;
 using System.Globalization;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 using PKHeX.WinForms.Controls;
 

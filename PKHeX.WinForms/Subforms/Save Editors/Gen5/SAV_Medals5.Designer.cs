@@ -15,49 +15,49 @@ namespace PKHeX.WinForms
 
         private void InitializeComponent()
         {
-            Majorsilence.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new Majorsilence.Forms.DataGridViewCellStyle();
-            Majorsilence.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new Majorsilence.Forms.DataGridViewCellStyle();
-            TC_Main = new Majorsilence.Forms.TabControl();
-            Tab_Medals = new Majorsilence.Forms.TabPage();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            TC_Main = new System.Windows.Forms.TabControl();
+            Tab_Medals = new System.Windows.Forms.TabPage();
             DGV_Medals = new PKHeX.WinForms.Controls.DoubleBufferedDataGridView();
-            MedalIndexColumn = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            MedalNameColumn = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            MedalTypeColumn = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            MedalStateColumn = new Majorsilence.Forms.DataGridViewComboBoxColumn();
-            MedalUnreadColumn = new Majorsilence.Forms.DataGridViewCheckBoxColumn();
-            MedalDateColumn = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            MedalSettingsPanel = new Majorsilence.Forms.TableLayoutPanel();
-            L_PinnedMedal = new Majorsilence.Forms.Label();
-            CB_PinnedMedal = new Majorsilence.Forms.ComboBox();
-            L_Rank = new Majorsilence.Forms.Label();
-            CB_Rank = new Majorsilence.Forms.ComboBox();
-            CHK_TutorialComplete = new Majorsilence.Forms.CheckBox();
-            MedalButtonPanel = new Majorsilence.Forms.FlowLayoutPanel();
-            B_ExportAll = new Majorsilence.Forms.Button();
-            B_ImportAll = new Majorsilence.Forms.Button();
-            B_GiveAll = new Majorsilence.Forms.Button();
-            Tab_Habitat = new Majorsilence.Forms.TabPage();
+            MedalIndexColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            MedalNameColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            MedalTypeColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            MedalStateColumn = new System.Windows.Forms.DataGridViewComboBoxColumn();
+            MedalUnreadColumn = new System.Windows.Forms.DataGridViewCheckBoxColumn();
+            MedalDateColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            MedalSettingsPanel = new System.Windows.Forms.TableLayoutPanel();
+            L_PinnedMedal = new System.Windows.Forms.Label();
+            CB_PinnedMedal = new System.Windows.Forms.ComboBox();
+            L_Rank = new System.Windows.Forms.Label();
+            CB_Rank = new System.Windows.Forms.ComboBox();
+            CHK_TutorialComplete = new System.Windows.Forms.CheckBox();
+            MedalButtonPanel = new System.Windows.Forms.FlowLayoutPanel();
+            B_ExportAll = new System.Windows.Forms.Button();
+            B_ImportAll = new System.Windows.Forms.Button();
+            B_GiveAll = new System.Windows.Forms.Button();
+            Tab_Habitat = new System.Windows.Forms.TabPage();
             DGV_Habitat = new PKHeX.WinForms.Controls.DoubleBufferedDataGridView();
-            HabitatIndexColumn = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            HabitatCompleteColumn = new Majorsilence.Forms.DataGridViewCheckBoxColumn();
-            HabitatGrassColumn = new Majorsilence.Forms.DataGridViewComboBoxColumn();
-            HabitatSurfColumn = new Majorsilence.Forms.DataGridViewComboBoxColumn();
-            HabitatFishColumn = new Majorsilence.Forms.DataGridViewComboBoxColumn();
-            HabitatBottomPanel = new Majorsilence.Forms.TableLayoutPanel();
-            FLP_HabitatActions = new Majorsilence.Forms.FlowLayoutPanel();
-            B_HabitatClear = new Majorsilence.Forms.Button();
-            B_HabitatSetComplete = new Majorsilence.Forms.Button();
-            CHK_HabitatTutorialViewed = new Majorsilence.Forms.CheckBox();
-            CHK_HabitatTutorialCompleteCapture = new Majorsilence.Forms.CheckBox();
-            L_Unknown90 = new Majorsilence.Forms.Label();
-            NUD_Unknown90 = new Majorsilence.Forms.NumericUpDown();
-            L_Unknown92 = new Majorsilence.Forms.Label();
-            NUD_Unknown92 = new Majorsilence.Forms.NumericUpDown();
-            L_LastEncounterType = new Majorsilence.Forms.Label();
-            CB_LastEncounterType = new Majorsilence.Forms.ComboBox();
-            ButtonPanel = new Majorsilence.Forms.FlowLayoutPanel();
-            B_Save = new Majorsilence.Forms.Button();
-            B_Cancel = new Majorsilence.Forms.Button();
+            HabitatIndexColumn = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            HabitatCompleteColumn = new System.Windows.Forms.DataGridViewCheckBoxColumn();
+            HabitatGrassColumn = new System.Windows.Forms.DataGridViewComboBoxColumn();
+            HabitatSurfColumn = new System.Windows.Forms.DataGridViewComboBoxColumn();
+            HabitatFishColumn = new System.Windows.Forms.DataGridViewComboBoxColumn();
+            HabitatBottomPanel = new System.Windows.Forms.TableLayoutPanel();
+            FLP_HabitatActions = new System.Windows.Forms.FlowLayoutPanel();
+            B_HabitatClear = new System.Windows.Forms.Button();
+            B_HabitatSetComplete = new System.Windows.Forms.Button();
+            CHK_HabitatTutorialViewed = new System.Windows.Forms.CheckBox();
+            CHK_HabitatTutorialCompleteCapture = new System.Windows.Forms.CheckBox();
+            L_Unknown90 = new System.Windows.Forms.Label();
+            NUD_Unknown90 = new System.Windows.Forms.NumericUpDown();
+            L_Unknown92 = new System.Windows.Forms.Label();
+            NUD_Unknown92 = new System.Windows.Forms.NumericUpDown();
+            L_LastEncounterType = new System.Windows.Forms.Label();
+            CB_LastEncounterType = new System.Windows.Forms.ComboBox();
+            ButtonPanel = new System.Windows.Forms.FlowLayoutPanel();
+            B_Save = new System.Windows.Forms.Button();
+            B_Cancel = new System.Windows.Forms.Button();
             TC_Main.SuspendLayout();
             Tab_Medals.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)DGV_Medals).BeginInit();
@@ -76,7 +76,7 @@ namespace PKHeX.WinForms
             // 
             TC_Main.Controls.Add(Tab_Medals);
             TC_Main.Controls.Add(Tab_Habitat);
-            TC_Main.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TC_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             TC_Main.Location = new System.Drawing.Point(0, 0);
             TC_Main.Name = "TC_Main";
             TC_Main.SelectedIndex = 0;
@@ -90,7 +90,7 @@ namespace PKHeX.WinForms
             Tab_Medals.Controls.Add(MedalButtonPanel);
             Tab_Medals.Location = new System.Drawing.Point(4, 26);
             Tab_Medals.Name = "Tab_Medals";
-            Tab_Medals.Padding = new Majorsilence.Forms.Padding(3);
+            Tab_Medals.Padding = new System.Windows.Forms.Padding(3);
             Tab_Medals.Size = new System.Drawing.Size(976, 492);
             Tab_Medals.TabIndex = 0;
             Tab_Medals.Text = "Medals";
@@ -101,18 +101,18 @@ namespace PKHeX.WinForms
             DGV_Medals.AllowUserToAddRows = false;
             DGV_Medals.AllowUserToDeleteRows = false;
             DGV_Medals.AllowUserToResizeRows = false;
-            dataGridViewCellStyle5.BackColor = Majorsilence.Forms.SystemColors.ControlLight;
+            dataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.ControlLight;
             DGV_Medals.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle5;
-            DGV_Medals.AutoSizeColumnsMode = Majorsilence.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            DGV_Medals.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            DGV_Medals.Columns.AddRange(new Majorsilence.Forms.DataGridViewColumn[] { MedalIndexColumn, MedalNameColumn, MedalTypeColumn, MedalStateColumn, MedalUnreadColumn, MedalDateColumn });
-            DGV_Medals.Dock = Majorsilence.Forms.DockStyle.Fill;
-            DGV_Medals.EditMode = Majorsilence.Forms.DataGridViewEditMode.EditOnEnter;
+            DGV_Medals.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            DGV_Medals.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            DGV_Medals.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] { MedalIndexColumn, MedalNameColumn, MedalTypeColumn, MedalStateColumn, MedalUnreadColumn, MedalDateColumn });
+            DGV_Medals.Dock = System.Windows.Forms.DockStyle.Fill;
+            DGV_Medals.EditMode = System.Windows.Forms.DataGridViewEditMode.EditOnEnter;
             DGV_Medals.Location = new System.Drawing.Point(3, 3);
             DGV_Medals.MultiSelect = false;
             DGV_Medals.Name = "DGV_Medals";
             DGV_Medals.RowHeadersVisible = false;
-            DGV_Medals.SelectionMode = Majorsilence.Forms.DataGridViewSelectionMode.CellSelect;
+            DGV_Medals.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.CellSelect;
             DGV_Medals.Size = new System.Drawing.Size(970, 363);
             DGV_Medals.TabIndex = 0;
             DGV_Medals.CellBeginEdit += DGV_Medals_CellBeginEdit;
@@ -148,12 +148,12 @@ namespace PKHeX.WinForms
             // MedalStateColumn
             // 
             MedalStateColumn.FillWeight = 170F;
-            MedalStateColumn.FlatStyle = Majorsilence.Forms.FlatStyle.Flat;
+            MedalStateColumn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             MedalStateColumn.HeaderText = "State";
             MedalStateColumn.Name = "MedalStateColumn";
-            MedalStateColumn.DisplayStyle = Majorsilence.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
-            MedalStateColumn.Resizable = Majorsilence.Forms.DataGridViewTriState.True;
-            MedalStateColumn.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.Automatic;
+            MedalStateColumn.DisplayStyle = System.Windows.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
+            MedalStateColumn.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            MedalStateColumn.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
             // 
             // MedalUnreadColumn
             // 
@@ -171,28 +171,28 @@ namespace PKHeX.WinForms
             // 
             MedalSettingsPanel.AutoSize = true;
             MedalSettingsPanel.ColumnCount = 4;
-            MedalSettingsPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            MedalSettingsPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 50F));
-            MedalSettingsPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            MedalSettingsPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 50F));
+            MedalSettingsPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            MedalSettingsPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            MedalSettingsPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            MedalSettingsPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
             MedalSettingsPanel.Controls.Add(L_PinnedMedal, 0, 0);
             MedalSettingsPanel.Controls.Add(CB_PinnedMedal, 1, 0);
             MedalSettingsPanel.Controls.Add(L_Rank, 2, 0);
             MedalSettingsPanel.Controls.Add(CB_Rank, 3, 0);
             MedalSettingsPanel.Controls.Add(CHK_TutorialComplete, 0, 1);
-            MedalSettingsPanel.Dock = Majorsilence.Forms.DockStyle.Bottom;
+            MedalSettingsPanel.Dock = System.Windows.Forms.DockStyle.Bottom;
             MedalSettingsPanel.Location = new System.Drawing.Point(3, 366);
             MedalSettingsPanel.Name = "MedalSettingsPanel";
-            MedalSettingsPanel.Padding = new Majorsilence.Forms.Padding(8);
+            MedalSettingsPanel.Padding = new System.Windows.Forms.Padding(8);
             MedalSettingsPanel.RowCount = 2;
-            MedalSettingsPanel.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            MedalSettingsPanel.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            MedalSettingsPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            MedalSettingsPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
             MedalSettingsPanel.Size = new System.Drawing.Size(970, 74);
             MedalSettingsPanel.TabIndex = 2;
             // 
             // L_PinnedMedal
             // 
-            L_PinnedMedal.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_PinnedMedal.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_PinnedMedal.AutoSize = true;
             L_PinnedMedal.Location = new System.Drawing.Point(11, 15);
             L_PinnedMedal.Name = "L_PinnedMedal";
@@ -202,8 +202,8 @@ namespace PKHeX.WinForms
             // 
             // CB_PinnedMedal
             // 
-            CB_PinnedMedal.Anchor = Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            CB_PinnedMedal.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_PinnedMedal.Anchor = System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            CB_PinnedMedal.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_PinnedMedal.FormattingEnabled = true;
             CB_PinnedMedal.Location = new System.Drawing.Point(108, 11);
             CB_PinnedMedal.Name = "CB_PinnedMedal";
@@ -212,7 +212,7 @@ namespace PKHeX.WinForms
             // 
             // L_Rank
             // 
-            L_Rank.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_Rank.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_Rank.AutoSize = true;
             L_Rank.Location = new System.Drawing.Point(514, 15);
             L_Rank.Name = "L_Rank";
@@ -223,8 +223,8 @@ namespace PKHeX.WinForms
             // 
             // CB_Rank
             // 
-            CB_Rank.Anchor = Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            CB_Rank.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_Rank.Anchor = System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            CB_Rank.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_Rank.FormattingEnabled = true;
             CB_Rank.Location = new System.Drawing.Point(559, 11);
             CB_Rank.Name = "CB_Rank";
@@ -233,7 +233,7 @@ namespace PKHeX.WinForms
             // 
             // CHK_TutorialComplete
             // 
-            CHK_TutorialComplete.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CHK_TutorialComplete.Anchor = System.Windows.Forms.AnchorStyles.Left;
             CHK_TutorialComplete.AutoSize = true;
             MedalSettingsPanel.SetColumnSpan(CHK_TutorialComplete, 2);
             CHK_TutorialComplete.Location = new System.Drawing.Point(11, 42);
@@ -249,12 +249,12 @@ namespace PKHeX.WinForms
             MedalButtonPanel.Controls.Add(B_ExportAll);
             MedalButtonPanel.Controls.Add(B_ImportAll);
             MedalButtonPanel.Controls.Add(B_GiveAll);
-            MedalButtonPanel.Dock = Majorsilence.Forms.DockStyle.Bottom;
-            MedalButtonPanel.FlowDirection = Majorsilence.Forms.FlowDirection.RightToLeft;
+            MedalButtonPanel.Dock = System.Windows.Forms.DockStyle.Bottom;
+            MedalButtonPanel.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
             MedalButtonPanel.Location = new System.Drawing.Point(3, 440);
             MedalButtonPanel.Name = "MedalButtonPanel";
-            MedalButtonPanel.Padding = new Majorsilence.Forms.Padding(8);
-            MedalButtonPanel.RightToLeft = Majorsilence.Forms.RightToLeft.Yes;
+            MedalButtonPanel.Padding = new System.Windows.Forms.Padding(8);
+            MedalButtonPanel.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             MedalButtonPanel.Size = new System.Drawing.Size(970, 49);
             MedalButtonPanel.TabIndex = 1;
             MedalButtonPanel.WrapContents = false;
@@ -298,7 +298,7 @@ namespace PKHeX.WinForms
             Tab_Habitat.Controls.Add(HabitatBottomPanel);
             Tab_Habitat.Location = new System.Drawing.Point(4, 26);
             Tab_Habitat.Name = "Tab_Habitat";
-            Tab_Habitat.Padding = new Majorsilence.Forms.Padding(3);
+            Tab_Habitat.Padding = new System.Windows.Forms.Padding(3);
             Tab_Habitat.Size = new System.Drawing.Size(976, 492);
             Tab_Habitat.TabIndex = 1;
             Tab_Habitat.Text = "Habitat";
@@ -309,17 +309,17 @@ namespace PKHeX.WinForms
             DGV_Habitat.AllowUserToAddRows = false;
             DGV_Habitat.AllowUserToDeleteRows = false;
             DGV_Habitat.AllowUserToResizeRows = false;
-            dataGridViewCellStyle6.BackColor = Majorsilence.Forms.SystemColors.ControlLight;
+            dataGridViewCellStyle6.BackColor = System.Drawing.SystemColors.ControlLight;
             DGV_Habitat.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle6;
-            DGV_Habitat.AutoSizeColumnsMode = Majorsilence.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            DGV_Habitat.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            DGV_Habitat.Columns.AddRange(new Majorsilence.Forms.DataGridViewColumn[] { HabitatIndexColumn, HabitatCompleteColumn, HabitatGrassColumn, HabitatSurfColumn, HabitatFishColumn });
-            DGV_Habitat.Dock = Majorsilence.Forms.DockStyle.Fill;
-            DGV_Habitat.EditMode = Majorsilence.Forms.DataGridViewEditMode.EditOnEnter;
+            DGV_Habitat.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            DGV_Habitat.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            DGV_Habitat.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] { HabitatIndexColumn, HabitatCompleteColumn, HabitatGrassColumn, HabitatSurfColumn, HabitatFishColumn });
+            DGV_Habitat.Dock = System.Windows.Forms.DockStyle.Fill;
+            DGV_Habitat.EditMode = System.Windows.Forms.DataGridViewEditMode.EditOnEnter;
             DGV_Habitat.Location = new System.Drawing.Point(3, 3);
             DGV_Habitat.Name = "DGV_Habitat";
             DGV_Habitat.RowHeadersVisible = false;
-            DGV_Habitat.SelectionMode = Majorsilence.Forms.DataGridViewSelectionMode.FullRowSelect;
+            DGV_Habitat.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             DGV_Habitat.Size = new System.Drawing.Size(970, 381);
             DGV_Habitat.TabIndex = 0;
             DGV_Habitat.CellValueChanged += DGV_Habitat_CellValueChanged;
@@ -344,43 +344,43 @@ namespace PKHeX.WinForms
             // HabitatGrassColumn
             // 
             HabitatGrassColumn.FillWeight = 120F;
-            HabitatGrassColumn.FlatStyle = Majorsilence.Forms.FlatStyle.Flat;
+            HabitatGrassColumn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             HabitatGrassColumn.HeaderText = "Grass";
             HabitatGrassColumn.Name = "HabitatGrassColumn";
-            HabitatGrassColumn.DisplayStyle = Majorsilence.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
-            HabitatGrassColumn.Resizable = Majorsilence.Forms.DataGridViewTriState.True;
-            HabitatGrassColumn.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.Automatic;
+            HabitatGrassColumn.DisplayStyle = System.Windows.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
+            HabitatGrassColumn.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            HabitatGrassColumn.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
             // 
             // HabitatSurfColumn
             // 
             HabitatSurfColumn.FillWeight = 120F;
-            HabitatSurfColumn.FlatStyle = Majorsilence.Forms.FlatStyle.Flat;
+            HabitatSurfColumn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             HabitatSurfColumn.HeaderText = "Surf";
             HabitatSurfColumn.Name = "HabitatSurfColumn";
-            HabitatSurfColumn.DisplayStyle = Majorsilence.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
-            HabitatSurfColumn.Resizable = Majorsilence.Forms.DataGridViewTriState.True;
-            HabitatSurfColumn.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.Automatic;
+            HabitatSurfColumn.DisplayStyle = System.Windows.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
+            HabitatSurfColumn.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            HabitatSurfColumn.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
             // 
             // HabitatFishColumn
             // 
             HabitatFishColumn.FillWeight = 120F;
-            HabitatFishColumn.FlatStyle = Majorsilence.Forms.FlatStyle.Flat;
+            HabitatFishColumn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             HabitatFishColumn.HeaderText = "Fish";
             HabitatFishColumn.Name = "HabitatFishColumn";
-            HabitatFishColumn.DisplayStyle = Majorsilence.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
-            HabitatFishColumn.Resizable = Majorsilence.Forms.DataGridViewTriState.True;
-            HabitatFishColumn.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.Automatic;
+            HabitatFishColumn.DisplayStyle = System.Windows.Forms.DataGridViewComboBoxDisplayStyle.Nothing;
+            HabitatFishColumn.Resizable = System.Windows.Forms.DataGridViewTriState.True;
+            HabitatFishColumn.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
             // 
             // HabitatBottomPanel
             // 
             HabitatBottomPanel.AutoSize = true;
             HabitatBottomPanel.ColumnCount = 6;
-            HabitatBottomPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            HabitatBottomPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            HabitatBottomPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            HabitatBottomPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            HabitatBottomPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            HabitatBottomPanel.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 100F));
+            HabitatBottomPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            HabitatBottomPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            HabitatBottomPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            HabitatBottomPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            HabitatBottomPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            HabitatBottomPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             HabitatBottomPanel.Controls.Add(FLP_HabitatActions, 5, 0);
             HabitatBottomPanel.Controls.Add(CHK_HabitatTutorialViewed, 0, 0);
             HabitatBottomPanel.Controls.Add(CHK_HabitatTutorialCompleteCapture, 1, 0);
@@ -390,26 +390,26 @@ namespace PKHeX.WinForms
             HabitatBottomPanel.Controls.Add(NUD_Unknown92, 3, 1);
             HabitatBottomPanel.Controls.Add(L_LastEncounterType, 0, 2);
             HabitatBottomPanel.Controls.Add(CB_LastEncounterType, 1, 2);
-            HabitatBottomPanel.Dock = Majorsilence.Forms.DockStyle.Bottom;
+            HabitatBottomPanel.Dock = System.Windows.Forms.DockStyle.Bottom;
             HabitatBottomPanel.Location = new System.Drawing.Point(3, 384);
             HabitatBottomPanel.Name = "HabitatBottomPanel";
-            HabitatBottomPanel.Padding = new Majorsilence.Forms.Padding(8);
+            HabitatBottomPanel.Padding = new System.Windows.Forms.Padding(8);
             HabitatBottomPanel.RowCount = 3;
-            HabitatBottomPanel.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            HabitatBottomPanel.RowStyles.Add(new Majorsilence.Forms.RowStyle());
-            HabitatBottomPanel.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            HabitatBottomPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            HabitatBottomPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            HabitatBottomPanel.RowStyles.Add(new System.Windows.Forms.RowStyle());
             HabitatBottomPanel.Size = new System.Drawing.Size(970, 105);
             HabitatBottomPanel.TabIndex = 1;
             // 
             // FLP_HabitatActions
             // 
-            FLP_HabitatActions.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            FLP_HabitatActions.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             FLP_HabitatActions.AutoSize = true;
             FLP_HabitatActions.Controls.Add(B_HabitatClear);
             FLP_HabitatActions.Controls.Add(B_HabitatSetComplete);
-            FLP_HabitatActions.FlowDirection = Majorsilence.Forms.FlowDirection.RightToLeft;
+            FLP_HabitatActions.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
             FLP_HabitatActions.Location = new System.Drawing.Point(810, 8);
-            FLP_HabitatActions.Margin = new Majorsilence.Forms.Padding(0);
+            FLP_HabitatActions.Margin = new System.Windows.Forms.Padding(0);
             FLP_HabitatActions.Name = "FLP_HabitatActions";
             HabitatBottomPanel.SetRowSpan(FLP_HabitatActions, 3);
             FLP_HabitatActions.Size = new System.Drawing.Size(152, 27);
@@ -420,7 +420,7 @@ namespace PKHeX.WinForms
             // 
             B_HabitatClear.AutoSize = true;
             B_HabitatClear.Location = new System.Drawing.Point(104, 0);
-            B_HabitatClear.Margin = new Majorsilence.Forms.Padding(0);
+            B_HabitatClear.Margin = new System.Windows.Forms.Padding(0);
             B_HabitatClear.Name = "B_HabitatClear";
             B_HabitatClear.Size = new System.Drawing.Size(48, 27);
             B_HabitatClear.TabIndex = 0;
@@ -432,7 +432,7 @@ namespace PKHeX.WinForms
             // 
             B_HabitatSetComplete.AutoSize = true;
             B_HabitatSetComplete.Location = new System.Drawing.Point(0, 0);
-            B_HabitatSetComplete.Margin = new Majorsilence.Forms.Padding(0, 0, 8, 0);
+            B_HabitatSetComplete.Margin = new System.Windows.Forms.Padding(0, 0, 8, 0);
             B_HabitatSetComplete.Name = "B_HabitatSetComplete";
             B_HabitatSetComplete.Size = new System.Drawing.Size(96, 27);
             B_HabitatSetComplete.TabIndex = 1;
@@ -442,7 +442,7 @@ namespace PKHeX.WinForms
             // 
             // CHK_HabitatTutorialViewed
             // 
-            CHK_HabitatTutorialViewed.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CHK_HabitatTutorialViewed.Anchor = System.Windows.Forms.AnchorStyles.Left;
             CHK_HabitatTutorialViewed.AutoSize = true;
             CHK_HabitatTutorialViewed.Location = new System.Drawing.Point(11, 11);
             CHK_HabitatTutorialViewed.Name = "CHK_HabitatTutorialViewed";
@@ -453,7 +453,7 @@ namespace PKHeX.WinForms
             // 
             // CHK_HabitatTutorialCompleteCapture
             // 
-            CHK_HabitatTutorialCompleteCapture.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CHK_HabitatTutorialCompleteCapture.Anchor = System.Windows.Forms.AnchorStyles.Left;
             CHK_HabitatTutorialCompleteCapture.AutoSize = true;
             HabitatBottomPanel.SetColumnSpan(CHK_HabitatTutorialCompleteCapture, 2);
             CHK_HabitatTutorialCompleteCapture.Location = new System.Drawing.Point(144, 11);
@@ -465,7 +465,7 @@ namespace PKHeX.WinForms
             // 
             // L_Unknown90
             // 
-            L_Unknown90.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_Unknown90.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_Unknown90.AutoSize = true;
             L_Unknown90.Location = new System.Drawing.Point(60, 42);
             L_Unknown90.Name = "L_Unknown90";
@@ -483,7 +483,7 @@ namespace PKHeX.WinForms
             // 
             // L_Unknown92
             // 
-            L_Unknown92.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_Unknown92.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_Unknown92.AutoSize = true;
             L_Unknown92.Location = new System.Drawing.Point(246, 42);
             L_Unknown92.Name = "L_Unknown92";
@@ -501,7 +501,7 @@ namespace PKHeX.WinForms
             // 
             // L_LastEncounterType
             // 
-            L_LastEncounterType.Anchor = Majorsilence.Forms.AnchorStyles.Right;
+            L_LastEncounterType.Anchor = System.Windows.Forms.AnchorStyles.Right;
             L_LastEncounterType.AutoSize = true;
             L_LastEncounterType.Location = new System.Drawing.Point(11, 73);
             L_LastEncounterType.Name = "L_LastEncounterType";
@@ -511,9 +511,9 @@ namespace PKHeX.WinForms
             // 
             // CB_LastEncounterType
             // 
-            CB_LastEncounterType.Anchor = Majorsilence.Forms.AnchorStyles.Left;
+            CB_LastEncounterType.Anchor = System.Windows.Forms.AnchorStyles.Left;
             HabitatBottomPanel.SetColumnSpan(CB_LastEncounterType, 2);
-            CB_LastEncounterType.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_LastEncounterType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_LastEncounterType.FormattingEnabled = true;
             CB_LastEncounterType.Location = new System.Drawing.Point(144, 69);
             CB_LastEncounterType.Name = "CB_LastEncounterType";
@@ -525,11 +525,11 @@ namespace PKHeX.WinForms
             ButtonPanel.AutoSize = true;
             ButtonPanel.Controls.Add(B_Save);
             ButtonPanel.Controls.Add(B_Cancel);
-            ButtonPanel.Dock = Majorsilence.Forms.DockStyle.Bottom;
+            ButtonPanel.Dock = System.Windows.Forms.DockStyle.Bottom;
             ButtonPanel.Location = new System.Drawing.Point(0, 522);
             ButtonPanel.Name = "ButtonPanel";
-            ButtonPanel.Padding = new Majorsilence.Forms.Padding(8);
-            ButtonPanel.RightToLeft = Majorsilence.Forms.RightToLeft.Yes;
+            ButtonPanel.Padding = new System.Windows.Forms.Padding(8);
+            ButtonPanel.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
             ButtonPanel.Size = new System.Drawing.Size(984, 49);
             ButtonPanel.TabIndex = 1;
             ButtonPanel.WrapContents = false;
@@ -559,7 +559,7 @@ namespace PKHeX.WinForms
             // SAV_Medals5
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             ClientSize = new System.Drawing.Size(984, 571);
             Controls.Add(TC_Main);
             Controls.Add(ButtonPanel);
@@ -567,7 +567,7 @@ namespace PKHeX.WinForms
             MaximizeBox = false;
             MinimumSize = new System.Drawing.Size(760, 420);
             Name = "SAV_Medals5";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Medals";
             TC_Main.ResumeLayout(false);
             Tab_Medals.ResumeLayout(false);
@@ -594,46 +594,46 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.TabControl TC_Main;
-        private Majorsilence.Forms.TabPage Tab_Medals;
+        private System.Windows.Forms.TabControl TC_Main;
+        private System.Windows.Forms.TabPage Tab_Medals;
         private PKHeX.WinForms.Controls.DoubleBufferedDataGridView DGV_Medals;
-        private Majorsilence.Forms.FlowLayoutPanel MedalButtonPanel;
-        private Majorsilence.Forms.Button B_ExportAll;
-        private Majorsilence.Forms.Button B_ImportAll;
-        private Majorsilence.Forms.Button B_GiveAll;
-        private Majorsilence.Forms.TableLayoutPanel MedalSettingsPanel;
-        private Majorsilence.Forms.Label L_PinnedMedal;
-        private Majorsilence.Forms.ComboBox CB_PinnedMedal;
-        private Majorsilence.Forms.Label L_Rank;
-        private Majorsilence.Forms.ComboBox CB_Rank;
-        private Majorsilence.Forms.CheckBox CHK_TutorialComplete;
-        private Majorsilence.Forms.TabPage Tab_Habitat;
+        private System.Windows.Forms.FlowLayoutPanel MedalButtonPanel;
+        private System.Windows.Forms.Button B_ExportAll;
+        private System.Windows.Forms.Button B_ImportAll;
+        private System.Windows.Forms.Button B_GiveAll;
+        private System.Windows.Forms.TableLayoutPanel MedalSettingsPanel;
+        private System.Windows.Forms.Label L_PinnedMedal;
+        private System.Windows.Forms.ComboBox CB_PinnedMedal;
+        private System.Windows.Forms.Label L_Rank;
+        private System.Windows.Forms.ComboBox CB_Rank;
+        private System.Windows.Forms.CheckBox CHK_TutorialComplete;
+        private System.Windows.Forms.TabPage Tab_Habitat;
         private PKHeX.WinForms.Controls.DoubleBufferedDataGridView DGV_Habitat;
-        private Majorsilence.Forms.TableLayoutPanel HabitatBottomPanel;
-        private Majorsilence.Forms.FlowLayoutPanel FLP_HabitatActions;
-        private Majorsilence.Forms.Button B_HabitatClear;
-        private Majorsilence.Forms.Button B_HabitatSetComplete;
-        private Majorsilence.Forms.CheckBox CHK_HabitatTutorialViewed;
-        private Majorsilence.Forms.CheckBox CHK_HabitatTutorialCompleteCapture;
-        private Majorsilence.Forms.Label L_Unknown90;
-        private Majorsilence.Forms.NumericUpDown NUD_Unknown90;
-        private Majorsilence.Forms.Label L_Unknown92;
-        private Majorsilence.Forms.NumericUpDown NUD_Unknown92;
-        private Majorsilence.Forms.Label L_LastEncounterType;
-        private Majorsilence.Forms.ComboBox CB_LastEncounterType;
-        private Majorsilence.Forms.FlowLayoutPanel ButtonPanel;
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn MedalIndexColumn;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn MedalNameColumn;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn MedalTypeColumn;
-        private Majorsilence.Forms.DataGridViewComboBoxColumn MedalStateColumn;
-        private Majorsilence.Forms.DataGridViewCheckBoxColumn MedalUnreadColumn;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn MedalDateColumn;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn HabitatIndexColumn;
-        private Majorsilence.Forms.DataGridViewCheckBoxColumn HabitatCompleteColumn;
-        private Majorsilence.Forms.DataGridViewComboBoxColumn HabitatGrassColumn;
-        private Majorsilence.Forms.DataGridViewComboBoxColumn HabitatSurfColumn;
-        private Majorsilence.Forms.DataGridViewComboBoxColumn HabitatFishColumn;
+        private System.Windows.Forms.TableLayoutPanel HabitatBottomPanel;
+        private System.Windows.Forms.FlowLayoutPanel FLP_HabitatActions;
+        private System.Windows.Forms.Button B_HabitatClear;
+        private System.Windows.Forms.Button B_HabitatSetComplete;
+        private System.Windows.Forms.CheckBox CHK_HabitatTutorialViewed;
+        private System.Windows.Forms.CheckBox CHK_HabitatTutorialCompleteCapture;
+        private System.Windows.Forms.Label L_Unknown90;
+        private System.Windows.Forms.NumericUpDown NUD_Unknown90;
+        private System.Windows.Forms.Label L_Unknown92;
+        private System.Windows.Forms.NumericUpDown NUD_Unknown92;
+        private System.Windows.Forms.Label L_LastEncounterType;
+        private System.Windows.Forms.ComboBox CB_LastEncounterType;
+        private System.Windows.Forms.FlowLayoutPanel ButtonPanel;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.DataGridViewTextBoxColumn MedalIndexColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn MedalNameColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn MedalTypeColumn;
+        private System.Windows.Forms.DataGridViewComboBoxColumn MedalStateColumn;
+        private System.Windows.Forms.DataGridViewCheckBoxColumn MedalUnreadColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn MedalDateColumn;
+        private System.Windows.Forms.DataGridViewTextBoxColumn HabitatIndexColumn;
+        private System.Windows.Forms.DataGridViewCheckBoxColumn HabitatCompleteColumn;
+        private System.Windows.Forms.DataGridViewComboBoxColumn HabitatGrassColumn;
+        private System.Windows.Forms.DataGridViewComboBoxColumn HabitatSurfColumn;
+        private System.Windows.Forms.DataGridViewComboBoxColumn HabitatFishColumn;
     }
 }

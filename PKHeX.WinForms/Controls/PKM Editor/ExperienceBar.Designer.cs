@@ -29,17 +29,17 @@ namespace PKHeX.WinForms.Controls
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            PAN_ExpPercent = new Majorsilence.Forms.Panel();
-            TT_Exp = new Majorsilence.Forms.ToolTip(components);
+            PAN_ExpPercent = new System.Windows.Forms.Panel();
+            TT_Exp = new System.Windows.Forms.ToolTip(components);
             SuspendLayout();
             // 
             // PAN_ExpPercent
             // 
             PAN_ExpPercent.BackColor = System.Drawing.Color.DeepSkyBlue;
-            PAN_ExpPercent.Cursor = Majorsilence.Forms.Cursors.SizeWE;
-            PAN_ExpPercent.Dock = Majorsilence.Forms.DockStyle.Left;
+            PAN_ExpPercent.Cursor = System.Windows.Forms.Cursors.SizeWE;
+            PAN_ExpPercent.Dock = System.Windows.Forms.DockStyle.Left;
             PAN_ExpPercent.Location = new System.Drawing.Point(0, 0);
-            PAN_ExpPercent.Margin = new Majorsilence.Forms.Padding(0);
+            PAN_ExpPercent.Margin = new System.Windows.Forms.Padding(0);
             PAN_ExpPercent.Name = "PAN_ExpPercent";
             PAN_ExpPercent.Size = new System.Drawing.Size(40, 12);
             PAN_ExpPercent.TabIndex = 0;
@@ -60,11 +60,11 @@ namespace PKHeX.WinForms.Controls
             // ExperienceBar
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Font;
-            BackColor = Majorsilence.Forms.SystemColors.ControlLight;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.ControlLight;
             Controls.Add(PAN_ExpPercent);
-            Cursor = Majorsilence.Forms.Cursors.SizeWE;
-            Margin = new Majorsilence.Forms.Padding(0);
+            Cursor = System.Windows.Forms.Cursors.SizeWE;
+            Margin = new System.Windows.Forms.Padding(0);
             Name = "ExperienceBar";
             Size = new System.Drawing.Size(100, 12);
             MouseCaptureChanged += HandleMouseCaptureChanged;
@@ -79,7 +79,7 @@ namespace PKHeX.WinForms.Controls
 
         #endregion
 
-        private Majorsilence.Forms.Panel PAN_ExpPercent;
-        private Majorsilence.Forms.ToolTip TT_Exp;
+        private System.Windows.Forms.Panel PAN_ExpPercent;
+        private System.Windows.Forms.ToolTip TT_Exp;
     }
 }

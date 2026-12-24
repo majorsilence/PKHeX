@@ -28,20 +28,20 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Save = new Majorsilence.Forms.Button();
-            B_Cancel = new Majorsilence.Forms.Button();
-            B_None = new Majorsilence.Forms.Button();
-            B_All = new Majorsilence.Forms.Button();
-            PAN_Training = new Majorsilence.Forms.Panel();
-            SPLIT_Training = new Majorsilence.Forms.SplitContainer();
-            TLP_SuperTrain = new Majorsilence.Forms.TableLayoutPanel();
-            CHK_SecretComplete = new Majorsilence.Forms.CheckBox();
-            CHK_SecretUnlocked = new Majorsilence.Forms.CheckBox();
-            CB_Bag = new Majorsilence.Forms.ComboBox();
-            L_Bag = new Majorsilence.Forms.Label();
-            NUD_BagHits = new Majorsilence.Forms.NumericUpDown();
-            L_Hits = new Majorsilence.Forms.Label();
-            TLP_DistSuperTrain = new Majorsilence.Forms.TableLayoutPanel();
+            B_Save = new System.Windows.Forms.Button();
+            B_Cancel = new System.Windows.Forms.Button();
+            B_None = new System.Windows.Forms.Button();
+            B_All = new System.Windows.Forms.Button();
+            PAN_Training = new System.Windows.Forms.Panel();
+            SPLIT_Training = new System.Windows.Forms.SplitContainer();
+            TLP_SuperTrain = new System.Windows.Forms.TableLayoutPanel();
+            CHK_SecretComplete = new System.Windows.Forms.CheckBox();
+            CHK_SecretUnlocked = new System.Windows.Forms.CheckBox();
+            CB_Bag = new System.Windows.Forms.ComboBox();
+            L_Bag = new System.Windows.Forms.Label();
+            NUD_BagHits = new System.Windows.Forms.NumericUpDown();
+            L_Hits = new System.Windows.Forms.Label();
+            TLP_DistSuperTrain = new System.Windows.Forms.TableLayoutPanel();
             PAN_Training.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)SPLIT_Training).BeginInit();
             SPLIT_Training.Panel1.SuspendLayout();
@@ -52,9 +52,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(371, 287);
-            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(105, 27);
             B_Save.TabIndex = 1;
@@ -64,9 +64,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(259, 287);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(105, 27);
             B_Cancel.TabIndex = 2;
@@ -76,9 +76,9 @@ namespace PKHeX.WinForms
             // 
             // B_None
             // 
-            B_None.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            B_None.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             B_None.Location = new System.Drawing.Point(126, 287);
-            B_None.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_None.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_None.Name = "B_None";
             B_None.Size = new System.Drawing.Size(105, 27);
             B_None.TabIndex = 5;
@@ -88,9 +88,9 @@ namespace PKHeX.WinForms
             // 
             // B_All
             // 
-            B_All.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            B_All.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             B_All.Location = new System.Drawing.Point(14, 287);
-            B_All.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_All.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_All.Name = "B_All";
             B_All.Size = new System.Drawing.Size(105, 27);
             B_All.TabIndex = 4;
@@ -100,29 +100,29 @@ namespace PKHeX.WinForms
             // 
             // PAN_Training
             // 
-            PAN_Training.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            PAN_Training.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             PAN_Training.Controls.Add(SPLIT_Training);
             PAN_Training.Location = new System.Drawing.Point(14, 14);
-            PAN_Training.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            PAN_Training.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             PAN_Training.Name = "PAN_Training";
             PAN_Training.Size = new System.Drawing.Size(462, 267);
             PAN_Training.TabIndex = 6;
             // 
             // SPLIT_Training
             // 
-            SPLIT_Training.BackColor = Majorsilence.Forms.SystemColors.Window;
-            SPLIT_Training.BorderStyle = Majorsilence.Forms.BorderStyle.FixedSingle;
-            SPLIT_Training.Dock = Majorsilence.Forms.DockStyle.Fill;
-            SPLIT_Training.FixedPanel = Majorsilence.Forms.FixedPanel.Panel1;
+            SPLIT_Training.BackColor = System.Drawing.SystemColors.Window;
+            SPLIT_Training.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            SPLIT_Training.Dock = System.Windows.Forms.DockStyle.Fill;
+            SPLIT_Training.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
             SPLIT_Training.IsSplitterFixed = true;
             SPLIT_Training.Location = new System.Drawing.Point(0, 0);
-            SPLIT_Training.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            SPLIT_Training.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             SPLIT_Training.Name = "SPLIT_Training";
             // 
             // SPLIT_Training.Panel1
             // 
             SPLIT_Training.Panel1.Controls.Add(TLP_SuperTrain);
-            SPLIT_Training.Panel1.RightToLeft = Majorsilence.Forms.RightToLeft.No;
+            SPLIT_Training.Panel1.RightToLeft = System.Windows.Forms.RightToLeft.No;
             SPLIT_Training.Panel1MinSize = 1;
             // 
             // SPLIT_Training.Panel2
@@ -134,7 +134,7 @@ namespace PKHeX.WinForms
             SPLIT_Training.Panel2.Controls.Add(NUD_BagHits);
             SPLIT_Training.Panel2.Controls.Add(L_Hits);
             SPLIT_Training.Panel2.Controls.Add(TLP_DistSuperTrain);
-            SPLIT_Training.Panel2.RightToLeft = Majorsilence.Forms.RightToLeft.No;
+            SPLIT_Training.Panel2.RightToLeft = System.Windows.Forms.RightToLeft.No;
             SPLIT_Training.Panel2MinSize = 1;
             SPLIT_Training.Size = new System.Drawing.Size(462, 267);
             SPLIT_Training.SplitterDistance = 175;
@@ -145,15 +145,15 @@ namespace PKHeX.WinForms
             // 
             TLP_SuperTrain.AutoScroll = true;
             TLP_SuperTrain.ColumnCount = 2;
-            TLP_SuperTrain.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            TLP_SuperTrain.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            TLP_SuperTrain.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Absolute, 23F));
-            TLP_SuperTrain.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TLP_SuperTrain.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_SuperTrain.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_SuperTrain.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 23F));
+            TLP_SuperTrain.Dock = System.Windows.Forms.DockStyle.Fill;
             TLP_SuperTrain.Location = new System.Drawing.Point(0, 0);
-            TLP_SuperTrain.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TLP_SuperTrain.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TLP_SuperTrain.Name = "TLP_SuperTrain";
             TLP_SuperTrain.RowCount = 1;
-            TLP_SuperTrain.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            TLP_SuperTrain.RowStyles.Add(new System.Windows.Forms.RowStyle());
             TLP_SuperTrain.Size = new System.Drawing.Size(173, 265);
             TLP_SuperTrain.TabIndex = 4;
             // 
@@ -161,7 +161,7 @@ namespace PKHeX.WinForms
             // 
             CHK_SecretComplete.AutoSize = true;
             CHK_SecretComplete.Location = new System.Drawing.Point(4, 20);
-            CHK_SecretComplete.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CHK_SecretComplete.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CHK_SecretComplete.Name = "CHK_SecretComplete";
             CHK_SecretComplete.Size = new System.Drawing.Size(158, 19);
             CHK_SecretComplete.TabIndex = 37;
@@ -172,7 +172,7 @@ namespace PKHeX.WinForms
             // 
             CHK_SecretUnlocked.AutoSize = true;
             CHK_SecretUnlocked.Location = new System.Drawing.Point(4, 2);
-            CHK_SecretUnlocked.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CHK_SecretUnlocked.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CHK_SecretUnlocked.Name = "CHK_SecretUnlocked";
             CHK_SecretUnlocked.Size = new System.Drawing.Size(156, 19);
             CHK_SecretUnlocked.TabIndex = 36;
@@ -182,69 +182,69 @@ namespace PKHeX.WinForms
             // 
             // CB_Bag
             // 
-            CB_Bag.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
-            CB_Bag.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_Bag.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            CB_Bag.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_Bag.FormattingEnabled = true;
             CB_Bag.Location = new System.Drawing.Point(83, 62);
-            CB_Bag.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Bag.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Bag.Name = "CB_Bag";
             CB_Bag.Size = new System.Drawing.Size(160, 23);
             CB_Bag.TabIndex = 35;
             // 
             // L_Bag
             // 
-            L_Bag.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            L_Bag.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             L_Bag.Location = new System.Drawing.Point(65, 44);
-            L_Bag.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Bag.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Bag.Name = "L_Bag";
             L_Bag.Size = new System.Drawing.Size(117, 15);
             L_Bag.TabIndex = 34;
             L_Bag.Text = "Last Used Bag:";
-            L_Bag.TextAlign = Majorsilence.Forms.ContentAlignment.TopRight;
+            L_Bag.TextAlign = System.Drawing.ContentAlignment.TopRight;
             // 
             // NUD_BagHits
             // 
-            NUD_BagHits.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            NUD_BagHits.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             NUD_BagHits.Location = new System.Drawing.Point(185, 91);
-            NUD_BagHits.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            NUD_BagHits.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             NUD_BagHits.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
             NUD_BagHits.Name = "NUD_BagHits";
             NUD_BagHits.Size = new System.Drawing.Size(58, 23);
             NUD_BagHits.TabIndex = 33;
-            NUD_BagHits.TextAlign = Majorsilence.Forms.HorizontalAlignment.Right;
+            NUD_BagHits.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             NUD_BagHits.Value = new decimal(new int[] { 255, 0, 0, 0 });
             // 
             // L_Hits
             // 
-            L_Hits.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            L_Hits.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             L_Hits.Location = new System.Drawing.Point(65, 93);
-            L_Hits.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Hits.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Hits.Name = "L_Hits";
             L_Hits.Size = new System.Drawing.Size(117, 15);
             L_Hits.TabIndex = 32;
             L_Hits.Text = "Hits Remaining:";
-            L_Hits.TextAlign = Majorsilence.Forms.ContentAlignment.TopRight;
+            L_Hits.TextAlign = System.Drawing.ContentAlignment.TopRight;
             // 
             // TLP_DistSuperTrain
             // 
             TLP_DistSuperTrain.AutoScroll = true;
             TLP_DistSuperTrain.AutoSize = true;
             TLP_DistSuperTrain.ColumnCount = 1;
-            TLP_DistSuperTrain.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            TLP_DistSuperTrain.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            TLP_DistSuperTrain.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Absolute, 23F));
-            TLP_DistSuperTrain.Dock = Majorsilence.Forms.DockStyle.Bottom;
+            TLP_DistSuperTrain.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_DistSuperTrain.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_DistSuperTrain.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 23F));
+            TLP_DistSuperTrain.Dock = System.Windows.Forms.DockStyle.Bottom;
             TLP_DistSuperTrain.Location = new System.Drawing.Point(0, 265);
-            TLP_DistSuperTrain.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TLP_DistSuperTrain.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TLP_DistSuperTrain.Name = "TLP_DistSuperTrain";
             TLP_DistSuperTrain.RowCount = 1;
-            TLP_DistSuperTrain.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            TLP_DistSuperTrain.RowStyles.Add(new System.Windows.Forms.RowStyle());
             TLP_DistSuperTrain.Size = new System.Drawing.Size(280, 0);
             TLP_DistSuperTrain.TabIndex = 3;
             // 
             // SuperTrainingEditor
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(495, 324);
             Controls.Add(PAN_Training);
             Controls.Add(B_None);
@@ -252,11 +252,11 @@ namespace PKHeX.WinForms
             Controls.Add(B_Cancel);
             Controls.Add(B_Save);
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimumSize = new System.Drawing.Size(511, 363);
             Name = "SuperTrainingEditor";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Ribbon Editor";
             PAN_Training.ResumeLayout(false);
             SPLIT_Training.Panel1.ResumeLayout(false);
@@ -269,19 +269,19 @@ namespace PKHeX.WinForms
         }
 
         #endregion
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.Button B_None;
-        private Majorsilence.Forms.Button B_All;
-        private Majorsilence.Forms.Panel PAN_Training;
-        private Majorsilence.Forms.TableLayoutPanel TLP_DistSuperTrain;
-        private Majorsilence.Forms.Label L_Hits;
-        private Majorsilence.Forms.NumericUpDown NUD_BagHits;
-        private Majorsilence.Forms.Label L_Bag;
-        private Majorsilence.Forms.ComboBox CB_Bag;
-        private Majorsilence.Forms.CheckBox CHK_SecretUnlocked;
-        private Majorsilence.Forms.TableLayoutPanel TLP_SuperTrain;
-        private Majorsilence.Forms.SplitContainer SPLIT_Training;
-        private Majorsilence.Forms.CheckBox CHK_SecretComplete;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.Button B_None;
+        private System.Windows.Forms.Button B_All;
+        private System.Windows.Forms.Panel PAN_Training;
+        private System.Windows.Forms.TableLayoutPanel TLP_DistSuperTrain;
+        private System.Windows.Forms.Label L_Hits;
+        private System.Windows.Forms.NumericUpDown NUD_BagHits;
+        private System.Windows.Forms.Label L_Bag;
+        private System.Windows.Forms.ComboBox CB_Bag;
+        private System.Windows.Forms.CheckBox CHK_SecretUnlocked;
+        private System.Windows.Forms.TableLayoutPanel TLP_SuperTrain;
+        private System.Windows.Forms.SplitContainer SPLIT_Training;
+        private System.Windows.Forms.CheckBox CHK_SecretComplete;
     }
 }

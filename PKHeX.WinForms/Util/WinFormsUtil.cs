@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
 using System.Globalization;
 using System.IO;
 using System.Linq;
@@ -10,7 +9,7 @@ using System.Media;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 
 using static PKHeX.Core.MessageStrings;
@@ -21,23 +20,16 @@ public static class WinFormsUtil
 {
     internal static bool Quiet { get; set; }
 
-    private static void Sound(Func<SystemSound> sound)
+    private static void Sound(SystemSound sound)
     {
-        // System.Media is Windows-only: touching SystemSounds at all -- even the property getter, before
-        // Play() is ever reached -- throws PlatformNotSupportedException elsewhere. Hence the Func: the
-        // access itself has to sit behind the guard, not just the call. UI beeps are cosmetic, so they
-        // are simply absent off Windows.
-        if (Quiet || !OperatingSystem.IsWindows())
-            return;
-
-        try { sound().Play(); }
-        catch (PlatformNotSupportedException) { }
+        if (!Quiet)
+            sound.Play();
     }
 
-    internal static void Asterisk() => Sound(static () => SystemSounds.Asterisk);
-    internal static void Hand() => Sound(static () => SystemSounds.Hand);
-    internal static void Exclamation() => Sound(static () => SystemSounds.Exclamation);
-    internal static void Question() => Sound(static () => SystemSounds.Question);
+    internal static void Asterisk() => Sound(SystemSounds.Asterisk);
+    internal static void Hand() => Sound(SystemSounds.Hand);
+    internal static void Exclamation() => Sound(SystemSounds.Exclamation);
+    internal static void Question() => Sound(SystemSounds.Question);
 
     internal static void TranslateInterface(Control form, string lang) => form.TranslateInterface(lang);
     internal static void TranslateInterface(Form form, string lang) => form.TranslateInterface(lang);

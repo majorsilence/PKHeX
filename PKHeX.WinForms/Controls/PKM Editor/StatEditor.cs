@@ -1,7 +1,6 @@
 using System;
 using System.Drawing;
-using SystemColors = Majorsilence.Forms.SystemColors;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 using PKHeX.Drawing;
 using PKHeX.Drawing.Misc;

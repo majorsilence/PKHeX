@@ -28,18 +28,18 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            TLP_Main = new Majorsilence.Forms.TableLayoutPanel();
-            TC_SearchSettings = new Majorsilence.Forms.TabControl();
-            Tab_General = new Majorsilence.Forms.TabPage();
+            TLP_Main = new System.Windows.Forms.TableLayoutPanel();
+            TC_SearchSettings = new System.Windows.Forms.TabControl();
+            Tab_General = new System.Windows.Forms.TabPage();
             UC_EntitySearch = new PKHeX.WinForms.Controls.EntitySearchControl();
-            Tab_Advanced = new Majorsilence.Forms.TabPage();
-            B_Add = new Majorsilence.Forms.Button();
-            RTB_Instructions = new Majorsilence.Forms.RichTextBox();
-            TLP_SearchNavigate = new Majorsilence.Forms.TableLayoutPanel();
-            B_Next = new Majorsilence.Forms.Button();
-            B_Previous = new Majorsilence.Forms.Button();
-            B_Search = new Majorsilence.Forms.Button();
-            B_Reset = new Majorsilence.Forms.Button();
+            Tab_Advanced = new System.Windows.Forms.TabPage();
+            B_Add = new System.Windows.Forms.Button();
+            RTB_Instructions = new System.Windows.Forms.RichTextBox();
+            TLP_SearchNavigate = new System.Windows.Forms.TableLayoutPanel();
+            B_Next = new System.Windows.Forms.Button();
+            B_Previous = new System.Windows.Forms.Button();
+            B_Search = new System.Windows.Forms.Button();
+            B_Reset = new System.Windows.Forms.Button();
             TLP_Main.SuspendLayout();
             TC_SearchSettings.SuspendLayout();
             Tab_General.SuspendLayout();
@@ -50,16 +50,16 @@ namespace PKHeX.WinForms
             // TLP_Main
             // 
             TLP_Main.ColumnCount = 1;
-            TLP_Main.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 100F));
+            TLP_Main.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
             TLP_Main.Controls.Add(TC_SearchSettings, 0, 0);
             TLP_Main.Controls.Add(TLP_SearchNavigate, 0, 1);
-            TLP_Main.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TLP_Main.Dock = System.Windows.Forms.DockStyle.Fill;
             TLP_Main.Location = new System.Drawing.Point(0, 0);
-            TLP_Main.Margin = new Majorsilence.Forms.Padding(0);
+            TLP_Main.Margin = new System.Windows.Forms.Padding(0);
             TLP_Main.Name = "TLP_Main";
             TLP_Main.RowCount = 2;
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle(Majorsilence.Forms.SizeType.Percent, 100F));
-            TLP_Main.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            TLP_Main.RowStyles.Add(new System.Windows.Forms.RowStyle());
             TLP_Main.Size = new System.Drawing.Size(322, 510);
             TLP_Main.TabIndex = 0;
             // 
@@ -67,10 +67,10 @@ namespace PKHeX.WinForms
             // 
             TC_SearchSettings.Controls.Add(Tab_General);
             TC_SearchSettings.Controls.Add(Tab_Advanced);
-            TC_SearchSettings.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TC_SearchSettings.Dock = System.Windows.Forms.DockStyle.Fill;
             TC_SearchSettings.ItemSize = new System.Drawing.Size(57, 32);
             TC_SearchSettings.Location = new System.Drawing.Point(0, 0);
-            TC_SearchSettings.Margin = new Majorsilence.Forms.Padding(0);
+            TC_SearchSettings.Margin = new System.Windows.Forms.Padding(0);
             TC_SearchSettings.Name = "TC_SearchSettings";
             TC_SearchSettings.Padding = new System.Drawing.Point(0, 0);
             TC_SearchSettings.SelectedIndex = 0;
@@ -81,7 +81,7 @@ namespace PKHeX.WinForms
             // 
             Tab_General.Controls.Add(UC_EntitySearch);
             Tab_General.Location = new System.Drawing.Point(4, 36);
-            Tab_General.Margin = new Majorsilence.Forms.Padding(0);
+            Tab_General.Margin = new System.Windows.Forms.Padding(0);
             Tab_General.Name = "Tab_General";
             Tab_General.Size = new System.Drawing.Size(314, 442);
             Tab_General.TabIndex = 0;
@@ -91,10 +91,10 @@ namespace PKHeX.WinForms
             // UC_EntitySearch
             // 
             UC_EntitySearch.AutoSize = true;
-            UC_EntitySearch.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
-            UC_EntitySearch.Dock = Majorsilence.Forms.DockStyle.Fill;
+            UC_EntitySearch.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            UC_EntitySearch.Dock = System.Windows.Forms.DockStyle.Fill;
             UC_EntitySearch.Location = new System.Drawing.Point(0, 0);
-            UC_EntitySearch.Margin = new Majorsilence.Forms.Padding(0);
+            UC_EntitySearch.Margin = new System.Windows.Forms.Padding(0);
             UC_EntitySearch.Name = "UC_EntitySearch";
             UC_EntitySearch.Size = new System.Drawing.Size(314, 442);
             UC_EntitySearch.TabIndex = 0;
@@ -104,7 +104,7 @@ namespace PKHeX.WinForms
             Tab_Advanced.Controls.Add(B_Add);
             Tab_Advanced.Controls.Add(RTB_Instructions);
             Tab_Advanced.Location = new System.Drawing.Point(4, 36);
-            Tab_Advanced.Margin = new Majorsilence.Forms.Padding(0);
+            Tab_Advanced.Margin = new System.Windows.Forms.Padding(0);
             Tab_Advanced.Name = "Tab_Advanced";
             Tab_Advanced.Size = new System.Drawing.Size(314, 442);
             Tab_Advanced.TabIndex = 1;
@@ -113,9 +113,9 @@ namespace PKHeX.WinForms
             // 
             // B_Add
             // 
-            B_Add.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            B_Add.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             B_Add.Location = new System.Drawing.Point(250, 0);
-            B_Add.Margin = new Majorsilence.Forms.Padding(0);
+            B_Add.Margin = new System.Windows.Forms.Padding(0);
             B_Add.Name = "B_Add";
             B_Add.Size = new System.Drawing.Size(66, 27);
             B_Add.TabIndex = 1;
@@ -125,9 +125,9 @@ namespace PKHeX.WinForms
             // 
             // RTB_Instructions
             // 
-            RTB_Instructions.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            RTB_Instructions.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             RTB_Instructions.Location = new System.Drawing.Point(0, 55);
-            RTB_Instructions.Margin = new Majorsilence.Forms.Padding(0);
+            RTB_Instructions.Margin = new System.Windows.Forms.Padding(0);
             RTB_Instructions.Name = "RTB_Instructions";
             RTB_Instructions.Size = new System.Drawing.Size(314, 387);
             RTB_Instructions.TabIndex = 0;
@@ -136,26 +136,26 @@ namespace PKHeX.WinForms
             // TLP_SearchNavigate
             // 
             TLP_SearchNavigate.ColumnCount = 3;
-            TLP_SearchNavigate.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
-            TLP_SearchNavigate.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle(Majorsilence.Forms.SizeType.Percent, 100F));
-            TLP_SearchNavigate.ColumnStyles.Add(new Majorsilence.Forms.ColumnStyle());
+            TLP_SearchNavigate.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
+            TLP_SearchNavigate.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            TLP_SearchNavigate.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle());
             TLP_SearchNavigate.Controls.Add(B_Next, 2, 0);
             TLP_SearchNavigate.Controls.Add(B_Previous, 0, 0);
             TLP_SearchNavigate.Controls.Add(B_Search, 1, 0);
-            TLP_SearchNavigate.Dock = Majorsilence.Forms.DockStyle.Fill;
+            TLP_SearchNavigate.Dock = System.Windows.Forms.DockStyle.Fill;
             TLP_SearchNavigate.Location = new System.Drawing.Point(0, 482);
-            TLP_SearchNavigate.Margin = new Majorsilence.Forms.Padding(0);
+            TLP_SearchNavigate.Margin = new System.Windows.Forms.Padding(0);
             TLP_SearchNavigate.Name = "TLP_SearchNavigate";
             TLP_SearchNavigate.RowCount = 1;
-            TLP_SearchNavigate.RowStyles.Add(new Majorsilence.Forms.RowStyle());
+            TLP_SearchNavigate.RowStyles.Add(new System.Windows.Forms.RowStyle());
             TLP_SearchNavigate.Size = new System.Drawing.Size(322, 28);
             TLP_SearchNavigate.TabIndex = 3;
             // 
             // B_Next
             // 
-            B_Next.Dock = Majorsilence.Forms.DockStyle.Fill;
+            B_Next.Dock = System.Windows.Forms.DockStyle.Fill;
             B_Next.Location = new System.Drawing.Point(234, 0);
-            B_Next.Margin = new Majorsilence.Forms.Padding(0);
+            B_Next.Margin = new System.Windows.Forms.Padding(0);
             B_Next.Name = "B_Next";
             B_Next.Size = new System.Drawing.Size(88, 30);
             B_Next.TabIndex = 6;
@@ -166,9 +166,9 @@ namespace PKHeX.WinForms
             // 
             // B_Previous
             // 
-            B_Previous.Dock = Majorsilence.Forms.DockStyle.Fill;
+            B_Previous.Dock = System.Windows.Forms.DockStyle.Fill;
             B_Previous.Location = new System.Drawing.Point(0, 0);
-            B_Previous.Margin = new Majorsilence.Forms.Padding(0);
+            B_Previous.Margin = new System.Windows.Forms.Padding(0);
             B_Previous.Name = "B_Previous";
             B_Previous.Size = new System.Drawing.Size(88, 30);
             B_Previous.TabIndex = 5;
@@ -180,10 +180,10 @@ namespace PKHeX.WinForms
             // B_Search
             // 
             B_Search.AutoSize = true;
-            B_Search.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
-            B_Search.Dock = Majorsilence.Forms.DockStyle.Fill;
+            B_Search.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            B_Search.Dock = System.Windows.Forms.DockStyle.Fill;
             B_Search.Location = new System.Drawing.Point(88, 0);
-            B_Search.Margin = new Majorsilence.Forms.Padding(0);
+            B_Search.Margin = new System.Windows.Forms.Padding(0);
             B_Search.Name = "B_Search";
             B_Search.Size = new System.Drawing.Size(146, 30);
             B_Search.TabIndex = 4;
@@ -193,11 +193,11 @@ namespace PKHeX.WinForms
             // 
             // B_Reset
             // 
-            B_Reset.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            B_Reset.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             B_Reset.AutoSize = true;
-            B_Reset.AutoSizeMode = Majorsilence.Forms.AutoSizeMode.GrowAndShrink;
+            B_Reset.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
             B_Reset.Location = new System.Drawing.Point(233, 0);
-            B_Reset.Margin = new Majorsilence.Forms.Padding(0);
+            B_Reset.Margin = new System.Windows.Forms.Padding(0);
             B_Reset.Name = "B_Reset";
             B_Reset.Size = new System.Drawing.Size(88, 27);
             B_Reset.TabIndex = 0;
@@ -207,16 +207,16 @@ namespace PKHeX.WinForms
             // 
             // EntitySearchSetup
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(322, 510);
             Controls.Add(B_Reset);
             Controls.Add(TLP_Main);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedToolWindow;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             KeyPreview = true;
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "EntitySearchSetup";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Search";
             KeyDown += OnKeyDown;
             TLP_Main.ResumeLayout(false);
@@ -232,17 +232,17 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.TableLayoutPanel TLP_Main;
-        private Majorsilence.Forms.Button B_Reset;
-        private Majorsilence.Forms.TabControl TC_SearchSettings;
-        private Majorsilence.Forms.TabPage Tab_General;
+        private System.Windows.Forms.TableLayoutPanel TLP_Main;
+        private System.Windows.Forms.Button B_Reset;
+        private System.Windows.Forms.TabControl TC_SearchSettings;
+        private System.Windows.Forms.TabPage Tab_General;
         private Controls.EntitySearchControl UC_EntitySearch;
-        private Majorsilence.Forms.TabPage Tab_Advanced;
-        private Majorsilence.Forms.Button B_Add;
-        private Majorsilence.Forms.RichTextBox RTB_Instructions;
-        private Majorsilence.Forms.TableLayoutPanel TLP_SearchNavigate;
-        private Majorsilence.Forms.Button B_Next;
-        private Majorsilence.Forms.Button B_Previous;
-        private Majorsilence.Forms.Button B_Search;
+        private System.Windows.Forms.TabPage Tab_Advanced;
+        private System.Windows.Forms.Button B_Add;
+        private System.Windows.Forms.RichTextBox RTB_Instructions;
+        private System.Windows.Forms.TableLayoutPanel TLP_SearchNavigate;
+        private System.Windows.Forms.Button B_Next;
+        private System.Windows.Forms.Button B_Previous;
+        private System.Windows.Forms.Button B_Search;
     }
 }

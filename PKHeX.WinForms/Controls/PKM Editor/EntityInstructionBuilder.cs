@@ -1,6 +1,7 @@
 using System;
+using System.Drawing;
 using System.Reflection;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 using static PKHeX.Core.MessageStrings;
 

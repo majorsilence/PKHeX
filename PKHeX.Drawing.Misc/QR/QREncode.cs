@@ -1,7 +1,6 @@
-using Majorsilence.Forms.Drawing;
+using System.Drawing;
 using PKHeX.Core;
 using QRCoder;
-using SystemColors = Majorsilence.Forms.SystemColors;
 
 namespace PKHeX.Drawing.Misc;
 

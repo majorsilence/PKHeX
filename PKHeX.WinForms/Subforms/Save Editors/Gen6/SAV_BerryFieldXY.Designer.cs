@@ -1,4 +1,4 @@
-namespace PKHeX.WinForms
+﻿namespace PKHeX.WinForms
 {
     partial class SAV_BerryFieldXY
     {
@@ -28,37 +28,37 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            listBox1 = new Majorsilence.Forms.ListBox();
-            L_Unfinished = new Majorsilence.Forms.Label();
-            L_Field = new Majorsilence.Forms.Label();
-            B_Cancel = new Majorsilence.Forms.Button();
-            B_Save = new Majorsilence.Forms.Button();
-            TB_Berry = new Majorsilence.Forms.TextBox();
-            L_Berry = new Majorsilence.Forms.Label();
-            L_u1 = new Majorsilence.Forms.Label();
-            L_u2 = new Majorsilence.Forms.Label();
-            L_u3 = new Majorsilence.Forms.Label();
-            TB_u1 = new Majorsilence.Forms.TextBox();
-            TB_u2 = new Majorsilence.Forms.TextBox();
-            TB_u3 = new Majorsilence.Forms.TextBox();
-            TB_u7 = new Majorsilence.Forms.TextBox();
-            TB_u6 = new Majorsilence.Forms.TextBox();
-            TB_u5 = new Majorsilence.Forms.TextBox();
-            L_u7 = new Majorsilence.Forms.Label();
-            L_u6 = new Majorsilence.Forms.Label();
-            L_u5 = new Majorsilence.Forms.Label();
-            L_u4 = new Majorsilence.Forms.Label();
-            TB_u4 = new Majorsilence.Forms.TextBox();
+            listBox1 = new System.Windows.Forms.ListBox();
+            L_Unfinished = new System.Windows.Forms.Label();
+            L_Field = new System.Windows.Forms.Label();
+            B_Cancel = new System.Windows.Forms.Button();
+            B_Save = new System.Windows.Forms.Button();
+            TB_Berry = new System.Windows.Forms.TextBox();
+            L_Berry = new System.Windows.Forms.Label();
+            L_u1 = new System.Windows.Forms.Label();
+            L_u2 = new System.Windows.Forms.Label();
+            L_u3 = new System.Windows.Forms.Label();
+            TB_u1 = new System.Windows.Forms.TextBox();
+            TB_u2 = new System.Windows.Forms.TextBox();
+            TB_u3 = new System.Windows.Forms.TextBox();
+            TB_u7 = new System.Windows.Forms.TextBox();
+            TB_u6 = new System.Windows.Forms.TextBox();
+            TB_u5 = new System.Windows.Forms.TextBox();
+            L_u7 = new System.Windows.Forms.Label();
+            L_u6 = new System.Windows.Forms.Label();
+            L_u5 = new System.Windows.Forms.Label();
+            L_u4 = new System.Windows.Forms.Label();
+            TB_u4 = new System.Windows.Forms.TextBox();
             SuspendLayout();
             // 
             // listBox1
             // 
-            listBox1.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            listBox1.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             listBox1.FormattingEnabled = true;
             listBox1.ItemHeight = 15;
             listBox1.Items.AddRange(new object[] { "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36" });
             listBox1.Location = new System.Drawing.Point(14, 29);
-            listBox1.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            listBox1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             listBox1.Name = "listBox1";
             listBox1.Size = new System.Drawing.Size(44, 304);
             listBox1.TabIndex = 0;
@@ -66,10 +66,10 @@ namespace PKHeX.WinForms
             // 
             // L_Unfinished
             // 
-            L_Unfinished.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            L_Unfinished.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             L_Unfinished.AutoSize = true;
             L_Unfinished.Location = new System.Drawing.Point(78, 298);
-            L_Unfinished.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Unfinished.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Unfinished.Name = "L_Unfinished";
             L_Unfinished.Size = new System.Drawing.Size(189, 15);
             L_Unfinished.TabIndex = 1;
@@ -79,7 +79,7 @@ namespace PKHeX.WinForms
             // 
             L_Field.AutoSize = true;
             L_Field.Location = new System.Drawing.Point(14, 10);
-            L_Field.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Field.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Field.Name = "L_Field";
             L_Field.Size = new System.Drawing.Size(32, 15);
             L_Field.TabIndex = 2;
@@ -87,9 +87,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             B_Cancel.Location = new System.Drawing.Point(94, 316);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 3;
@@ -99,10 +99,10 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             B_Save.Enabled = false;
             B_Save.Location = new System.Drawing.Point(196, 316);
-            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 4;
@@ -112,7 +112,7 @@ namespace PKHeX.WinForms
             // TB_Berry
             // 
             TB_Berry.Location = new System.Drawing.Point(114, 14);
-            TB_Berry.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_Berry.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_Berry.Name = "TB_Berry";
             TB_Berry.ReadOnly = true;
             TB_Berry.Size = new System.Drawing.Size(116, 23);
@@ -122,7 +122,7 @@ namespace PKHeX.WinForms
             // 
             L_Berry.AutoSize = true;
             L_Berry.Location = new System.Drawing.Point(68, 17);
-            L_Berry.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Berry.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Berry.Name = "L_Berry";
             L_Berry.Size = new System.Drawing.Size(37, 15);
             L_Berry.TabIndex = 6;
@@ -132,7 +132,7 @@ namespace PKHeX.WinForms
             // 
             L_u1.AutoSize = true;
             L_u1.Location = new System.Drawing.Point(68, 47);
-            L_u1.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_u1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_u1.Name = "L_u1";
             L_u1.Size = new System.Drawing.Size(13, 15);
             L_u1.TabIndex = 7;
@@ -142,7 +142,7 @@ namespace PKHeX.WinForms
             // 
             L_u2.AutoSize = true;
             L_u2.Location = new System.Drawing.Point(68, 77);
-            L_u2.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_u2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_u2.Name = "L_u2";
             L_u2.Size = new System.Drawing.Size(13, 15);
             L_u2.TabIndex = 8;
@@ -152,7 +152,7 @@ namespace PKHeX.WinForms
             // 
             L_u3.AutoSize = true;
             L_u3.Location = new System.Drawing.Point(68, 107);
-            L_u3.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_u3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_u3.Name = "L_u3";
             L_u3.Size = new System.Drawing.Size(13, 15);
             L_u3.TabIndex = 9;
@@ -161,7 +161,7 @@ namespace PKHeX.WinForms
             // TB_u1
             // 
             TB_u1.Location = new System.Drawing.Point(115, 44);
-            TB_u1.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_u1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_u1.Name = "TB_u1";
             TB_u1.ReadOnly = true;
             TB_u1.Size = new System.Drawing.Size(116, 23);
@@ -170,7 +170,7 @@ namespace PKHeX.WinForms
             // TB_u2
             // 
             TB_u2.Location = new System.Drawing.Point(114, 74);
-            TB_u2.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_u2.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_u2.Name = "TB_u2";
             TB_u2.ReadOnly = true;
             TB_u2.Size = new System.Drawing.Size(116, 23);
@@ -179,7 +179,7 @@ namespace PKHeX.WinForms
             // TB_u3
             // 
             TB_u3.Location = new System.Drawing.Point(114, 104);
-            TB_u3.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_u3.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_u3.Name = "TB_u3";
             TB_u3.ReadOnly = true;
             TB_u3.Size = new System.Drawing.Size(116, 23);
@@ -188,7 +188,7 @@ namespace PKHeX.WinForms
             // TB_u7
             // 
             TB_u7.Location = new System.Drawing.Point(114, 224);
-            TB_u7.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_u7.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_u7.Name = "TB_u7";
             TB_u7.ReadOnly = true;
             TB_u7.Size = new System.Drawing.Size(116, 23);
@@ -197,7 +197,7 @@ namespace PKHeX.WinForms
             // TB_u6
             // 
             TB_u6.Location = new System.Drawing.Point(114, 194);
-            TB_u6.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_u6.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_u6.Name = "TB_u6";
             TB_u6.ReadOnly = true;
             TB_u6.Size = new System.Drawing.Size(116, 23);
@@ -206,7 +206,7 @@ namespace PKHeX.WinForms
             // TB_u5
             // 
             TB_u5.Location = new System.Drawing.Point(115, 164);
-            TB_u5.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_u5.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_u5.Name = "TB_u5";
             TB_u5.ReadOnly = true;
             TB_u5.Size = new System.Drawing.Size(116, 23);
@@ -216,7 +216,7 @@ namespace PKHeX.WinForms
             // 
             L_u7.AutoSize = true;
             L_u7.Location = new System.Drawing.Point(68, 227);
-            L_u7.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_u7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_u7.Name = "L_u7";
             L_u7.Size = new System.Drawing.Size(13, 15);
             L_u7.TabIndex = 19;
@@ -226,7 +226,7 @@ namespace PKHeX.WinForms
             // 
             L_u6.AutoSize = true;
             L_u6.Location = new System.Drawing.Point(68, 197);
-            L_u6.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_u6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_u6.Name = "L_u6";
             L_u6.Size = new System.Drawing.Size(13, 15);
             L_u6.TabIndex = 18;
@@ -236,7 +236,7 @@ namespace PKHeX.WinForms
             // 
             L_u5.AutoSize = true;
             L_u5.Location = new System.Drawing.Point(68, 167);
-            L_u5.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_u5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_u5.Name = "L_u5";
             L_u5.Size = new System.Drawing.Size(13, 15);
             L_u5.TabIndex = 17;
@@ -246,7 +246,7 @@ namespace PKHeX.WinForms
             // 
             L_u4.AutoSize = true;
             L_u4.Location = new System.Drawing.Point(68, 137);
-            L_u4.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_u4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_u4.Name = "L_u4";
             L_u4.Size = new System.Drawing.Size(13, 15);
             L_u4.TabIndex = 16;
@@ -255,7 +255,7 @@ namespace PKHeX.WinForms
             // TB_u4
             // 
             TB_u4.Location = new System.Drawing.Point(114, 134);
-            TB_u4.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_u4.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_u4.Name = "TB_u4";
             TB_u4.ReadOnly = true;
             TB_u4.Size = new System.Drawing.Size(116, 23);
@@ -263,7 +263,7 @@ namespace PKHeX.WinForms
             // 
             // SAV_BerryFieldXY
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(299, 352);
             Controls.Add(TB_u7);
             Controls.Add(TB_u6);
@@ -286,13 +286,13 @@ namespace PKHeX.WinForms
             Controls.Add(L_Field);
             Controls.Add(L_Unfinished);
             Controls.Add(listBox1);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_BerryFieldXY";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Berry Field Editor";
             ResumeLayout(false);
             PerformLayout();
@@ -300,26 +300,26 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.ListBox listBox1;
-        private Majorsilence.Forms.Label L_Unfinished;
-        private Majorsilence.Forms.Label L_Field;
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.TextBox TB_Berry;
-        private Majorsilence.Forms.Label L_Berry;
-        private Majorsilence.Forms.Label L_u1;
-        private Majorsilence.Forms.Label L_u2;
-        private Majorsilence.Forms.Label L_u3;
-        private Majorsilence.Forms.TextBox TB_u1;
-        private Majorsilence.Forms.TextBox TB_u2;
-        private Majorsilence.Forms.TextBox TB_u3;
-        private Majorsilence.Forms.TextBox TB_u7;
-        private Majorsilence.Forms.TextBox TB_u6;
-        private Majorsilence.Forms.TextBox TB_u5;
-        private Majorsilence.Forms.Label L_u7;
-        private Majorsilence.Forms.Label L_u6;
-        private Majorsilence.Forms.Label L_u5;
-        private Majorsilence.Forms.Label L_u4;
-        private Majorsilence.Forms.TextBox TB_u4;
+        private System.Windows.Forms.ListBox listBox1;
+        private System.Windows.Forms.Label L_Unfinished;
+        private System.Windows.Forms.Label L_Field;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.TextBox TB_Berry;
+        private System.Windows.Forms.Label L_Berry;
+        private System.Windows.Forms.Label L_u1;
+        private System.Windows.Forms.Label L_u2;
+        private System.Windows.Forms.Label L_u3;
+        private System.Windows.Forms.TextBox TB_u1;
+        private System.Windows.Forms.TextBox TB_u2;
+        private System.Windows.Forms.TextBox TB_u3;
+        private System.Windows.Forms.TextBox TB_u7;
+        private System.Windows.Forms.TextBox TB_u6;
+        private System.Windows.Forms.TextBox TB_u5;
+        private System.Windows.Forms.Label L_u7;
+        private System.Windows.Forms.Label L_u6;
+        private System.Windows.Forms.Label L_u5;
+        private System.Windows.Forms.Label L_u4;
+        private System.Windows.Forms.TextBox TB_u4;
     }
 }

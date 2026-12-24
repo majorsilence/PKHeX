@@ -28,27 +28,27 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            RB_Boxes = new Majorsilence.Forms.RadioButton();
-            RB_Path = new Majorsilence.Forms.RadioButton();
-            FLP_RB = new Majorsilence.Forms.FlowLayoutPanel();
-            RB_Party = new Majorsilence.Forms.RadioButton();
-            TB_Folder = new Majorsilence.Forms.TextBox();
-            RTB_Instructions = new Majorsilence.Forms.RichTextBox();
-            B_Go = new Majorsilence.Forms.Button();
-            PB_Show = new Majorsilence.Forms.ProgressBar();
-            B_Add = new Majorsilence.Forms.Button();
+            RB_Boxes = new System.Windows.Forms.RadioButton();
+            RB_Path = new System.Windows.Forms.RadioButton();
+            FLP_RB = new System.Windows.Forms.FlowLayoutPanel();
+            RB_Party = new System.Windows.Forms.RadioButton();
+            TB_Folder = new System.Windows.Forms.TextBox();
+            RTB_Instructions = new System.Windows.Forms.RichTextBox();
+            B_Go = new System.Windows.Forms.Button();
+            PB_Show = new System.Windows.Forms.ProgressBar();
+            B_Add = new System.Windows.Forms.Button();
             b = new System.ComponentModel.BackgroundWorker();
             FLP_RB.SuspendLayout();
             SuspendLayout();
             // 
             // RB_Boxes
             // 
-            RB_Boxes.Anchor = Majorsilence.Forms.AnchorStyles.Left;
-            RB_Boxes.Appearance = Majorsilence.Forms.Appearance.Button;
+            RB_Boxes.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            RB_Boxes.Appearance = System.Windows.Forms.Appearance.Button;
             RB_Boxes.AutoSize = true;
             RB_Boxes.Checked = true;
             RB_Boxes.Location = new System.Drawing.Point(0, 1);
-            RB_Boxes.Margin = new Majorsilence.Forms.Padding(0);
+            RB_Boxes.Margin = new System.Windows.Forms.Padding(0);
             RB_Boxes.Name = "RB_Boxes";
             RB_Boxes.Size = new System.Drawing.Size(52, 27);
             RB_Boxes.TabIndex = 0;
@@ -59,11 +59,11 @@ namespace PKHeX.WinForms
             // 
             // RB_Path
             // 
-            RB_Path.Anchor = Majorsilence.Forms.AnchorStyles.Left;
-            RB_Path.Appearance = Majorsilence.Forms.Appearance.Button;
+            RB_Path.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            RB_Path.Appearance = System.Windows.Forms.Appearance.Button;
             RB_Path.AutoSize = true;
             RB_Path.Location = new System.Drawing.Point(99, 1);
-            RB_Path.Margin = new Majorsilence.Forms.Padding(0);
+            RB_Path.Margin = new System.Windows.Forms.Padding(0);
             RB_Path.Name = "RB_Path";
             RB_Path.Size = new System.Drawing.Size(64, 27);
             RB_Path.TabIndex = 2;
@@ -73,24 +73,24 @@ namespace PKHeX.WinForms
             // 
             // FLP_RB
             // 
-            FLP_RB.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            FLP_RB.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             FLP_RB.Controls.Add(RB_Boxes);
             FLP_RB.Controls.Add(RB_Party);
             FLP_RB.Controls.Add(RB_Path);
             FLP_RB.Controls.Add(TB_Folder);
             FLP_RB.Location = new System.Drawing.Point(12, 12);
-            FLP_RB.Margin = new Majorsilence.Forms.Padding(4);
+            FLP_RB.Margin = new System.Windows.Forms.Padding(4);
             FLP_RB.Name = "FLP_RB";
             FLP_RB.Size = new System.Drawing.Size(460, 28);
             FLP_RB.TabIndex = 2;
             // 
             // RB_Party
             // 
-            RB_Party.Anchor = Majorsilence.Forms.AnchorStyles.Left;
-            RB_Party.Appearance = Majorsilence.Forms.Appearance.Button;
+            RB_Party.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            RB_Party.Appearance = System.Windows.Forms.Appearance.Button;
             RB_Party.AutoSize = true;
             RB_Party.Location = new System.Drawing.Point(52, 1);
-            RB_Party.Margin = new Majorsilence.Forms.Padding(0);
+            RB_Party.Margin = new System.Windows.Forms.Padding(0);
             RB_Party.Name = "RB_Party";
             RB_Party.Size = new System.Drawing.Size(47, 27);
             RB_Party.TabIndex = 1;
@@ -99,9 +99,9 @@ namespace PKHeX.WinForms
             // 
             // TB_Folder
             // 
-            TB_Folder.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            TB_Folder.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             TB_Folder.Location = new System.Drawing.Point(165, 2);
-            TB_Folder.Margin = new Majorsilence.Forms.Padding(2);
+            TB_Folder.Margin = new System.Windows.Forms.Padding(2);
             TB_Folder.Name = "TB_Folder";
             TB_Folder.ReadOnly = true;
             TB_Folder.Size = new System.Drawing.Size(292, 25);
@@ -110,9 +110,9 @@ namespace PKHeX.WinForms
             // 
             // RTB_Instructions
             // 
-            RTB_Instructions.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            RTB_Instructions.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             RTB_Instructions.Location = new System.Drawing.Point(12, 98);
-            RTB_Instructions.Margin = new Majorsilence.Forms.Padding(4);
+            RTB_Instructions.Margin = new System.Windows.Forms.Padding(4);
             RTB_Instructions.Name = "RTB_Instructions";
             RTB_Instructions.Size = new System.Drawing.Size(459, 177);
             RTB_Instructions.TabIndex = 5;
@@ -120,9 +120,9 @@ namespace PKHeX.WinForms
             // 
             // B_Go
             // 
-            B_Go.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Go.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Go.Location = new System.Drawing.Point(405, 282);
-            B_Go.Margin = new Majorsilence.Forms.Padding(4);
+            B_Go.Margin = new System.Windows.Forms.Padding(4);
             B_Go.Name = "B_Go";
             B_Go.Size = new System.Drawing.Size(66, 28);
             B_Go.TabIndex = 6;
@@ -132,18 +132,18 @@ namespace PKHeX.WinForms
             // 
             // PB_Show
             // 
-            PB_Show.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            PB_Show.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             PB_Show.Location = new System.Drawing.Point(12, 284);
-            PB_Show.Margin = new Majorsilence.Forms.Padding(4);
+            PB_Show.Margin = new System.Windows.Forms.Padding(4);
             PB_Show.Name = "PB_Show";
             PB_Show.Size = new System.Drawing.Size(382, 24);
             PB_Show.TabIndex = 7;
             // 
             // B_Add
             // 
-            B_Add.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Right;
+            B_Add.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
             B_Add.Location = new System.Drawing.Point(406, 42);
-            B_Add.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Add.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Add.Name = "B_Add";
             B_Add.Size = new System.Drawing.Size(66, 28);
             B_Add.TabIndex = 4;
@@ -158,20 +158,20 @@ namespace PKHeX.WinForms
             // BatchEditor
             // 
             AllowDrop = true;
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(484, 321);
             Controls.Add(B_Add);
             Controls.Add(PB_Show);
             Controls.Add(B_Go);
             Controls.Add(RTB_Instructions);
             Controls.Add(FLP_RB);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimumSize = new System.Drawing.Size(500, 340);
             Name = "BatchEditor";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Batch Editor";
             FLP_RB.ResumeLayout(false);
             FLP_RB.PerformLayout();
@@ -180,15 +180,15 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.RadioButton RB_Boxes;
-        private Majorsilence.Forms.RadioButton RB_Path;
-        private Majorsilence.Forms.FlowLayoutPanel FLP_RB;
-        private Majorsilence.Forms.TextBox TB_Folder;
-        private Majorsilence.Forms.RichTextBox RTB_Instructions;
-        private Majorsilence.Forms.Button B_Go;
-        private Majorsilence.Forms.ProgressBar PB_Show;
-        private Majorsilence.Forms.Button B_Add;
-        private Majorsilence.Forms.RadioButton RB_Party;
+        private System.Windows.Forms.RadioButton RB_Boxes;
+        private System.Windows.Forms.RadioButton RB_Path;
+        private System.Windows.Forms.FlowLayoutPanel FLP_RB;
+        private System.Windows.Forms.TextBox TB_Folder;
+        private System.Windows.Forms.RichTextBox RTB_Instructions;
+        private System.Windows.Forms.Button B_Go;
+        private System.Windows.Forms.ProgressBar PB_Show;
+        private System.Windows.Forms.Button B_Add;
+        private System.Windows.Forms.RadioButton RB_Party;
         private System.ComponentModel.BackgroundWorker b;
     }
 }

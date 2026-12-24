@@ -1,4 +1,4 @@
-using Majorsilence.Forms.Drawing;
+using System.Drawing;
 using System.Runtime.CompilerServices;
 using PKHeX.Core;
 using PKHeX.Drawing.PokeSprite.Properties;

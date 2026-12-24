@@ -28,69 +28,69 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            BTN_Save = new Majorsilence.Forms.Button();
-            BTN_Cancel = new Majorsilence.Forms.Button();
-            M_OT_Friendship = new Majorsilence.Forms.MaskedTextBox();
-            L_OT_Friendship = new Majorsilence.Forms.Label();
-            L_Geo0 = new Majorsilence.Forms.Label();
-            L_Geo1 = new Majorsilence.Forms.Label();
-            L_Region = new Majorsilence.Forms.Label();
-            L_Country = new Majorsilence.Forms.Label();
-            L_Geo2 = new Majorsilence.Forms.Label();
-            L_Geo3 = new Majorsilence.Forms.Label();
-            L_Geo4 = new Majorsilence.Forms.Label();
-            L_OT_Quality = new Majorsilence.Forms.Label();
-            L_OT_TextLine = new Majorsilence.Forms.Label();
-            LOTV = new Majorsilence.Forms.Label();
-            L_OT_Feeling = new Majorsilence.Forms.Label();
-            GB_M_OT = new Majorsilence.Forms.GroupBox();
-            RTB_OT = new Majorsilence.Forms.RichTextBox();
-            CB_OTVar = new Majorsilence.Forms.ComboBox();
-            CB_OTMemory = new Majorsilence.Forms.ComboBox();
-            CB_OTQual = new Majorsilence.Forms.ComboBox();
-            CB_OTFeel = new Majorsilence.Forms.ComboBox();
-            L_OT_Affection = new Majorsilence.Forms.Label();
-            M_OT_Affection = new Majorsilence.Forms.MaskedTextBox();
-            GB_Residence = new Majorsilence.Forms.GroupBox();
-            B_ClearAll = new Majorsilence.Forms.Button();
-            CB_Region4 = new Majorsilence.Forms.ComboBox();
-            CB_Region3 = new Majorsilence.Forms.ComboBox();
-            CB_Region2 = new Majorsilence.Forms.ComboBox();
-            CB_Region1 = new Majorsilence.Forms.ComboBox();
-            CB_Region0 = new Majorsilence.Forms.ComboBox();
-            CB_Country4 = new Majorsilence.Forms.ComboBox();
-            CB_Country3 = new Majorsilence.Forms.ComboBox();
-            CB_Country2 = new Majorsilence.Forms.ComboBox();
-            CB_Country1 = new Majorsilence.Forms.ComboBox();
-            CB_Country0 = new Majorsilence.Forms.ComboBox();
-            L_Enjoyment = new Majorsilence.Forms.Label();
-            L_Fullness = new Majorsilence.Forms.Label();
-            M_Enjoyment = new Majorsilence.Forms.MaskedTextBox();
-            M_Fullness = new Majorsilence.Forms.MaskedTextBox();
-            tabControl1 = new Majorsilence.Forms.TabControl();
-            Tab_OTMemory = new Majorsilence.Forms.TabPage();
-            Tab_CTMemory = new Majorsilence.Forms.TabPage();
-            GB_M_CT = new Majorsilence.Forms.GroupBox();
-            RTB_CT = new Majorsilence.Forms.RichTextBox();
-            CB_CTVar = new Majorsilence.Forms.ComboBox();
-            CB_CTMemory = new Majorsilence.Forms.ComboBox();
-            CB_CTQual = new Majorsilence.Forms.ComboBox();
-            CB_CTFeel = new Majorsilence.Forms.ComboBox();
-            L_CT_Affection = new Majorsilence.Forms.Label();
-            L_CT_Friendship = new Majorsilence.Forms.Label();
-            M_CT_Affection = new Majorsilence.Forms.MaskedTextBox();
-            M_CT_Friendship = new Majorsilence.Forms.MaskedTextBox();
-            LCTV = new Majorsilence.Forms.Label();
-            L_CT_Feeling = new Majorsilence.Forms.Label();
-            L_CT_TextLine = new Majorsilence.Forms.Label();
-            L_CT_Quality = new Majorsilence.Forms.Label();
-            Tab_Residence = new Majorsilence.Forms.TabPage();
-            Tab_Other = new Majorsilence.Forms.TabPage();
-            MT_Sociability = new Majorsilence.Forms.MaskedTextBox();
-            L_Sociability = new Majorsilence.Forms.Label();
-            L_Handler = new Majorsilence.Forms.Label();
-            CB_Handler = new Majorsilence.Forms.ComboBox();
-            L_Arguments = new Majorsilence.Forms.Label();
+            BTN_Save = new System.Windows.Forms.Button();
+            BTN_Cancel = new System.Windows.Forms.Button();
+            M_OT_Friendship = new System.Windows.Forms.MaskedTextBox();
+            L_OT_Friendship = new System.Windows.Forms.Label();
+            L_Geo0 = new System.Windows.Forms.Label();
+            L_Geo1 = new System.Windows.Forms.Label();
+            L_Region = new System.Windows.Forms.Label();
+            L_Country = new System.Windows.Forms.Label();
+            L_Geo2 = new System.Windows.Forms.Label();
+            L_Geo3 = new System.Windows.Forms.Label();
+            L_Geo4 = new System.Windows.Forms.Label();
+            L_OT_Quality = new System.Windows.Forms.Label();
+            L_OT_TextLine = new System.Windows.Forms.Label();
+            LOTV = new System.Windows.Forms.Label();
+            L_OT_Feeling = new System.Windows.Forms.Label();
+            GB_M_OT = new System.Windows.Forms.GroupBox();
+            RTB_OT = new System.Windows.Forms.RichTextBox();
+            CB_OTVar = new System.Windows.Forms.ComboBox();
+            CB_OTMemory = new System.Windows.Forms.ComboBox();
+            CB_OTQual = new System.Windows.Forms.ComboBox();
+            CB_OTFeel = new System.Windows.Forms.ComboBox();
+            L_OT_Affection = new System.Windows.Forms.Label();
+            M_OT_Affection = new System.Windows.Forms.MaskedTextBox();
+            GB_Residence = new System.Windows.Forms.GroupBox();
+            B_ClearAll = new System.Windows.Forms.Button();
+            CB_Region4 = new System.Windows.Forms.ComboBox();
+            CB_Region3 = new System.Windows.Forms.ComboBox();
+            CB_Region2 = new System.Windows.Forms.ComboBox();
+            CB_Region1 = new System.Windows.Forms.ComboBox();
+            CB_Region0 = new System.Windows.Forms.ComboBox();
+            CB_Country4 = new System.Windows.Forms.ComboBox();
+            CB_Country3 = new System.Windows.Forms.ComboBox();
+            CB_Country2 = new System.Windows.Forms.ComboBox();
+            CB_Country1 = new System.Windows.Forms.ComboBox();
+            CB_Country0 = new System.Windows.Forms.ComboBox();
+            L_Enjoyment = new System.Windows.Forms.Label();
+            L_Fullness = new System.Windows.Forms.Label();
+            M_Enjoyment = new System.Windows.Forms.MaskedTextBox();
+            M_Fullness = new System.Windows.Forms.MaskedTextBox();
+            tabControl1 = new System.Windows.Forms.TabControl();
+            Tab_OTMemory = new System.Windows.Forms.TabPage();
+            Tab_CTMemory = new System.Windows.Forms.TabPage();
+            GB_M_CT = new System.Windows.Forms.GroupBox();
+            RTB_CT = new System.Windows.Forms.RichTextBox();
+            CB_CTVar = new System.Windows.Forms.ComboBox();
+            CB_CTMemory = new System.Windows.Forms.ComboBox();
+            CB_CTQual = new System.Windows.Forms.ComboBox();
+            CB_CTFeel = new System.Windows.Forms.ComboBox();
+            L_CT_Affection = new System.Windows.Forms.Label();
+            L_CT_Friendship = new System.Windows.Forms.Label();
+            M_CT_Affection = new System.Windows.Forms.MaskedTextBox();
+            M_CT_Friendship = new System.Windows.Forms.MaskedTextBox();
+            LCTV = new System.Windows.Forms.Label();
+            L_CT_Feeling = new System.Windows.Forms.Label();
+            L_CT_TextLine = new System.Windows.Forms.Label();
+            L_CT_Quality = new System.Windows.Forms.Label();
+            Tab_Residence = new System.Windows.Forms.TabPage();
+            Tab_Other = new System.Windows.Forms.TabPage();
+            MT_Sociability = new System.Windows.Forms.MaskedTextBox();
+            L_Sociability = new System.Windows.Forms.Label();
+            L_Handler = new System.Windows.Forms.Label();
+            CB_Handler = new System.Windows.Forms.ComboBox();
+            L_Arguments = new System.Windows.Forms.Label();
             GB_M_OT.SuspendLayout();
             GB_Residence.SuspendLayout();
             tabControl1.SuspendLayout();
@@ -103,9 +103,9 @@ namespace PKHeX.WinForms
             // 
             // BTN_Save
             // 
-            BTN_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            BTN_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             BTN_Save.Location = new System.Drawing.Point(334, 279);
-            BTN_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            BTN_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             BTN_Save.Name = "BTN_Save";
             BTN_Save.Size = new System.Drawing.Size(89, 27);
             BTN_Save.TabIndex = 30;
@@ -115,9 +115,9 @@ namespace PKHeX.WinForms
             // 
             // BTN_Cancel
             // 
-            BTN_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            BTN_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             BTN_Cancel.Location = new System.Drawing.Point(238, 279);
-            BTN_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            BTN_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             BTN_Cancel.Name = "BTN_Cancel";
             BTN_Cancel.Size = new System.Drawing.Size(89, 27);
             BTN_Cancel.TabIndex = 29;
@@ -128,7 +128,7 @@ namespace PKHeX.WinForms
             // M_OT_Friendship
             // 
             M_OT_Friendship.Location = new System.Drawing.Point(100, 18);
-            M_OT_Friendship.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            M_OT_Friendship.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             M_OT_Friendship.Mask = "000";
             M_OT_Friendship.Name = "M_OT_Friendship";
             M_OT_Friendship.Size = new System.Drawing.Size(27, 23);
@@ -139,7 +139,7 @@ namespace PKHeX.WinForms
             // 
             L_OT_Friendship.AutoSize = true;
             L_OT_Friendship.Location = new System.Drawing.Point(7, 22);
-            L_OT_Friendship.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_OT_Friendship.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_OT_Friendship.Name = "L_OT_Friendship";
             L_OT_Friendship.Size = new System.Drawing.Size(65, 15);
             L_OT_Friendship.TabIndex = 52;
@@ -148,83 +148,83 @@ namespace PKHeX.WinForms
             // L_Geo0
             // 
             L_Geo0.Location = new System.Drawing.Point(-1, 36);
-            L_Geo0.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Geo0.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Geo0.Name = "L_Geo0";
             L_Geo0.Size = new System.Drawing.Size(93, 15);
             L_Geo0.TabIndex = 68;
             L_Geo0.Text = "Latest:";
-            L_Geo0.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Geo0.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             L_Geo0.Click += ClickResetLocation;
             // 
             // L_Geo1
             // 
             L_Geo1.Location = new System.Drawing.Point(0, 66);
-            L_Geo1.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Geo1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Geo1.Name = "L_Geo1";
             L_Geo1.Size = new System.Drawing.Size(93, 15);
             L_Geo1.TabIndex = 69;
             L_Geo1.Text = "Past 1:";
-            L_Geo1.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Geo1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             L_Geo1.Click += ClickResetLocation;
             // 
             // L_Region
             // 
             L_Region.Location = new System.Drawing.Point(264, 14);
-            L_Region.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Region.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Region.Name = "L_Region";
             L_Region.Size = new System.Drawing.Size(93, 15);
             L_Region.TabIndex = 73;
             L_Region.Text = "Region";
-            L_Region.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Region.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // L_Country
             // 
             L_Country.Location = new System.Drawing.Point(121, 14);
-            L_Country.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Country.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Country.Name = "L_Country";
             L_Country.Size = new System.Drawing.Size(93, 15);
             L_Country.TabIndex = 74;
             L_Country.Text = "Country";
-            L_Country.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Country.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // L_Geo2
             // 
             L_Geo2.Location = new System.Drawing.Point(0, 96);
-            L_Geo2.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Geo2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Geo2.Name = "L_Geo2";
             L_Geo2.Size = new System.Drawing.Size(93, 15);
             L_Geo2.TabIndex = 76;
             L_Geo2.Text = "Past 2:";
-            L_Geo2.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Geo2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             L_Geo2.Click += ClickResetLocation;
             // 
             // L_Geo3
             // 
             L_Geo3.Location = new System.Drawing.Point(0, 126);
-            L_Geo3.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Geo3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Geo3.Name = "L_Geo3";
             L_Geo3.Size = new System.Drawing.Size(93, 15);
             L_Geo3.TabIndex = 77;
             L_Geo3.Text = "Past 3:";
-            L_Geo3.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Geo3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             L_Geo3.Click += ClickResetLocation;
             // 
             // L_Geo4
             // 
             L_Geo4.Location = new System.Drawing.Point(-1, 155);
-            L_Geo4.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Geo4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Geo4.Name = "L_Geo4";
             L_Geo4.Size = new System.Drawing.Size(93, 15);
             L_Geo4.TabIndex = 78;
             L_Geo4.Text = "Past 4:";
-            L_Geo4.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Geo4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             L_Geo4.Click += ClickResetLocation;
             // 
             // L_OT_Quality
             // 
             L_OT_Quality.AutoSize = true;
             L_OT_Quality.Location = new System.Drawing.Point(7, 105);
-            L_OT_Quality.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_OT_Quality.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_OT_Quality.Name = "L_OT_Quality";
             L_OT_Quality.Size = new System.Drawing.Size(55, 15);
             L_OT_Quality.TabIndex = 80;
@@ -234,7 +234,7 @@ namespace PKHeX.WinForms
             // 
             L_OT_TextLine.AutoSize = true;
             L_OT_TextLine.Location = new System.Drawing.Point(7, 47);
-            L_OT_TextLine.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_OT_TextLine.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_OT_TextLine.Name = "L_OT_TextLine";
             L_OT_TextLine.Size = new System.Drawing.Size(82, 15);
             L_OT_TextLine.TabIndex = 82;
@@ -244,7 +244,7 @@ namespace PKHeX.WinForms
             // 
             LOTV.AutoSize = true;
             LOTV.Location = new System.Drawing.Point(7, 75);
-            LOTV.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            LOTV.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             LOTV.Name = "LOTV";
             LOTV.Size = new System.Drawing.Size(61, 15);
             LOTV.TabIndex = 83;
@@ -254,7 +254,7 @@ namespace PKHeX.WinForms
             // 
             L_OT_Feeling.AutoSize = true;
             L_OT_Feeling.Location = new System.Drawing.Point(7, 132);
-            L_OT_Feeling.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_OT_Feeling.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_OT_Feeling.Name = "L_OT_Feeling";
             L_OT_Feeling.Size = new System.Drawing.Size(48, 15);
             L_OT_Feeling.TabIndex = 86;
@@ -276,9 +276,9 @@ namespace PKHeX.WinForms
             GB_M_OT.Controls.Add(L_OT_Friendship);
             GB_M_OT.Controls.Add(L_OT_Quality);
             GB_M_OT.Location = new System.Drawing.Point(8, 8);
-            GB_M_OT.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            GB_M_OT.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             GB_M_OT.Name = "GB_M_OT";
-            GB_M_OT.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            GB_M_OT.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
             GB_M_OT.Size = new System.Drawing.Size(387, 217);
             GB_M_OT.TabIndex = 1;
             GB_M_OT.TabStop = false;
@@ -287,7 +287,7 @@ namespace PKHeX.WinForms
             // RTB_OT
             // 
             RTB_OT.Location = new System.Drawing.Point(0, 163);
-            RTB_OT.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            RTB_OT.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             RTB_OT.Name = "RTB_OT";
             RTB_OT.ReadOnly = true;
             RTB_OT.Size = new System.Drawing.Size(387, 54);
@@ -296,10 +296,10 @@ namespace PKHeX.WinForms
             // 
             // CB_OTVar
             // 
-            CB_OTVar.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_OTVar.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_OTVar.FormattingEnabled = true;
             CB_OTVar.Location = new System.Drawing.Point(100, 70);
-            CB_OTVar.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_OTVar.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_OTVar.Name = "CB_OTVar";
             CB_OTVar.Size = new System.Drawing.Size(198, 23);
             CB_OTVar.TabIndex = 5;
@@ -307,11 +307,11 @@ namespace PKHeX.WinForms
             // 
             // CB_OTMemory
             // 
-            CB_OTMemory.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_OTMemory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_OTMemory.DropDownWidth = 440;
             CB_OTMemory.FormattingEnabled = true;
             CB_OTMemory.Location = new System.Drawing.Point(100, 44);
-            CB_OTMemory.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_OTMemory.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_OTMemory.Name = "CB_OTMemory";
             CB_OTMemory.Size = new System.Drawing.Size(279, 23);
             CB_OTMemory.TabIndex = 4;
@@ -319,10 +319,10 @@ namespace PKHeX.WinForms
             // 
             // CB_OTQual
             // 
-            CB_OTQual.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_OTQual.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_OTQual.FormattingEnabled = true;
             CB_OTQual.Location = new System.Drawing.Point(100, 102);
-            CB_OTQual.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_OTQual.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_OTQual.Name = "CB_OTQual";
             CB_OTQual.Size = new System.Drawing.Size(279, 23);
             CB_OTQual.TabIndex = 6;
@@ -330,10 +330,10 @@ namespace PKHeX.WinForms
             // 
             // CB_OTFeel
             // 
-            CB_OTFeel.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_OTFeel.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_OTFeel.FormattingEnabled = true;
             CB_OTFeel.Location = new System.Drawing.Point(100, 128);
-            CB_OTFeel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_OTFeel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_OTFeel.Name = "CB_OTFeel";
             CB_OTFeel.Size = new System.Drawing.Size(198, 23);
             CB_OTFeel.TabIndex = 7;
@@ -343,7 +343,7 @@ namespace PKHeX.WinForms
             // 
             L_OT_Affection.AutoSize = true;
             L_OT_Affection.Location = new System.Drawing.Point(174, 22);
-            L_OT_Affection.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_OT_Affection.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_OT_Affection.Name = "L_OT_Affection";
             L_OT_Affection.Size = new System.Drawing.Size(59, 15);
             L_OT_Affection.TabIndex = 88;
@@ -352,7 +352,7 @@ namespace PKHeX.WinForms
             // M_OT_Affection
             // 
             M_OT_Affection.Location = new System.Drawing.Point(265, 18);
-            M_OT_Affection.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            M_OT_Affection.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             M_OT_Affection.Mask = "000";
             M_OT_Affection.Name = "M_OT_Affection";
             M_OT_Affection.Size = new System.Drawing.Size(27, 23);
@@ -380,9 +380,9 @@ namespace PKHeX.WinForms
             GB_Residence.Controls.Add(L_Geo1);
             GB_Residence.Controls.Add(L_Geo0);
             GB_Residence.Location = new System.Drawing.Point(8, 8);
-            GB_Residence.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            GB_Residence.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             GB_Residence.Name = "GB_Residence";
-            GB_Residence.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            GB_Residence.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
             GB_Residence.Size = new System.Drawing.Size(387, 217);
             GB_Residence.TabIndex = 89;
             GB_Residence.TabStop = false;
@@ -391,7 +391,7 @@ namespace PKHeX.WinForms
             // B_ClearAll
             // 
             B_ClearAll.Location = new System.Drawing.Point(96, 181);
-            B_ClearAll.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_ClearAll.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_ClearAll.Name = "B_ClearAll";
             B_ClearAll.Size = new System.Drawing.Size(89, 27);
             B_ClearAll.TabIndex = 79;
@@ -401,72 +401,72 @@ namespace PKHeX.WinForms
             // 
             // CB_Region4
             // 
-            CB_Region4.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Region4.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Region4.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Region4.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Region4.DropDownWidth = 180;
             CB_Region4.FormattingEnabled = true;
             CB_Region4.Location = new System.Drawing.Point(238, 150);
-            CB_Region4.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Region4.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Region4.Name = "CB_Region4";
             CB_Region4.Size = new System.Drawing.Size(118, 23);
             CB_Region4.TabIndex = 25;
             // 
             // CB_Region3
             // 
-            CB_Region3.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Region3.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Region3.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Region3.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Region3.DropDownWidth = 180;
             CB_Region3.FormattingEnabled = true;
             CB_Region3.Location = new System.Drawing.Point(238, 121);
-            CB_Region3.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Region3.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Region3.Name = "CB_Region3";
             CB_Region3.Size = new System.Drawing.Size(118, 23);
             CB_Region3.TabIndex = 23;
             // 
             // CB_Region2
             // 
-            CB_Region2.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Region2.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Region2.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Region2.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Region2.DropDownWidth = 180;
             CB_Region2.FormattingEnabled = true;
             CB_Region2.Location = new System.Drawing.Point(238, 91);
-            CB_Region2.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Region2.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Region2.Name = "CB_Region2";
             CB_Region2.Size = new System.Drawing.Size(118, 23);
             CB_Region2.TabIndex = 21;
             // 
             // CB_Region1
             // 
-            CB_Region1.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Region1.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Region1.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Region1.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Region1.DropDownWidth = 180;
             CB_Region1.FormattingEnabled = true;
             CB_Region1.Location = new System.Drawing.Point(238, 61);
-            CB_Region1.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Region1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Region1.Name = "CB_Region1";
             CB_Region1.Size = new System.Drawing.Size(118, 23);
             CB_Region1.TabIndex = 19;
             // 
             // CB_Region0
             // 
-            CB_Region0.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Region0.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Region0.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Region0.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Region0.DropDownWidth = 180;
             CB_Region0.FormattingEnabled = true;
             CB_Region0.Location = new System.Drawing.Point(238, 31);
-            CB_Region0.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Region0.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Region0.Name = "CB_Region0";
             CB_Region0.Size = new System.Drawing.Size(118, 23);
             CB_Region0.TabIndex = 17;
             // 
             // CB_Country4
             // 
-            CB_Country4.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Country4.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Country4.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Country4.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Country4.DropDownWidth = 180;
             CB_Country4.FormattingEnabled = true;
             CB_Country4.Location = new System.Drawing.Point(96, 150);
-            CB_Country4.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Country4.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Country4.Name = "CB_Country4";
             CB_Country4.Size = new System.Drawing.Size(118, 23);
             CB_Country4.TabIndex = 24;
@@ -475,12 +475,12 @@ namespace PKHeX.WinForms
             // 
             // CB_Country3
             // 
-            CB_Country3.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Country3.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Country3.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Country3.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Country3.DropDownWidth = 180;
             CB_Country3.FormattingEnabled = true;
             CB_Country3.Location = new System.Drawing.Point(96, 121);
-            CB_Country3.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Country3.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Country3.Name = "CB_Country3";
             CB_Country3.Size = new System.Drawing.Size(118, 23);
             CB_Country3.TabIndex = 22;
@@ -489,12 +489,12 @@ namespace PKHeX.WinForms
             // 
             // CB_Country2
             // 
-            CB_Country2.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Country2.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Country2.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Country2.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Country2.DropDownWidth = 180;
             CB_Country2.FormattingEnabled = true;
             CB_Country2.Location = new System.Drawing.Point(96, 91);
-            CB_Country2.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Country2.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Country2.Name = "CB_Country2";
             CB_Country2.Size = new System.Drawing.Size(118, 23);
             CB_Country2.TabIndex = 20;
@@ -503,12 +503,12 @@ namespace PKHeX.WinForms
             // 
             // CB_Country1
             // 
-            CB_Country1.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Country1.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Country1.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Country1.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Country1.DropDownWidth = 180;
             CB_Country1.FormattingEnabled = true;
             CB_Country1.Location = new System.Drawing.Point(96, 61);
-            CB_Country1.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Country1.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Country1.Name = "CB_Country1";
             CB_Country1.Size = new System.Drawing.Size(118, 23);
             CB_Country1.TabIndex = 18;
@@ -517,12 +517,12 @@ namespace PKHeX.WinForms
             // 
             // CB_Country0
             // 
-            CB_Country0.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Country0.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Country0.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Country0.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Country0.DropDownWidth = 180;
             CB_Country0.FormattingEnabled = true;
             CB_Country0.Location = new System.Drawing.Point(96, 31);
-            CB_Country0.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Country0.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Country0.Name = "CB_Country0";
             CB_Country0.Size = new System.Drawing.Size(118, 23);
             CB_Country0.TabIndex = 16;
@@ -532,54 +532,54 @@ namespace PKHeX.WinForms
             // L_Enjoyment
             // 
             L_Enjoyment.Location = new System.Drawing.Point(50, 95);
-            L_Enjoyment.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Enjoyment.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Enjoyment.Name = "L_Enjoyment";
             L_Enjoyment.Size = new System.Drawing.Size(140, 15);
             L_Enjoyment.TabIndex = 99;
             L_Enjoyment.Text = "Enjoyment:";
-            L_Enjoyment.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Enjoyment.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // L_Fullness
             // 
             L_Fullness.Location = new System.Drawing.Point(50, 65);
-            L_Fullness.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Fullness.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Fullness.Name = "L_Fullness";
             L_Fullness.Size = new System.Drawing.Size(140, 15);
             L_Fullness.TabIndex = 98;
             L_Fullness.Text = "Fullness:";
-            L_Fullness.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Fullness.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // M_Enjoyment
             // 
             M_Enjoyment.Location = new System.Drawing.Point(203, 91);
-            M_Enjoyment.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            M_Enjoyment.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             M_Enjoyment.Mask = "000";
             M_Enjoyment.Name = "M_Enjoyment";
             M_Enjoyment.Size = new System.Drawing.Size(27, 23);
             M_Enjoyment.TabIndex = 28;
-            M_Enjoyment.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
+            M_Enjoyment.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             M_Enjoyment.TextChanged += Update255_MTB;
             // 
             // M_Fullness
             // 
             M_Fullness.Location = new System.Drawing.Point(203, 61);
-            M_Fullness.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            M_Fullness.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             M_Fullness.Mask = "000";
             M_Fullness.Name = "M_Fullness";
             M_Fullness.Size = new System.Drawing.Size(27, 23);
             M_Fullness.TabIndex = 27;
-            M_Fullness.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
+            M_Fullness.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             M_Fullness.TextChanged += Update255_MTB;
             // 
             // tabControl1
             // 
-            tabControl1.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            tabControl1.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             tabControl1.Controls.Add(Tab_OTMemory);
             tabControl1.Controls.Add(Tab_CTMemory);
             tabControl1.Controls.Add(Tab_Residence);
             tabControl1.Controls.Add(Tab_Other);
             tabControl1.Location = new System.Drawing.Point(0, 0);
-            tabControl1.Margin = new Majorsilence.Forms.Padding(0);
+            tabControl1.Margin = new System.Windows.Forms.Padding(0);
             tabControl1.Name = "tabControl1";
             tabControl1.SelectedIndex = 0;
             tabControl1.Size = new System.Drawing.Size(439, 272);
@@ -589,9 +589,9 @@ namespace PKHeX.WinForms
             // 
             Tab_OTMemory.Controls.Add(GB_M_OT);
             Tab_OTMemory.Location = new System.Drawing.Point(4, 24);
-            Tab_OTMemory.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Tab_OTMemory.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Tab_OTMemory.Name = "Tab_OTMemory";
-            Tab_OTMemory.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Tab_OTMemory.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Tab_OTMemory.Size = new System.Drawing.Size(431, 244);
             Tab_OTMemory.TabIndex = 1;
             Tab_OTMemory.Text = "Memories with OT";
@@ -601,9 +601,9 @@ namespace PKHeX.WinForms
             // 
             Tab_CTMemory.Controls.Add(GB_M_CT);
             Tab_CTMemory.Location = new System.Drawing.Point(4, 24);
-            Tab_CTMemory.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Tab_CTMemory.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Tab_CTMemory.Name = "Tab_CTMemory";
-            Tab_CTMemory.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Tab_CTMemory.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Tab_CTMemory.Size = new System.Drawing.Size(431, 244);
             Tab_CTMemory.TabIndex = 2;
             Tab_CTMemory.Text = "Memories with notOT";
@@ -625,9 +625,9 @@ namespace PKHeX.WinForms
             GB_M_CT.Controls.Add(L_CT_TextLine);
             GB_M_CT.Controls.Add(L_CT_Quality);
             GB_M_CT.Location = new System.Drawing.Point(8, 8);
-            GB_M_CT.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            GB_M_CT.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             GB_M_CT.Name = "GB_M_CT";
-            GB_M_CT.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            GB_M_CT.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
             GB_M_CT.Size = new System.Drawing.Size(387, 217);
             GB_M_CT.TabIndex = 89;
             GB_M_CT.TabStop = false;
@@ -636,7 +636,7 @@ namespace PKHeX.WinForms
             // RTB_CT
             // 
             RTB_CT.Location = new System.Drawing.Point(0, 163);
-            RTB_CT.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            RTB_CT.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             RTB_CT.Name = "RTB_CT";
             RTB_CT.ReadOnly = true;
             RTB_CT.Size = new System.Drawing.Size(387, 54);
@@ -645,10 +645,10 @@ namespace PKHeX.WinForms
             // 
             // CB_CTVar
             // 
-            CB_CTVar.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_CTVar.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_CTVar.FormattingEnabled = true;
             CB_CTVar.Location = new System.Drawing.Point(100, 70);
-            CB_CTVar.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_CTVar.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_CTVar.Name = "CB_CTVar";
             CB_CTVar.Size = new System.Drawing.Size(198, 23);
             CB_CTVar.TabIndex = 12;
@@ -656,11 +656,11 @@ namespace PKHeX.WinForms
             // 
             // CB_CTMemory
             // 
-            CB_CTMemory.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_CTMemory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_CTMemory.DropDownWidth = 440;
             CB_CTMemory.FormattingEnabled = true;
             CB_CTMemory.Location = new System.Drawing.Point(100, 44);
-            CB_CTMemory.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_CTMemory.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_CTMemory.Name = "CB_CTMemory";
             CB_CTMemory.Size = new System.Drawing.Size(279, 23);
             CB_CTMemory.TabIndex = 11;
@@ -668,10 +668,10 @@ namespace PKHeX.WinForms
             // 
             // CB_CTQual
             // 
-            CB_CTQual.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_CTQual.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_CTQual.FormattingEnabled = true;
             CB_CTQual.Location = new System.Drawing.Point(100, 102);
-            CB_CTQual.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_CTQual.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_CTQual.Name = "CB_CTQual";
             CB_CTQual.Size = new System.Drawing.Size(279, 23);
             CB_CTQual.TabIndex = 13;
@@ -679,10 +679,10 @@ namespace PKHeX.WinForms
             // 
             // CB_CTFeel
             // 
-            CB_CTFeel.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_CTFeel.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_CTFeel.FormattingEnabled = true;
             CB_CTFeel.Location = new System.Drawing.Point(100, 128);
-            CB_CTFeel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_CTFeel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_CTFeel.Name = "CB_CTFeel";
             CB_CTFeel.Size = new System.Drawing.Size(198, 23);
             CB_CTFeel.TabIndex = 14;
@@ -692,7 +692,7 @@ namespace PKHeX.WinForms
             // 
             L_CT_Affection.AutoSize = true;
             L_CT_Affection.Location = new System.Drawing.Point(174, 22);
-            L_CT_Affection.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_CT_Affection.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_CT_Affection.Name = "L_CT_Affection";
             L_CT_Affection.Size = new System.Drawing.Size(59, 15);
             L_CT_Affection.TabIndex = 91;
@@ -702,7 +702,7 @@ namespace PKHeX.WinForms
             // 
             L_CT_Friendship.AutoSize = true;
             L_CT_Friendship.Location = new System.Drawing.Point(7, 22);
-            L_CT_Friendship.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_CT_Friendship.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_CT_Friendship.Name = "L_CT_Friendship";
             L_CT_Friendship.Size = new System.Drawing.Size(65, 15);
             L_CT_Friendship.TabIndex = 90;
@@ -711,7 +711,7 @@ namespace PKHeX.WinForms
             // M_CT_Affection
             // 
             M_CT_Affection.Location = new System.Drawing.Point(265, 18);
-            M_CT_Affection.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            M_CT_Affection.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             M_CT_Affection.Mask = "000";
             M_CT_Affection.Name = "M_CT_Affection";
             M_CT_Affection.Size = new System.Drawing.Size(27, 23);
@@ -721,7 +721,7 @@ namespace PKHeX.WinForms
             // M_CT_Friendship
             // 
             M_CT_Friendship.Location = new System.Drawing.Point(100, 18);
-            M_CT_Friendship.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            M_CT_Friendship.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             M_CT_Friendship.Mask = "000";
             M_CT_Friendship.Name = "M_CT_Friendship";
             M_CT_Friendship.Size = new System.Drawing.Size(27, 23);
@@ -732,7 +732,7 @@ namespace PKHeX.WinForms
             // 
             LCTV.AutoSize = true;
             LCTV.Location = new System.Drawing.Point(7, 75);
-            LCTV.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            LCTV.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             LCTV.Name = "LCTV";
             LCTV.Size = new System.Drawing.Size(58, 15);
             LCTV.TabIndex = 58;
@@ -742,7 +742,7 @@ namespace PKHeX.WinForms
             // 
             L_CT_Feeling.AutoSize = true;
             L_CT_Feeling.Location = new System.Drawing.Point(7, 132);
-            L_CT_Feeling.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_CT_Feeling.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_CT_Feeling.Name = "L_CT_Feeling";
             L_CT_Feeling.Size = new System.Drawing.Size(48, 15);
             L_CT_Feeling.TabIndex = 56;
@@ -752,7 +752,7 @@ namespace PKHeX.WinForms
             // 
             L_CT_TextLine.AutoSize = true;
             L_CT_TextLine.Location = new System.Drawing.Point(7, 47);
-            L_CT_TextLine.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_CT_TextLine.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_CT_TextLine.Name = "L_CT_TextLine";
             L_CT_TextLine.Size = new System.Drawing.Size(82, 15);
             L_CT_TextLine.TabIndex = 55;
@@ -762,7 +762,7 @@ namespace PKHeX.WinForms
             // 
             L_CT_Quality.AutoSize = true;
             L_CT_Quality.Location = new System.Drawing.Point(7, 105);
-            L_CT_Quality.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_CT_Quality.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_CT_Quality.Name = "L_CT_Quality";
             L_CT_Quality.Size = new System.Drawing.Size(55, 15);
             L_CT_Quality.TabIndex = 54;
@@ -772,9 +772,9 @@ namespace PKHeX.WinForms
             // 
             Tab_Residence.Controls.Add(GB_Residence);
             Tab_Residence.Location = new System.Drawing.Point(4, 24);
-            Tab_Residence.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Tab_Residence.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Tab_Residence.Name = "Tab_Residence";
-            Tab_Residence.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Tab_Residence.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Tab_Residence.Size = new System.Drawing.Size(431, 244);
             Tab_Residence.TabIndex = 0;
             Tab_Residence.Text = "Residence";
@@ -791,9 +791,9 @@ namespace PKHeX.WinForms
             Tab_Other.Controls.Add(CB_Handler);
             Tab_Other.Controls.Add(L_Enjoyment);
             Tab_Other.Location = new System.Drawing.Point(4, 24);
-            Tab_Other.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Tab_Other.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Tab_Other.Name = "Tab_Other";
-            Tab_Other.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Tab_Other.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
             Tab_Other.Size = new System.Drawing.Size(431, 244);
             Tab_Other.TabIndex = 3;
             Tab_Other.Text = "Other";
@@ -802,50 +802,50 @@ namespace PKHeX.WinForms
             // MT_Sociability
             // 
             MT_Sociability.Location = new System.Drawing.Point(203, 121);
-            MT_Sociability.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            MT_Sociability.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MT_Sociability.Mask = "000";
             MT_Sociability.Name = "MT_Sociability";
             MT_Sociability.Size = new System.Drawing.Size(27, 23);
             MT_Sociability.TabIndex = 102;
-            MT_Sociability.TextAlign = Majorsilence.Forms.HorizontalAlignment.Center;
+            MT_Sociability.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // L_Sociability
             // 
             L_Sociability.Location = new System.Drawing.Point(50, 125);
-            L_Sociability.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Sociability.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Sociability.Name = "L_Sociability";
             L_Sociability.Size = new System.Drawing.Size(140, 15);
             L_Sociability.TabIndex = 103;
             L_Sociability.Text = "Sociability:";
-            L_Sociability.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Sociability.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // L_Handler
             // 
             L_Handler.Location = new System.Drawing.Point(50, 33);
-            L_Handler.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Handler.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Handler.Name = "L_Handler";
             L_Handler.Size = new System.Drawing.Size(140, 15);
             L_Handler.TabIndex = 101;
             L_Handler.Text = "Current Handler:";
-            L_Handler.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Handler.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // CB_Handler
             // 
-            CB_Handler.DropDownStyle = Majorsilence.Forms.ComboBoxStyle.DropDownList;
+            CB_Handler.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             CB_Handler.Enabled = false;
             CB_Handler.FormattingEnabled = true;
             CB_Handler.Location = new System.Drawing.Point(203, 30);
-            CB_Handler.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Handler.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Handler.Name = "CB_Handler";
             CB_Handler.Size = new System.Drawing.Size(136, 23);
             CB_Handler.TabIndex = 26;
             // 
             // L_Arguments
             // 
-            L_Arguments.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            L_Arguments.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             L_Arguments.AutoSize = true;
             L_Arguments.Location = new System.Drawing.Point(14, 291);
-            L_Arguments.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Arguments.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Arguments.Name = "L_Arguments";
             L_Arguments.Size = new System.Drawing.Size(37, 15);
             L_Arguments.TabIndex = 102;
@@ -854,20 +854,20 @@ namespace PKHeX.WinForms
             // 
             // MemoryAmie
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
-            BackColor = Majorsilence.Forms.SystemColors.Control;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
+            BackColor = System.Drawing.SystemColors.Control;
             ClientSize = new System.Drawing.Size(436, 315);
             Controls.Add(L_Arguments);
             Controls.Add(tabControl1);
             Controls.Add(BTN_Cancel);
             Controls.Add(BTN_Save);
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             MinimumSize = new System.Drawing.Size(452, 354);
             Name = "MemoryAmie";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Memories / Amie Editor";
             GB_M_OT.ResumeLayout(false);
             GB_M_OT.PerformLayout();
@@ -886,68 +886,68 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.Button BTN_Save;
-        private Majorsilence.Forms.Button BTN_Cancel;
-        private Majorsilence.Forms.MaskedTextBox M_OT_Friendship;
-        private Majorsilence.Forms.Label L_OT_Friendship;
-        private Majorsilence.Forms.Label L_Geo0;
-        private Majorsilence.Forms.Label L_Geo1;
-        private Majorsilence.Forms.Label L_Region;
-        private Majorsilence.Forms.Label L_Country;
-        private Majorsilence.Forms.Label L_Geo2;
-        private Majorsilence.Forms.Label L_Geo3;
-        private Majorsilence.Forms.Label L_Geo4;
-        private Majorsilence.Forms.Label L_OT_Quality;
-        private Majorsilence.Forms.Label L_OT_TextLine;
-        private Majorsilence.Forms.Label LOTV;
-        private Majorsilence.Forms.Label L_OT_Feeling;
-        private Majorsilence.Forms.GroupBox GB_M_OT;
-        private Majorsilence.Forms.GroupBox GB_Residence;
-        private Majorsilence.Forms.Label L_OT_Affection;
-        private Majorsilence.Forms.MaskedTextBox M_OT_Affection;
-        private Majorsilence.Forms.Label L_Enjoyment;
-        private Majorsilence.Forms.Label L_Fullness;
-        private Majorsilence.Forms.MaskedTextBox M_Enjoyment;
-        private Majorsilence.Forms.MaskedTextBox M_Fullness;
-        private Majorsilence.Forms.TabControl tabControl1;
-        private Majorsilence.Forms.TabPage Tab_Residence;
-        private Majorsilence.Forms.TabPage Tab_OTMemory;
-        private Majorsilence.Forms.Label L_Handler;
-        private Majorsilence.Forms.ComboBox CB_Handler;
-        private Majorsilence.Forms.ComboBox CB_Country4;
-        private Majorsilence.Forms.ComboBox CB_Country3;
-        private Majorsilence.Forms.ComboBox CB_Country2;
-        private Majorsilence.Forms.ComboBox CB_Country1;
-        private Majorsilence.Forms.ComboBox CB_Country0;
-        private Majorsilence.Forms.TabPage Tab_CTMemory;
-        private Majorsilence.Forms.GroupBox GB_M_CT;
-        private Majorsilence.Forms.Label L_CT_Affection;
-        private Majorsilence.Forms.Label L_CT_Friendship;
-        private Majorsilence.Forms.MaskedTextBox M_CT_Affection;
-        private Majorsilence.Forms.MaskedTextBox M_CT_Friendship;
-        private Majorsilence.Forms.Label LCTV;
-        private Majorsilence.Forms.Label L_CT_Feeling;
-        private Majorsilence.Forms.Label L_CT_TextLine;
-        private Majorsilence.Forms.Label L_CT_Quality;
-        private Majorsilence.Forms.ComboBox CB_OTQual;
-        private Majorsilence.Forms.ComboBox CB_OTFeel;
-        private Majorsilence.Forms.ComboBox CB_CTQual;
-        private Majorsilence.Forms.ComboBox CB_CTFeel;
-        private Majorsilence.Forms.ComboBox CB_OTVar;
-        private Majorsilence.Forms.ComboBox CB_OTMemory;
-        private Majorsilence.Forms.ComboBox CB_CTVar;
-        private Majorsilence.Forms.ComboBox CB_CTMemory;
-        private Majorsilence.Forms.RichTextBox RTB_OT;
-        private Majorsilence.Forms.RichTextBox RTB_CT;
-        private Majorsilence.Forms.Label L_Arguments;
-        private Majorsilence.Forms.ComboBox CB_Region4;
-        private Majorsilence.Forms.ComboBox CB_Region3;
-        private Majorsilence.Forms.ComboBox CB_Region2;
-        private Majorsilence.Forms.ComboBox CB_Region1;
-        private Majorsilence.Forms.ComboBox CB_Region0;
-        private Majorsilence.Forms.Button B_ClearAll;
-        private Majorsilence.Forms.TabPage Tab_Other;
-        private Majorsilence.Forms.MaskedTextBox MT_Sociability;
-        private Majorsilence.Forms.Label L_Sociability;
+        private System.Windows.Forms.Button BTN_Save;
+        private System.Windows.Forms.Button BTN_Cancel;
+        private System.Windows.Forms.MaskedTextBox M_OT_Friendship;
+        private System.Windows.Forms.Label L_OT_Friendship;
+        private System.Windows.Forms.Label L_Geo0;
+        private System.Windows.Forms.Label L_Geo1;
+        private System.Windows.Forms.Label L_Region;
+        private System.Windows.Forms.Label L_Country;
+        private System.Windows.Forms.Label L_Geo2;
+        private System.Windows.Forms.Label L_Geo3;
+        private System.Windows.Forms.Label L_Geo4;
+        private System.Windows.Forms.Label L_OT_Quality;
+        private System.Windows.Forms.Label L_OT_TextLine;
+        private System.Windows.Forms.Label LOTV;
+        private System.Windows.Forms.Label L_OT_Feeling;
+        private System.Windows.Forms.GroupBox GB_M_OT;
+        private System.Windows.Forms.GroupBox GB_Residence;
+        private System.Windows.Forms.Label L_OT_Affection;
+        private System.Windows.Forms.MaskedTextBox M_OT_Affection;
+        private System.Windows.Forms.Label L_Enjoyment;
+        private System.Windows.Forms.Label L_Fullness;
+        private System.Windows.Forms.MaskedTextBox M_Enjoyment;
+        private System.Windows.Forms.MaskedTextBox M_Fullness;
+        private System.Windows.Forms.TabControl tabControl1;
+        private System.Windows.Forms.TabPage Tab_Residence;
+        private System.Windows.Forms.TabPage Tab_OTMemory;
+        private System.Windows.Forms.Label L_Handler;
+        private System.Windows.Forms.ComboBox CB_Handler;
+        private System.Windows.Forms.ComboBox CB_Country4;
+        private System.Windows.Forms.ComboBox CB_Country3;
+        private System.Windows.Forms.ComboBox CB_Country2;
+        private System.Windows.Forms.ComboBox CB_Country1;
+        private System.Windows.Forms.ComboBox CB_Country0;
+        private System.Windows.Forms.TabPage Tab_CTMemory;
+        private System.Windows.Forms.GroupBox GB_M_CT;
+        private System.Windows.Forms.Label L_CT_Affection;
+        private System.Windows.Forms.Label L_CT_Friendship;
+        private System.Windows.Forms.MaskedTextBox M_CT_Affection;
+        private System.Windows.Forms.MaskedTextBox M_CT_Friendship;
+        private System.Windows.Forms.Label LCTV;
+        private System.Windows.Forms.Label L_CT_Feeling;
+        private System.Windows.Forms.Label L_CT_TextLine;
+        private System.Windows.Forms.Label L_CT_Quality;
+        private System.Windows.Forms.ComboBox CB_OTQual;
+        private System.Windows.Forms.ComboBox CB_OTFeel;
+        private System.Windows.Forms.ComboBox CB_CTQual;
+        private System.Windows.Forms.ComboBox CB_CTFeel;
+        private System.Windows.Forms.ComboBox CB_OTVar;
+        private System.Windows.Forms.ComboBox CB_OTMemory;
+        private System.Windows.Forms.ComboBox CB_CTVar;
+        private System.Windows.Forms.ComboBox CB_CTMemory;
+        private System.Windows.Forms.RichTextBox RTB_OT;
+        private System.Windows.Forms.RichTextBox RTB_CT;
+        private System.Windows.Forms.Label L_Arguments;
+        private System.Windows.Forms.ComboBox CB_Region4;
+        private System.Windows.Forms.ComboBox CB_Region3;
+        private System.Windows.Forms.ComboBox CB_Region2;
+        private System.Windows.Forms.ComboBox CB_Region1;
+        private System.Windows.Forms.ComboBox CB_Region0;
+        private System.Windows.Forms.Button B_ClearAll;
+        private System.Windows.Forms.TabPage Tab_Other;
+        private System.Windows.Forms.MaskedTextBox MT_Sociability;
+        private System.Windows.Forms.Label L_Sociability;
     }
 }

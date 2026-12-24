@@ -5,7 +5,7 @@ using System.ComponentModel;
 using System.Globalization;
 using System.Linq;
 using System.Runtime.CompilerServices;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace PKHeX.WinForms;
 

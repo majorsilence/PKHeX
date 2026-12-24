@@ -1,9 +1,9 @@
 using System;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Imaging;
+using System.Drawing;
+using System.Drawing.Imaging;
 using System.IO;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 using PKHeX.Drawing;
 using static PKHeX.Core.SaveBlockAccessor9SV;

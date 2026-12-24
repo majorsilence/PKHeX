@@ -1,4 +1,4 @@
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.WinForms.Controls;
 
 namespace PKHeX.WinForms
@@ -115,7 +115,7 @@ namespace PKHeX.WinForms
             // 
             // PG_Editor
             // 
-            PG_Editor.BackColor = Majorsilence.Forms.SystemColors.Control;
+            PG_Editor.BackColor = System.Drawing.SystemColors.Control;
             PG_Editor.Dock = DockStyle.Fill;
             PG_Editor.Location = new System.Drawing.Point(0, 0);
             PG_Editor.Name = "PG_Editor";
@@ -150,10 +150,10 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.FlowLayoutPanel FLP_Blank;
-        private Majorsilence.Forms.Label L_Blank;
-        private Majorsilence.Forms.ComboBox CB_Blank;
-        private Majorsilence.Forms.Button B_Reset;
+        private System.Windows.Forms.FlowLayoutPanel FLP_Blank;
+        private System.Windows.Forms.Label L_Blank;
+        private System.Windows.Forms.ComboBox CB_Blank;
+        private System.Windows.Forms.Button B_Reset;
         private ListBox LB_Tabs;
         private SplitContainer splitContainer1;
         private PropertyGrid PG_Editor;

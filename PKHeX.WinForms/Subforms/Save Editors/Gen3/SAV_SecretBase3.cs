@@ -2,7 +2,7 @@ using PKHeX.Core;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 namespace PKHeX.WinForms;
 

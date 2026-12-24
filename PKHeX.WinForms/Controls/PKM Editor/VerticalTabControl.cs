@@ -1,8 +1,6 @@
 using System.Drawing;
-using SystemColors = Majorsilence.Forms.SystemColors;
-using Majorsilence.Forms.Drawing;
-using Majorsilence.Forms.Drawing.Drawing2D;
-using Majorsilence.Forms;
+using System.Drawing.Drawing2D;
+using System.Windows.Forms;
 using PKHeX.Drawing;
 using PKHeX.Drawing.PokeSprite;
 
@@ -32,7 +30,17 @@ public class VerticalTabControl : TabControl
             DrawTab(g, TabPages[i], i);
     }
 
-    private void DrawTab(Graphics g, TabPage page, int index)
+    // The shim paints tabs in a child strip that covers OnPaint, and offers each one here instead.
+    protected override void OnDrawItem(DrawItemEventArgs e) => DrawTab(e.Graphics, TabPages[e.Index], e.Index);
+
+    // WinForms measures side-aligned tabs rotated (width is the extent along the edge); the shim does not.
+    public new Size ItemSize
+    {
+        get => new(base.ItemSize.Height, base.ItemSize.Width);
+        set => base.ItemSize = new(value.Height, value.Width);
+    }
+
+    protected virtual void DrawTab(Graphics g, TabPage page, int index)
     {
         var bounds = GetTabRect(index);
 
@@ -89,6 +97,8 @@ public sealed class VerticalTabControlEntityEditor : VerticalTabControl
         for (int i = 0; i < TabCount; i++)
             DrawCustomTab(g, TabPages[i], i);
     }
+
+    protected override void DrawTab(Graphics g, TabPage page, int index) => DrawCustomTab(g, page, index);
 
     private void DrawCustomTab(Graphics g, TabPage page, int index)
     {

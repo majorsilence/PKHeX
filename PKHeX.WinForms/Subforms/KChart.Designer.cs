@@ -29,23 +29,23 @@ namespace PKHeX.WinForms
         private void InitializeComponent()
         {
             DGV = new PKHeX.WinForms.Controls.DoubleBufferedDataGridView();
-            d_Index = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            Sprite = new Majorsilence.Forms.DataGridViewImageColumn();
-            SpecName = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            New = new Majorsilence.Forms.DataGridViewCheckBoxColumn();
-            BST = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            CatchRate = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            Type1 = new Majorsilence.Forms.DataGridViewImageColumn();
-            Type2 = new Majorsilence.Forms.DataGridViewImageColumn();
-            HP = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            ATK = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            DEF = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            SPA = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            SPD = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            SPE = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            Ability0 = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            Ability1 = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            AbilityH = new Majorsilence.Forms.DataGridViewTextBoxColumn();
+            d_Index = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            Sprite = new System.Windows.Forms.DataGridViewImageColumn();
+            SpecName = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            New = new System.Windows.Forms.DataGridViewCheckBoxColumn();
+            BST = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            CatchRate = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            Type1 = new System.Windows.Forms.DataGridViewImageColumn();
+            Type2 = new System.Windows.Forms.DataGridViewImageColumn();
+            HP = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            ATK = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            DEF = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            SPA = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            SPD = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            SPE = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            Ability0 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            Ability1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            AbilityH = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(DGV)).BeginInit();
             SuspendLayout();
             // 
@@ -55,8 +55,8 @@ namespace PKHeX.WinForms
             DGV.AllowUserToDeleteRows = false;
             DGV.AllowUserToResizeColumns = false;
             DGV.AllowUserToResizeRows = false;
-            DGV.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            DGV.Columns.AddRange(new Majorsilence.Forms.DataGridViewColumn[] {
+            DGV.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            DGV.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             d_Index,
             Sprite,
             SpecName,
@@ -74,7 +74,7 @@ namespace PKHeX.WinForms
             Ability0,
             Ability1,
             AbilityH});
-            DGV.Dock = Majorsilence.Forms.DockStyle.Fill;
+            DGV.Dock = System.Windows.Forms.DockStyle.Fill;
             DGV.Location = new System.Drawing.Point(0, 0);
             DGV.Name = "DGV";
             DGV.Size = new System.Drawing.Size(1077, 615);
@@ -82,7 +82,7 @@ namespace PKHeX.WinForms
             // 
             // d_Index
             // 
-            d_Index.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            d_Index.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             d_Index.HeaderText = "Dex#";
             d_Index.Name = "d_Index";
             d_Index.ReadOnly = true;
@@ -90,7 +90,7 @@ namespace PKHeX.WinForms
             // 
             // Sprite
             // 
-            Sprite.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            Sprite.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             Sprite.HeaderText = "Sprite";
             Sprite.Name = "Sprite";
             Sprite.ReadOnly = true;
@@ -98,7 +98,7 @@ namespace PKHeX.WinForms
             // 
             // SpecName
             // 
-            SpecName.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            SpecName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             SpecName.HeaderText = "Name";
             SpecName.Name = "SpecName";
             SpecName.ReadOnly = true;
@@ -106,7 +106,7 @@ namespace PKHeX.WinForms
             // 
             // New
             // 
-            New.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            New.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             New.HeaderText = "Native";
             New.Name = "New";
             New.ReadOnly = true;
@@ -114,7 +114,7 @@ namespace PKHeX.WinForms
             // 
             // BST
             // 
-            BST.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            BST.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             BST.HeaderText = "BST";
             BST.Name = "BST";
             BST.ReadOnly = true;
@@ -129,7 +129,7 @@ namespace PKHeX.WinForms
             // 
             // Type1
             // 
-            Type1.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            Type1.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             Type1.HeaderText = "Type1";
             Type1.Name = "Type1";
             Type1.ReadOnly = true;
@@ -137,7 +137,7 @@ namespace PKHeX.WinForms
             // 
             // Type2
             // 
-            Type2.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            Type2.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             Type2.HeaderText = "Type2";
             Type2.Name = "Type2";
             Type2.ReadOnly = true;
@@ -145,7 +145,7 @@ namespace PKHeX.WinForms
             // 
             // HP
             // 
-            HP.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            HP.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             HP.HeaderText = "HP";
             HP.Name = "HP";
             HP.ReadOnly = true;
@@ -153,7 +153,7 @@ namespace PKHeX.WinForms
             // 
             // ATK
             // 
-            ATK.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            ATK.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             ATK.HeaderText = "ATK";
             ATK.Name = "ATK";
             ATK.ReadOnly = true;
@@ -161,7 +161,7 @@ namespace PKHeX.WinForms
             // 
             // DEF
             // 
-            DEF.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            DEF.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             DEF.HeaderText = "DEF";
             DEF.Name = "DEF";
             DEF.ReadOnly = true;
@@ -169,7 +169,7 @@ namespace PKHeX.WinForms
             // 
             // SPA
             // 
-            SPA.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            SPA.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             SPA.HeaderText = "SPA";
             SPA.Name = "SPA";
             SPA.ReadOnly = true;
@@ -177,7 +177,7 @@ namespace PKHeX.WinForms
             // 
             // SPD
             // 
-            SPD.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            SPD.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             SPD.HeaderText = "SPD";
             SPD.Name = "SPD";
             SPD.ReadOnly = true;
@@ -185,7 +185,7 @@ namespace PKHeX.WinForms
             // 
             // SPE
             // 
-            SPE.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            SPE.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             SPE.HeaderText = "SPE";
             SPE.Name = "SPE";
             SPE.ReadOnly = true;
@@ -193,7 +193,7 @@ namespace PKHeX.WinForms
             // 
             // Ability0
             // 
-            Ability0.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            Ability0.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             Ability0.HeaderText = "Ability 1";
             Ability0.Name = "Ability0";
             Ability0.ReadOnly = true;
@@ -201,7 +201,7 @@ namespace PKHeX.WinForms
             // 
             // Ability1
             // 
-            Ability1.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            Ability1.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             Ability1.HeaderText = "Ability 2";
             Ability1.Name = "Ability1";
             Ability1.ReadOnly = true;
@@ -209,7 +209,7 @@ namespace PKHeX.WinForms
             // 
             // AbilityH
             // 
-            AbilityH.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            AbilityH.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             AbilityH.HeaderText = "Hidden Ability";
             AbilityH.Name = "AbilityH";
             AbilityH.ReadOnly = true;
@@ -217,7 +217,7 @@ namespace PKHeX.WinForms
             // 
             // KChart
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(1077, 615);
             Controls.Add(DGV);
             MinimumSize = new System.Drawing.Size(1093, 654);
@@ -230,22 +230,22 @@ namespace PKHeX.WinForms
 
         #endregion
         private PKHeX.WinForms.Controls.DoubleBufferedDataGridView DGV;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn d_Index;
-        private Majorsilence.Forms.DataGridViewImageColumn Sprite;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn SpecName;
-        private Majorsilence.Forms.DataGridViewCheckBoxColumn New;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn BST;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn CatchRate;
-        private Majorsilence.Forms.DataGridViewImageColumn Type1;
-        private Majorsilence.Forms.DataGridViewImageColumn Type2;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn HP;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn ATK;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn DEF;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn SPA;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn SPD;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn SPE;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn Ability0;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn Ability1;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn AbilityH;
+        private System.Windows.Forms.DataGridViewTextBoxColumn d_Index;
+        private System.Windows.Forms.DataGridViewImageColumn Sprite;
+        private System.Windows.Forms.DataGridViewTextBoxColumn SpecName;
+        private System.Windows.Forms.DataGridViewCheckBoxColumn New;
+        private System.Windows.Forms.DataGridViewTextBoxColumn BST;
+        private System.Windows.Forms.DataGridViewTextBoxColumn CatchRate;
+        private System.Windows.Forms.DataGridViewImageColumn Type1;
+        private System.Windows.Forms.DataGridViewImageColumn Type2;
+        private System.Windows.Forms.DataGridViewTextBoxColumn HP;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ATK;
+        private System.Windows.Forms.DataGridViewTextBoxColumn DEF;
+        private System.Windows.Forms.DataGridViewTextBoxColumn SPA;
+        private System.Windows.Forms.DataGridViewTextBoxColumn SPD;
+        private System.Windows.Forms.DataGridViewTextBoxColumn SPE;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Ability0;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Ability1;
+        private System.Windows.Forms.DataGridViewTextBoxColumn AbilityH;
     }
 }

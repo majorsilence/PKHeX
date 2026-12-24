@@ -1,7 +1,7 @@
 using System;
 using System.Drawing;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 
 namespace PKHeX.WinForms;

@@ -30,24 +30,24 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Save = new Majorsilence.Forms.Button();
-            B_Cancel = new Majorsilence.Forms.Button();
-            B_None = new Majorsilence.Forms.Button();
-            B_All = new Majorsilence.Forms.Button();
-            HasFlag = new Majorsilence.Forms.DataGridViewCheckBoxColumn();
-            Index = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            Type = new Majorsilence.Forms.DataGridViewImageColumn();
-            TypeInt = new Majorsilence.Forms.DataGridViewTextBoxColumn();
-            MoveName = new Majorsilence.Forms.DataGridViewTextBoxColumn();
+            B_Save = new System.Windows.Forms.Button();
+            B_Cancel = new System.Windows.Forms.Button();
+            B_None = new System.Windows.Forms.Button();
+            B_All = new System.Windows.Forms.Button();
+            HasFlag = new System.Windows.Forms.DataGridViewCheckBoxColumn();
+            Index = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            Type = new System.Windows.Forms.DataGridViewImageColumn();
+            TypeInt = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            MoveName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             dgv = new DoubleBufferedDataGridView();
             ((System.ComponentModel.ISupportInitialize)dgv).BeginInit();
             SuspendLayout();
             // 
             // B_Save
             // 
-            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             B_Save.Location = new System.Drawing.Point(126, 401);
-            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(105, 27);
             B_Save.TabIndex = 1;
@@ -57,9 +57,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             B_Cancel.Location = new System.Drawing.Point(14, 401);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(105, 27);
             B_Cancel.TabIndex = 2;
@@ -69,9 +69,9 @@ namespace PKHeX.WinForms
             // 
             // B_None
             // 
-            B_None.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            B_None.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             B_None.Location = new System.Drawing.Point(126, 368);
-            B_None.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_None.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_None.Name = "B_None";
             B_None.Size = new System.Drawing.Size(105, 27);
             B_None.TabIndex = 5;
@@ -81,9 +81,9 @@ namespace PKHeX.WinForms
             // 
             // B_All
             // 
-            B_All.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left;
+            B_All.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left;
             B_All.Location = new System.Drawing.Point(14, 368);
-            B_All.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_All.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_All.Name = "B_All";
             B_All.Size = new System.Drawing.Size(105, 27);
             B_All.TabIndex = 4;
@@ -97,16 +97,16 @@ namespace PKHeX.WinForms
             dgv.AllowUserToDeleteRows = false;
             dgv.AllowUserToResizeColumns = false;
             dgv.AllowUserToResizeRows = false;
-            dgv.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            dgv.ColumnHeadersBorderStyle = Majorsilence.Forms.DataGridViewHeaderBorderStyle.Single;
-            dgv.ColumnHeadersHeightSizeMode = Majorsilence.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgv.Columns.AddRange(new Majorsilence.Forms.DataGridViewColumn[] { HasFlag, Index, Type, TypeInt, MoveName });
-            dgv.EditMode = Majorsilence.Forms.DataGridViewEditMode.EditOnEnter;
+            dgv.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            dgv.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
+            dgv.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgv.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] { HasFlag, Index, Type, TypeInt, MoveName });
+            dgv.EditMode = System.Windows.Forms.DataGridViewEditMode.EditOnEnter;
             dgv.Location = new System.Drawing.Point(3, 1);
             dgv.MultiSelect = false;
             dgv.Name = "dgv";
             dgv.RowHeadersVisible = false;
-            dgv.SelectionMode = Majorsilence.Forms.DataGridViewSelectionMode.FullRowSelect;
+            dgv.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             dgv.ShowEditingIcon = false;
             dgv.Size = new System.Drawing.Size(243, 362);
             dgv.TabIndex = 6;
@@ -116,18 +116,18 @@ namespace PKHeX.WinForms
             // 
             // HasFlag
             // 
-            HasFlag.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            HasFlag.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             HasFlag.Frozen = true;
             HasFlag.HeaderText = "";
             HasFlag.Name = "HasFlag";
             HasFlag.ReadOnly = true;
-            HasFlag.Resizable = Majorsilence.Forms.DataGridViewTriState.False;
-            HasFlag.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.Automatic;
+            HasFlag.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            HasFlag.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
             HasFlag.Width = 19;
             // 
             // Index
             // 
-            Index.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.AllCells;
+            Index.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
             Index.HeaderText = "";
             Index.Name = "Index";
             Index.ReadOnly = true;
@@ -135,13 +135,13 @@ namespace PKHeX.WinForms
             // 
             // Type
             // 
-            Type.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.DisplayedCellsExceptHeader;
+            Type.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.DisplayedCellsExceptHeader;
             Type.HeaderText = "";
-            Type.ImageLayout = Majorsilence.Forms.DataGridViewImageCellLayout.Zoom;
+            Type.ImageLayout = System.Windows.Forms.DataGridViewImageCellLayout.Zoom;
             Type.Name = "Type";
             Type.ReadOnly = true;
-            Type.Resizable = Majorsilence.Forms.DataGridViewTriState.False;
-            Type.SortMode = Majorsilence.Forms.DataGridViewColumnSortMode.Programmatic;
+            Type.Resizable = System.Windows.Forms.DataGridViewTriState.False;
+            Type.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Programmatic;
             Type.Width = 5;
             // 
             // TypeInt
@@ -153,14 +153,14 @@ namespace PKHeX.WinForms
             // 
             // MoveName
             // 
-            MoveName.AutoSizeMode = Majorsilence.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            MoveName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
             MoveName.HeaderText = "";
             MoveName.Name = "MoveName";
             MoveName.ReadOnly = true;
             // 
             // TechRecordEditor
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(248, 441);
             Controls.Add(dgv);
             Controls.Add(B_None);
@@ -168,27 +168,27 @@ namespace PKHeX.WinForms
             Controls.Add(B_Cancel);
             Controls.Add(B_Save);
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             MinimumSize = new System.Drawing.Size(264, 480);
             Name = "TechRecordEditor";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "TR Relearn Editor";
             ((System.ComponentModel.ISupportInitialize)dgv).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.Button B_None;
-        private Majorsilence.Forms.Button B_All;
-        private Majorsilence.Forms.DataGridViewCheckBoxColumn HasFlag;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.Button B_None;
+        private System.Windows.Forms.Button B_All;
+        private System.Windows.Forms.DataGridViewCheckBoxColumn HasFlag;
         private DoubleBufferedDataGridView dgv;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn Index;
-        private Majorsilence.Forms.DataGridViewImageColumn Type;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn TypeInt;
-        private Majorsilence.Forms.DataGridViewTextBoxColumn MoveName;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Index;
+        private System.Windows.Forms.DataGridViewImageColumn Type;
+        private System.Windows.Forms.DataGridViewTextBoxColumn TypeInt;
+        private System.Windows.Forms.DataGridViewTextBoxColumn MoveName;
     }
 }

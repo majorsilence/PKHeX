@@ -1,7 +1,7 @@
 using System;
 using System.IO;
 using System.Threading;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 
 #if !DEBUG
@@ -34,6 +34,7 @@ internal static class Program
         AppDomain.CurrentDomain.UnhandledException += CurrentDomain_UnhandledException;
 #endif
         Application.EnableVisualStyles();
+        System.Windows.Forms.Application.SetDefaultFont (new System.Drawing.Font ("Microsoft Sans Serif", 8.25f));
         Application.SetCompatibleTextRenderingDefault(false);
         Settings = PKHeXSettings.GetSettings(PathConfig);
 

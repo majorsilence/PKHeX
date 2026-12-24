@@ -1,6 +1,6 @@
 using System;
 using System.Diagnostics;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 
 using PKHeX.Core;
 using PKHeX.WinForms.Controls;

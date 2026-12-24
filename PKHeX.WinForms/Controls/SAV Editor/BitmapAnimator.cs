@@ -1,10 +1,9 @@
 using System;
 using System.Buffers;
 using System.Drawing;
-using Majorsilence.Forms.Drawing;
 using System.Threading;
 using System.Timers;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Drawing;
 using Timer = System.Timers.Timer;
 

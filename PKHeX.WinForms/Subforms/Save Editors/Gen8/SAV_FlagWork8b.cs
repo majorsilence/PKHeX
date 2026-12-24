@@ -1,7 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Linq;
-using Majorsilence.Forms;
+using System.Windows.Forms;
 using PKHeX.Core;
 using static PKHeX.Core.GameVersion;
 

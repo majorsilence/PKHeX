@@ -30,26 +30,26 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            LB_DataEntry = new Majorsilence.Forms.ListBox();
-            RTB_Team = new Majorsilence.Forms.RichTextBox();
-            B_Close = new Majorsilence.Forms.Button();
-            PB_Sprite = new Majorsilence.Forms.PictureBox();
-            NUP_PartyIndex = new Majorsilence.Forms.NumericUpDown();
-            L_PartyNum = new Majorsilence.Forms.Label();
-            CB_Species = new Majorsilence.Forms.ComboBox();
-            Label_Species = new Majorsilence.Forms.Label();
-            CHK_Nicknamed = new Majorsilence.Forms.CheckBox();
+            LB_DataEntry = new System.Windows.Forms.ListBox();
+            RTB_Team = new System.Windows.Forms.RichTextBox();
+            B_Close = new System.Windows.Forms.Button();
+            PB_Sprite = new System.Windows.Forms.PictureBox();
+            NUP_PartyIndex = new System.Windows.Forms.NumericUpDown();
+            L_PartyNum = new System.Windows.Forms.Label();
+            CB_Species = new System.Windows.Forms.ComboBox();
+            Label_Species = new System.Windows.Forms.Label();
+            CHK_Nicknamed = new System.Windows.Forms.CheckBox();
             TB_Nickname = new PKHeX.WinForms.Controls.RenderedString();
-            B_Cancel = new Majorsilence.Forms.Button();
-            L_Level = new Majorsilence.Forms.Label();
-            B_Delete = new Majorsilence.Forms.Button();
-            GB_Entry = new Majorsilence.Forms.GroupBox();
-            B_ClearSlot = new Majorsilence.Forms.Button();
-            NUD_Level = new Majorsilence.Forms.NumericUpDown();
-            B_SetParty = new Majorsilence.Forms.Button();
-            NUD_Clears = new Majorsilence.Forms.NumericUpDown();
-            L_Clears = new Majorsilence.Forms.Label();
-            B_ClearAll = new Majorsilence.Forms.Button();
+            B_Cancel = new System.Windows.Forms.Button();
+            L_Level = new System.Windows.Forms.Label();
+            B_Delete = new System.Windows.Forms.Button();
+            GB_Entry = new System.Windows.Forms.GroupBox();
+            B_ClearSlot = new System.Windows.Forms.Button();
+            NUD_Level = new System.Windows.Forms.NumericUpDown();
+            B_SetParty = new System.Windows.Forms.Button();
+            NUD_Clears = new System.Windows.Forms.NumericUpDown();
+            L_Clears = new System.Windows.Forms.Label();
+            B_ClearAll = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)PB_Sprite).BeginInit();
             ((System.ComponentModel.ISupportInitialize)NUP_PartyIndex).BeginInit();
             GB_Entry.SuspendLayout();
@@ -59,10 +59,10 @@ namespace PKHeX.WinForms
             // 
             // LB_DataEntry
             // 
-            LB_DataEntry.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            LB_DataEntry.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             LB_DataEntry.FormattingEnabled = true;
             LB_DataEntry.Location = new System.Drawing.Point(8, 14);
-            LB_DataEntry.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            LB_DataEntry.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             LB_DataEntry.Name = "LB_DataEntry";
             LB_DataEntry.Size = new System.Drawing.Size(120, 319);
             LB_DataEntry.TabIndex = 0;
@@ -70,10 +70,10 @@ namespace PKHeX.WinForms
             // 
             // RTB_Team
             // 
-            RTB_Team.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
-            RTB_Team.Font = new Majorsilence.Forms.Drawing.Font("Microsoft Sans Serif", 8.25F);
+            RTB_Team.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
+            RTB_Team.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F);
             RTB_Team.Location = new System.Drawing.Point(136, 14);
-            RTB_Team.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            RTB_Team.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             RTB_Team.Name = "RTB_Team";
             RTB_Team.ReadOnly = true;
             RTB_Team.Size = new System.Drawing.Size(204, 183);
@@ -83,9 +83,9 @@ namespace PKHeX.WinForms
             // 
             // B_Close
             // 
-            B_Close.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Close.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Close.Location = new System.Drawing.Point(536, 302);
-            B_Close.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Close.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Close.Name = "B_Close";
             B_Close.Size = new System.Drawing.Size(88, 32);
             B_Close.TabIndex = 3;
@@ -95,19 +95,19 @@ namespace PKHeX.WinForms
             // 
             // PB_Sprite
             // 
-            PB_Sprite.BorderStyle = Majorsilence.Forms.BorderStyle.FixedSingle;
+            PB_Sprite.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             PB_Sprite.Location = new System.Drawing.Point(183, 108);
-            PB_Sprite.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            PB_Sprite.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             PB_Sprite.Name = "PB_Sprite";
             PB_Sprite.Size = new System.Drawing.Size(81, 67);
-            PB_Sprite.SizeMode = Majorsilence.Forms.PictureBoxSizeMode.CenterImage;
+            PB_Sprite.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
             PB_Sprite.TabIndex = 31;
             PB_Sprite.TabStop = false;
             // 
             // NUP_PartyIndex
             // 
             NUP_PartyIndex.Location = new System.Drawing.Point(120, 25);
-            NUP_PartyIndex.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            NUP_PartyIndex.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             NUP_PartyIndex.Maximum = new decimal(new int[] { 6, 0, 0, 0 });
             NUP_PartyIndex.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             NUP_PartyIndex.Name = "NUP_PartyIndex";
@@ -119,20 +119,20 @@ namespace PKHeX.WinForms
             // L_PartyNum
             // 
             L_PartyNum.Location = new System.Drawing.Point(12, 24);
-            L_PartyNum.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_PartyNum.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_PartyNum.Name = "L_PartyNum";
             L_PartyNum.Size = new System.Drawing.Size(100, 20);
             L_PartyNum.TabIndex = 33;
             L_PartyNum.Text = "Party Index:";
-            L_PartyNum.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_PartyNum.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // CB_Species
             // 
-            CB_Species.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.SuggestAppend;
-            CB_Species.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Species.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.SuggestAppend;
+            CB_Species.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Species.FormattingEnabled = true;
             CB_Species.Location = new System.Drawing.Point(120, 53);
-            CB_Species.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CB_Species.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CB_Species.Name = "CB_Species";
             CB_Species.Size = new System.Drawing.Size(144, 23);
             CB_Species.TabIndex = 35;
@@ -141,31 +141,31 @@ namespace PKHeX.WinForms
             // Label_Species
             // 
             Label_Species.Location = new System.Drawing.Point(51, 56);
-            Label_Species.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            Label_Species.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             Label_Species.Name = "Label_Species";
             Label_Species.Size = new System.Drawing.Size(61, 15);
             Label_Species.TabIndex = 34;
             Label_Species.Text = "Species:";
-            Label_Species.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            Label_Species.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // CHK_Nicknamed
             // 
             CHK_Nicknamed.Location = new System.Drawing.Point(16, 82);
-            CHK_Nicknamed.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            CHK_Nicknamed.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             CHK_Nicknamed.Name = "CHK_Nicknamed";
             CHK_Nicknamed.Size = new System.Drawing.Size(96, 20);
             CHK_Nicknamed.TabIndex = 36;
             CHK_Nicknamed.Text = "Nickname:";
-            CHK_Nicknamed.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            CHK_Nicknamed.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             CHK_Nicknamed.UseVisualStyleBackColor = true;
             CHK_Nicknamed.CheckedChanged += UpdateNickname;
             // 
             // TB_Nickname
             // 
-            TB_Nickname.BorderStyle = Majorsilence.Forms.BorderStyle.FixedSingle;
+            TB_Nickname.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             TB_Nickname.DisplayContext = EntityContext.Gen1;
             TB_Nickname.Location = new System.Drawing.Point(120, 82);
-            TB_Nickname.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            TB_Nickname.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             TB_Nickname.MaxLength = 12;
             TB_Nickname.Name = "TB_Nickname";
             TB_Nickname.Size = new System.Drawing.Size(144, 20);
@@ -176,9 +176,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(440, 302);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 32);
             B_Cancel.TabIndex = 71;
@@ -190,7 +190,7 @@ namespace PKHeX.WinForms
             // 
             L_Level.AutoSize = true;
             L_Level.Location = new System.Drawing.Point(179, 31);
-            L_Level.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Level.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Level.Name = "L_Level";
             L_Level.Size = new System.Drawing.Size(37, 15);
             L_Level.TabIndex = 78;
@@ -199,7 +199,7 @@ namespace PKHeX.WinForms
             // B_Delete
             // 
             B_Delete.Location = new System.Drawing.Point(136, 203);
-            B_Delete.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Delete.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Delete.Name = "B_Delete";
             B_Delete.Size = new System.Drawing.Size(136, 32);
             B_Delete.TabIndex = 80;
@@ -220,9 +220,9 @@ namespace PKHeX.WinForms
             GB_Entry.Controls.Add(TB_Nickname);
             GB_Entry.Controls.Add(CHK_Nicknamed);
             GB_Entry.Location = new System.Drawing.Point(349, 12);
-            GB_Entry.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            GB_Entry.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             GB_Entry.Name = "GB_Entry";
-            GB_Entry.Padding = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            GB_Entry.Padding = new System.Windows.Forms.Padding(4, 3, 4, 3);
             GB_Entry.Size = new System.Drawing.Size(280, 185);
             GB_Entry.TabIndex = 81;
             GB_Entry.TabStop = false;
@@ -231,7 +231,7 @@ namespace PKHeX.WinForms
             // B_ClearSlot
             // 
             B_ClearSlot.Location = new System.Drawing.Point(8, 143);
-            B_ClearSlot.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_ClearSlot.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_ClearSlot.Name = "B_ClearSlot";
             B_ClearSlot.Size = new System.Drawing.Size(136, 32);
             B_ClearSlot.TabIndex = 83;
@@ -251,7 +251,7 @@ namespace PKHeX.WinForms
             // B_SetParty
             // 
             B_SetParty.Location = new System.Drawing.Point(136, 263);
-            B_SetParty.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_SetParty.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_SetParty.Name = "B_SetParty";
             B_SetParty.Size = new System.Drawing.Size(136, 32);
             B_SetParty.TabIndex = 82;
@@ -270,17 +270,17 @@ namespace PKHeX.WinForms
             // L_Clears
             // 
             L_Clears.Location = new System.Drawing.Point(278, 306);
-            L_Clears.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_Clears.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_Clears.Name = "L_Clears";
             L_Clears.Size = new System.Drawing.Size(64, 24);
             L_Clears.TabIndex = 84;
             L_Clears.Text = "Teams:";
-            L_Clears.TextAlign = Majorsilence.Forms.ContentAlignment.MiddleRight;
+            L_Clears.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // B_ClearAll
             // 
             B_ClearAll.Location = new System.Drawing.Point(136, 301);
-            B_ClearAll.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_ClearAll.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_ClearAll.Name = "B_ClearAll";
             B_ClearAll.Size = new System.Drawing.Size(136, 32);
             B_ClearAll.TabIndex = 86;
@@ -290,7 +290,7 @@ namespace PKHeX.WinForms
             // 
             // SAV_HallOfFame1
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(637, 342);
             Controls.Add(B_ClearAll);
             Controls.Add(L_Clears);
@@ -302,13 +302,13 @@ namespace PKHeX.WinForms
             Controls.Add(RTB_Team);
             Controls.Add(LB_DataEntry);
             Controls.Add(GB_Entry);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_HallOfFame1";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Hall of Fame Viewer";
             ((System.ComponentModel.ISupportInitialize)PB_Sprite).EndInit();
             ((System.ComponentModel.ISupportInitialize)NUP_PartyIndex).EndInit();
@@ -321,25 +321,25 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.ListBox LB_DataEntry;
-        private Majorsilence.Forms.RichTextBox RTB_Team;
-        private Majorsilence.Forms.Button B_Close;
-        private Majorsilence.Forms.PictureBox PB_Sprite;
-        private Majorsilence.Forms.NumericUpDown NUP_PartyIndex;
-        private Majorsilence.Forms.Label L_PartyNum;
-        public Majorsilence.Forms.ComboBox CB_Species;
-        private Majorsilence.Forms.Label Label_Species;
-        private Majorsilence.Forms.CheckBox CHK_Nicknamed;
+        private System.Windows.Forms.ListBox LB_DataEntry;
+        private System.Windows.Forms.RichTextBox RTB_Team;
+        private System.Windows.Forms.Button B_Close;
+        private System.Windows.Forms.PictureBox PB_Sprite;
+        private System.Windows.Forms.NumericUpDown NUP_PartyIndex;
+        private System.Windows.Forms.Label L_PartyNum;
+        public System.Windows.Forms.ComboBox CB_Species;
+        private System.Windows.Forms.Label Label_Species;
+        private System.Windows.Forms.CheckBox CHK_Nicknamed;
         public PKHeX.WinForms.Controls.RenderedString TB_Nickname;
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.Label L_Level;
-        private Majorsilence.Forms.Button B_Delete;
-        private Majorsilence.Forms.GroupBox GB_Entry;
-        private Majorsilence.Forms.NumericUpDown NUD_Level;
-        private Majorsilence.Forms.Button B_SetParty;
-        private Majorsilence.Forms.Button B_ClearSlot;
-        private Majorsilence.Forms.NumericUpDown NUD_Clears;
-        private Majorsilence.Forms.Label L_Clears;
-        private Majorsilence.Forms.Button B_ClearAll;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.Label L_Level;
+        private System.Windows.Forms.Button B_Delete;
+        private System.Windows.Forms.GroupBox GB_Entry;
+        private System.Windows.Forms.NumericUpDown NUD_Level;
+        private System.Windows.Forms.Button B_SetParty;
+        private System.Windows.Forms.Button B_ClearSlot;
+        private System.Windows.Forms.NumericUpDown NUD_Clears;
+        private System.Windows.Forms.Label L_Clears;
+        private System.Windows.Forms.Button B_ClearAll;
     }
 }

@@ -1,4 +1,4 @@
-namespace PKHeX.WinForms
+﻿namespace PKHeX.WinForms
 {
     partial class SAV_PokedexSM
     {
@@ -29,45 +29,45 @@ namespace PKHeX.WinForms
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            B_Cancel = new Majorsilence.Forms.Button();
-            LB_Species = new Majorsilence.Forms.ListBox();
-            CHK_P1 = new Majorsilence.Forms.CheckBox();
-            CHK_P2 = new Majorsilence.Forms.CheckBox();
-            CHK_P3 = new Majorsilence.Forms.CheckBox();
-            CHK_P4 = new Majorsilence.Forms.CheckBox();
-            CHK_P5 = new Majorsilence.Forms.CheckBox();
-            CHK_P6 = new Majorsilence.Forms.CheckBox();
-            CHK_P7 = new Majorsilence.Forms.CheckBox();
-            CHK_P8 = new Majorsilence.Forms.CheckBox();
-            CHK_P9 = new Majorsilence.Forms.CheckBox();
-            CHK_L7 = new Majorsilence.Forms.CheckBox();
-            CHK_L6 = new Majorsilence.Forms.CheckBox();
-            CHK_L5 = new Majorsilence.Forms.CheckBox();
-            CHK_L4 = new Majorsilence.Forms.CheckBox();
-            CHK_L3 = new Majorsilence.Forms.CheckBox();
-            CHK_L2 = new Majorsilence.Forms.CheckBox();
-            CHK_L1 = new Majorsilence.Forms.CheckBox();
-            L_goto = new Majorsilence.Forms.Label();
-            CB_Species = new Majorsilence.Forms.ComboBox();
-            B_GiveAll = new Majorsilence.Forms.Button();
-            B_Save = new Majorsilence.Forms.Button();
-            B_Modify = new Majorsilence.Forms.Button();
-            GB_Language = new Majorsilence.Forms.GroupBox();
-            CHK_L9 = new Majorsilence.Forms.CheckBox();
-            CHK_L8 = new Majorsilence.Forms.CheckBox();
-            GB_Encountered = new Majorsilence.Forms.GroupBox();
-            GB_Owned = new Majorsilence.Forms.GroupBox();
-            GB_Displayed = new Majorsilence.Forms.GroupBox();
-            modifyMenu = new Majorsilence.Forms.ContextMenuStrip(components);
-            mnuSeenNone = new Majorsilence.Forms.ToolStripMenuItem();
-            mnuSeenAll = new Majorsilence.Forms.ToolStripMenuItem();
-            mnuCaughtNone = new Majorsilence.Forms.ToolStripMenuItem();
-            mnuCaughtAll = new Majorsilence.Forms.ToolStripMenuItem();
-            mnuComplete = new Majorsilence.Forms.ToolStripMenuItem();
-            mnuFormNone = new Majorsilence.Forms.ToolStripMenuItem();
-            mnuForm1 = new Majorsilence.Forms.ToolStripMenuItem();
-            mnuFormAll = new Majorsilence.Forms.ToolStripMenuItem();
-            LB_Forms = new Majorsilence.Forms.ListBox();
+            B_Cancel = new System.Windows.Forms.Button();
+            LB_Species = new System.Windows.Forms.ListBox();
+            CHK_P1 = new System.Windows.Forms.CheckBox();
+            CHK_P2 = new System.Windows.Forms.CheckBox();
+            CHK_P3 = new System.Windows.Forms.CheckBox();
+            CHK_P4 = new System.Windows.Forms.CheckBox();
+            CHK_P5 = new System.Windows.Forms.CheckBox();
+            CHK_P6 = new System.Windows.Forms.CheckBox();
+            CHK_P7 = new System.Windows.Forms.CheckBox();
+            CHK_P8 = new System.Windows.Forms.CheckBox();
+            CHK_P9 = new System.Windows.Forms.CheckBox();
+            CHK_L7 = new System.Windows.Forms.CheckBox();
+            CHK_L6 = new System.Windows.Forms.CheckBox();
+            CHK_L5 = new System.Windows.Forms.CheckBox();
+            CHK_L4 = new System.Windows.Forms.CheckBox();
+            CHK_L3 = new System.Windows.Forms.CheckBox();
+            CHK_L2 = new System.Windows.Forms.CheckBox();
+            CHK_L1 = new System.Windows.Forms.CheckBox();
+            L_goto = new System.Windows.Forms.Label();
+            CB_Species = new System.Windows.Forms.ComboBox();
+            B_GiveAll = new System.Windows.Forms.Button();
+            B_Save = new System.Windows.Forms.Button();
+            B_Modify = new System.Windows.Forms.Button();
+            GB_Language = new System.Windows.Forms.GroupBox();
+            CHK_L9 = new System.Windows.Forms.CheckBox();
+            CHK_L8 = new System.Windows.Forms.CheckBox();
+            GB_Encountered = new System.Windows.Forms.GroupBox();
+            GB_Owned = new System.Windows.Forms.GroupBox();
+            GB_Displayed = new System.Windows.Forms.GroupBox();
+            modifyMenu = new System.Windows.Forms.ContextMenuStrip(components);
+            mnuSeenNone = new System.Windows.Forms.ToolStripMenuItem();
+            mnuSeenAll = new System.Windows.Forms.ToolStripMenuItem();
+            mnuCaughtNone = new System.Windows.Forms.ToolStripMenuItem();
+            mnuCaughtAll = new System.Windows.Forms.ToolStripMenuItem();
+            mnuComplete = new System.Windows.Forms.ToolStripMenuItem();
+            mnuFormNone = new System.Windows.Forms.ToolStripMenuItem();
+            mnuForm1 = new System.Windows.Forms.ToolStripMenuItem();
+            mnuFormAll = new System.Windows.Forms.ToolStripMenuItem();
+            LB_Forms = new System.Windows.Forms.ListBox();
             GB_Language.SuspendLayout();
             GB_Encountered.SuspendLayout();
             GB_Owned.SuspendLayout();
@@ -77,9 +77,9 @@ namespace PKHeX.WinForms
             // 
             // B_Cancel
             // 
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(285, 301);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(93, 26);
             B_Cancel.TabIndex = 0;
@@ -92,7 +92,7 @@ namespace PKHeX.WinForms
             LB_Species.FormattingEnabled = true;
             LB_Species.ItemHeight = 15;
             LB_Species.Location = new System.Drawing.Point(14, 46);
-            LB_Species.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            LB_Species.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             LB_Species.Name = "LB_Species";
             LB_Species.Size = new System.Drawing.Size(186, 199);
             LB_Species.TabIndex = 2;
@@ -102,7 +102,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P1.AutoSize = true;
             CHK_P1.Location = new System.Drawing.Point(21, 18);
-            CHK_P1.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P1.Name = "CHK_P1";
             CHK_P1.Size = new System.Drawing.Size(64, 19);
             CHK_P1.TabIndex = 3;
@@ -113,7 +113,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P2.AutoSize = true;
             CHK_P2.Location = new System.Drawing.Point(7, 29);
-            CHK_P2.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P2.Name = "CHK_P2";
             CHK_P2.Size = new System.Drawing.Size(52, 19);
             CHK_P2.TabIndex = 4;
@@ -125,7 +125,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P3.AutoSize = true;
             CHK_P3.Location = new System.Drawing.Point(7, 49);
-            CHK_P3.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P3.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P3.Name = "CHK_P3";
             CHK_P3.Size = new System.Drawing.Size(64, 19);
             CHK_P3.TabIndex = 5;
@@ -137,7 +137,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P4.AutoSize = true;
             CHK_P4.Location = new System.Drawing.Point(7, 69);
-            CHK_P4.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P4.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P4.Name = "CHK_P4";
             CHK_P4.Size = new System.Drawing.Size(84, 19);
             CHK_P4.TabIndex = 6;
@@ -149,7 +149,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P5.AutoSize = true;
             CHK_P5.Location = new System.Drawing.Point(7, 89);
-            CHK_P5.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P5.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P5.Name = "CHK_P5";
             CHK_P5.Size = new System.Drawing.Size(96, 19);
             CHK_P5.TabIndex = 7;
@@ -161,7 +161,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P6.AutoSize = true;
             CHK_P6.Location = new System.Drawing.Point(7, 29);
-            CHK_P6.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P6.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P6.Name = "CHK_P6";
             CHK_P6.Size = new System.Drawing.Size(52, 19);
             CHK_P6.TabIndex = 8;
@@ -173,7 +173,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P7.AutoSize = true;
             CHK_P7.Location = new System.Drawing.Point(7, 49);
-            CHK_P7.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P7.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P7.Name = "CHK_P7";
             CHK_P7.Size = new System.Drawing.Size(64, 19);
             CHK_P7.TabIndex = 9;
@@ -185,7 +185,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P8.AutoSize = true;
             CHK_P8.Location = new System.Drawing.Point(7, 69);
-            CHK_P8.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P8.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P8.Name = "CHK_P8";
             CHK_P8.Size = new System.Drawing.Size(84, 19);
             CHK_P8.TabIndex = 10;
@@ -197,7 +197,7 @@ namespace PKHeX.WinForms
             // 
             CHK_P9.AutoSize = true;
             CHK_P9.Location = new System.Drawing.Point(7, 89);
-            CHK_P9.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_P9.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_P9.Name = "CHK_P9";
             CHK_P9.Size = new System.Drawing.Size(96, 19);
             CHK_P9.TabIndex = 11;
@@ -209,7 +209,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L7.AutoSize = true;
             CHK_L7.Location = new System.Drawing.Point(21, 135);
-            CHK_L7.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L7.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L7.Name = "CHK_L7";
             CHK_L7.Size = new System.Drawing.Size(63, 19);
             CHK_L7.TabIndex = 19;
@@ -220,7 +220,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L6.AutoSize = true;
             CHK_L6.Location = new System.Drawing.Point(21, 116);
-            CHK_L6.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L6.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L6.Name = "CHK_L6";
             CHK_L6.Size = new System.Drawing.Size(67, 19);
             CHK_L6.TabIndex = 18;
@@ -231,7 +231,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L5.AutoSize = true;
             CHK_L5.Location = new System.Drawing.Point(21, 96);
-            CHK_L5.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L5.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L5.Name = "CHK_L5";
             CHK_L5.Size = new System.Drawing.Size(68, 19);
             CHK_L5.TabIndex = 17;
@@ -242,7 +242,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L4.AutoSize = true;
             CHK_L4.Location = new System.Drawing.Point(21, 76);
-            CHK_L4.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L4.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L4.Name = "CHK_L4";
             CHK_L4.Size = new System.Drawing.Size(58, 19);
             CHK_L4.TabIndex = 16;
@@ -253,7 +253,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L3.AutoSize = true;
             CHK_L3.Location = new System.Drawing.Point(21, 56);
-            CHK_L3.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L3.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L3.Name = "CHK_L3";
             CHK_L3.Size = new System.Drawing.Size(62, 19);
             CHK_L3.TabIndex = 15;
@@ -264,7 +264,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L2.AutoSize = true;
             CHK_L2.Location = new System.Drawing.Point(21, 38);
-            CHK_L2.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L2.Name = "CHK_L2";
             CHK_L2.Size = new System.Drawing.Size(64, 19);
             CHK_L2.TabIndex = 14;
@@ -275,7 +275,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L1.AutoSize = true;
             CHK_L1.Location = new System.Drawing.Point(21, 18);
-            CHK_L1.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L1.Name = "CHK_L1";
             CHK_L1.Size = new System.Drawing.Size(73, 19);
             CHK_L1.TabIndex = 13;
@@ -286,7 +286,7 @@ namespace PKHeX.WinForms
             // 
             L_goto.AutoSize = true;
             L_goto.Location = new System.Drawing.Point(14, 19);
-            L_goto.Margin = new Majorsilence.Forms.Padding(4, 0, 4, 0);
+            L_goto.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             L_goto.Name = "L_goto";
             L_goto.Size = new System.Drawing.Size(35, 15);
             L_goto.TabIndex = 20;
@@ -294,13 +294,13 @@ namespace PKHeX.WinForms
             // 
             // CB_Species
             // 
-            CB_Species.AutoCompleteMode = Majorsilence.Forms.AutoCompleteMode.Suggest;
-            CB_Species.AutoCompleteSource = Majorsilence.Forms.AutoCompleteSource.ListItems;
+            CB_Species.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            CB_Species.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.ListItems;
             CB_Species.DropDownWidth = 95;
             CB_Species.FormattingEnabled = true;
             CB_Species.Items.AddRange(new object[] { "0" });
             CB_Species.Location = new System.Drawing.Point(58, 15);
-            CB_Species.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CB_Species.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CB_Species.Name = "CB_Species";
             CB_Species.Size = new System.Drawing.Size(142, 23);
             CB_Species.TabIndex = 21;
@@ -310,7 +310,7 @@ namespace PKHeX.WinForms
             // B_GiveAll
             // 
             B_GiveAll.Location = new System.Drawing.Point(208, 12);
-            B_GiveAll.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            B_GiveAll.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             B_GiveAll.Name = "B_GiveAll";
             B_GiveAll.Size = new System.Drawing.Size(70, 26);
             B_GiveAll.TabIndex = 23;
@@ -320,9 +320,9 @@ namespace PKHeX.WinForms
             // 
             // B_Save
             // 
-            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(385, 301);
-            B_Save.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            B_Save.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(93, 26);
             B_Save.TabIndex = 24;
@@ -333,7 +333,7 @@ namespace PKHeX.WinForms
             // B_Modify
             // 
             B_Modify.Location = new System.Drawing.Point(405, 12);
-            B_Modify.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            B_Modify.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             B_Modify.Name = "B_Modify";
             B_Modify.Size = new System.Drawing.Size(70, 26);
             B_Modify.TabIndex = 25;
@@ -353,9 +353,9 @@ namespace PKHeX.WinForms
             GB_Language.Controls.Add(CHK_L2);
             GB_Language.Controls.Add(CHK_L1);
             GB_Language.Location = new System.Drawing.Point(350, 95);
-            GB_Language.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            GB_Language.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             GB_Language.Name = "GB_Language";
-            GB_Language.Padding = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            GB_Language.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
             GB_Language.Size = new System.Drawing.Size(126, 199);
             GB_Language.TabIndex = 26;
             GB_Language.TabStop = false;
@@ -365,7 +365,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L9.AutoSize = true;
             CHK_L9.Location = new System.Drawing.Point(21, 175);
-            CHK_L9.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L9.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L9.Name = "CHK_L9";
             CHK_L9.Size = new System.Drawing.Size(74, 19);
             CHK_L9.TabIndex = 21;
@@ -376,7 +376,7 @@ namespace PKHeX.WinForms
             // 
             CHK_L8.AutoSize = true;
             CHK_L8.Location = new System.Drawing.Point(21, 155);
-            CHK_L8.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            CHK_L8.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             CHK_L8.Name = "CHK_L8";
             CHK_L8.Size = new System.Drawing.Size(68, 19);
             CHK_L8.TabIndex = 20;
@@ -390,9 +390,9 @@ namespace PKHeX.WinForms
             GB_Encountered.Controls.Add(CHK_P3);
             GB_Encountered.Controls.Add(CHK_P2);
             GB_Encountered.Location = new System.Drawing.Point(208, 46);
-            GB_Encountered.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            GB_Encountered.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             GB_Encountered.Name = "GB_Encountered";
-            GB_Encountered.Padding = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            GB_Encountered.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
             GB_Encountered.Size = new System.Drawing.Size(135, 120);
             GB_Encountered.TabIndex = 27;
             GB_Encountered.TabStop = false;
@@ -402,9 +402,9 @@ namespace PKHeX.WinForms
             // 
             GB_Owned.Controls.Add(CHK_P1);
             GB_Owned.Location = new System.Drawing.Point(350, 46);
-            GB_Owned.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            GB_Owned.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             GB_Owned.Name = "GB_Owned";
-            GB_Owned.Padding = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            GB_Owned.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
             GB_Owned.Size = new System.Drawing.Size(126, 41);
             GB_Owned.TabIndex = 28;
             GB_Owned.TabStop = false;
@@ -417,9 +417,9 @@ namespace PKHeX.WinForms
             GB_Displayed.Controls.Add(CHK_P7);
             GB_Displayed.Controls.Add(CHK_P6);
             GB_Displayed.Location = new System.Drawing.Point(208, 174);
-            GB_Displayed.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            GB_Displayed.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             GB_Displayed.Name = "GB_Displayed";
-            GB_Displayed.Padding = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            GB_Displayed.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
             GB_Displayed.Size = new System.Drawing.Size(135, 120);
             GB_Displayed.TabIndex = 31;
             GB_Displayed.TabStop = false;
@@ -427,7 +427,7 @@ namespace PKHeX.WinForms
             // 
             // modifyMenu
             // 
-            modifyMenu.Items.AddRange(new Majorsilence.Forms.ToolStripItem[] { mnuSeenNone, mnuSeenAll, mnuCaughtNone, mnuCaughtAll, mnuComplete });
+            modifyMenu.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { mnuSeenNone, mnuSeenAll, mnuCaughtNone, mnuCaughtAll, mnuComplete });
             modifyMenu.Name = "modifyMenu";
             modifyMenu.Size = new System.Drawing.Size(150, 114);
             // 
@@ -486,7 +486,7 @@ namespace PKHeX.WinForms
             LB_Forms.FormattingEnabled = true;
             LB_Forms.ItemHeight = 15;
             LB_Forms.Location = new System.Drawing.Point(14, 256);
-            LB_Forms.Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            LB_Forms.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             LB_Forms.Name = "LB_Forms";
             LB_Forms.Size = new System.Drawing.Size(186, 64);
             LB_Forms.TabIndex = 32;
@@ -494,7 +494,7 @@ namespace PKHeX.WinForms
             // 
             // SAV_PokedexSM
             // 
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(486, 336);
             Controls.Add(LB_Forms);
             Controls.Add(GB_Displayed);
@@ -508,13 +508,13 @@ namespace PKHeX.WinForms
             Controls.Add(L_goto);
             Controls.Add(LB_Species);
             Controls.Add(B_Cancel);
-            FormBorderStyle = Majorsilence.Forms.FormBorderStyle.FixedSingle;
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 4, 4, 4);
+            Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "SAV_PokedexSM";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Pokédex Editor";
             GB_Language.ResumeLayout(false);
             GB_Language.PerformLayout();
@@ -531,44 +531,44 @@ namespace PKHeX.WinForms
 
         #endregion
 
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.ListBox LB_Species;
-        private Majorsilence.Forms.CheckBox CHK_P1;
-        private Majorsilence.Forms.CheckBox CHK_P2;
-        private Majorsilence.Forms.CheckBox CHK_P3;
-        private Majorsilence.Forms.CheckBox CHK_P4;
-        private Majorsilence.Forms.CheckBox CHK_P5;
-        private Majorsilence.Forms.CheckBox CHK_P6;
-        private Majorsilence.Forms.CheckBox CHK_P7;
-        private Majorsilence.Forms.CheckBox CHK_P8;
-        private Majorsilence.Forms.CheckBox CHK_P9;
-        private Majorsilence.Forms.CheckBox CHK_L7;
-        private Majorsilence.Forms.CheckBox CHK_L6;
-        private Majorsilence.Forms.CheckBox CHK_L5;
-        private Majorsilence.Forms.CheckBox CHK_L4;
-        private Majorsilence.Forms.CheckBox CHK_L3;
-        private Majorsilence.Forms.CheckBox CHK_L2;
-        private Majorsilence.Forms.CheckBox CHK_L1;
-        private Majorsilence.Forms.Label L_goto;
-        private Majorsilence.Forms.ComboBox CB_Species;
-        private Majorsilence.Forms.Button B_GiveAll;
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.Button B_Modify;
-        private Majorsilence.Forms.GroupBox GB_Language;
-        private Majorsilence.Forms.GroupBox GB_Encountered;
-        private Majorsilence.Forms.GroupBox GB_Owned;
-        private Majorsilence.Forms.GroupBox GB_Displayed;
-        private Majorsilence.Forms.ContextMenuStrip modifyMenu;
-        private Majorsilence.Forms.ToolStripMenuItem mnuSeenNone;
-        private Majorsilence.Forms.ToolStripMenuItem mnuSeenAll;
-        private Majorsilence.Forms.ToolStripMenuItem mnuCaughtNone;
-        private Majorsilence.Forms.ToolStripMenuItem mnuCaughtAll;
-        private Majorsilence.Forms.ToolStripMenuItem mnuComplete;
-        private Majorsilence.Forms.ToolStripMenuItem mnuFormNone;
-        private Majorsilence.Forms.ToolStripMenuItem mnuForm1;
-        private Majorsilence.Forms.ToolStripMenuItem mnuFormAll;
-        private Majorsilence.Forms.CheckBox CHK_L8;
-        private Majorsilence.Forms.CheckBox CHK_L9;
-        private Majorsilence.Forms.ListBox LB_Forms;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.ListBox LB_Species;
+        private System.Windows.Forms.CheckBox CHK_P1;
+        private System.Windows.Forms.CheckBox CHK_P2;
+        private System.Windows.Forms.CheckBox CHK_P3;
+        private System.Windows.Forms.CheckBox CHK_P4;
+        private System.Windows.Forms.CheckBox CHK_P5;
+        private System.Windows.Forms.CheckBox CHK_P6;
+        private System.Windows.Forms.CheckBox CHK_P7;
+        private System.Windows.Forms.CheckBox CHK_P8;
+        private System.Windows.Forms.CheckBox CHK_P9;
+        private System.Windows.Forms.CheckBox CHK_L7;
+        private System.Windows.Forms.CheckBox CHK_L6;
+        private System.Windows.Forms.CheckBox CHK_L5;
+        private System.Windows.Forms.CheckBox CHK_L4;
+        private System.Windows.Forms.CheckBox CHK_L3;
+        private System.Windows.Forms.CheckBox CHK_L2;
+        private System.Windows.Forms.CheckBox CHK_L1;
+        private System.Windows.Forms.Label L_goto;
+        private System.Windows.Forms.ComboBox CB_Species;
+        private System.Windows.Forms.Button B_GiveAll;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.Button B_Modify;
+        private System.Windows.Forms.GroupBox GB_Language;
+        private System.Windows.Forms.GroupBox GB_Encountered;
+        private System.Windows.Forms.GroupBox GB_Owned;
+        private System.Windows.Forms.GroupBox GB_Displayed;
+        private System.Windows.Forms.ContextMenuStrip modifyMenu;
+        private System.Windows.Forms.ToolStripMenuItem mnuSeenNone;
+        private System.Windows.Forms.ToolStripMenuItem mnuSeenAll;
+        private System.Windows.Forms.ToolStripMenuItem mnuCaughtNone;
+        private System.Windows.Forms.ToolStripMenuItem mnuCaughtAll;
+        private System.Windows.Forms.ToolStripMenuItem mnuComplete;
+        private System.Windows.Forms.ToolStripMenuItem mnuFormNone;
+        private System.Windows.Forms.ToolStripMenuItem mnuForm1;
+        private System.Windows.Forms.ToolStripMenuItem mnuFormAll;
+        private System.Windows.Forms.CheckBox CHK_L8;
+        private System.Windows.Forms.CheckBox CHK_L9;
+        private System.Windows.Forms.ListBox LB_Forms;
     }
 }

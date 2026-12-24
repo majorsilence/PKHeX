@@ -28,17 +28,17 @@ namespace PKHeX.WinForms
         /// </summary>
         private void InitializeComponent()
         {
-            B_Cancel = new Majorsilence.Forms.Button();
-            B_Save = new Majorsilence.Forms.Button();
-            TC_Features = new Majorsilence.Forms.TabControl();
-            B_SetAllOwned = new Majorsilence.Forms.Button();
+            B_Cancel = new System.Windows.Forms.Button();
+            B_Save = new System.Windows.Forms.Button();
+            TC_Features = new System.Windows.Forms.TabControl();
+            B_SetAllOwned = new System.Windows.Forms.Button();
             SuspendLayout();
             //
             // B_Cancel
             //
-            B_Cancel.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Cancel.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Cancel.Location = new System.Drawing.Point(346, 397);
-            B_Cancel.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Cancel.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Cancel.Name = "B_Cancel";
             B_Cancel.Size = new System.Drawing.Size(88, 27);
             B_Cancel.TabIndex = 2;
@@ -48,9 +48,9 @@ namespace PKHeX.WinForms
             //
             // B_Save
             //
-            B_Save.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_Save.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_Save.Location = new System.Drawing.Point(442, 397);
-            B_Save.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_Save.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_Save.Name = "B_Save";
             B_Save.Size = new System.Drawing.Size(88, 27);
             B_Save.TabIndex = 9;
@@ -61,9 +61,9 @@ namespace PKHeX.WinForms
             // TC_Features
             //
             TC_Features.AllowDrop = true;
-            TC_Features.Anchor = Majorsilence.Forms.AnchorStyles.Top | Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Left | Majorsilence.Forms.AnchorStyles.Right;
+            TC_Features.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             TC_Features.Location = new System.Drawing.Point(9, 9);
-            TC_Features.Margin = new Majorsilence.Forms.Padding(0);
+            TC_Features.Margin = new System.Windows.Forms.Padding(0);
             TC_Features.Name = "TC_Features";
             TC_Features.Padding = new System.Drawing.Point(0, 0);
             TC_Features.SelectedIndex = 0;
@@ -72,9 +72,9 @@ namespace PKHeX.WinForms
             //
             // B_SetAllOwned
             //
-            B_SetAllOwned.Anchor = Majorsilence.Forms.AnchorStyles.Bottom | Majorsilence.Forms.AnchorStyles.Right;
+            B_SetAllOwned.Anchor = System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right;
             B_SetAllOwned.Location = new System.Drawing.Point(13, 398);
-            B_SetAllOwned.Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            B_SetAllOwned.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             B_SetAllOwned.Name = "B_SetAllOwned";
             B_SetAllOwned.Size = new System.Drawing.Size(183, 27);
             B_SetAllOwned.TabIndex = 43;
@@ -85,28 +85,28 @@ namespace PKHeX.WinForms
             // SAV_Fashion9
             //
             AllowDrop = true;
-            AutoScaleMode = Majorsilence.Forms.AutoScaleMode.Inherit;
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Inherit;
             ClientSize = new System.Drawing.Size(543, 437);
             Controls.Add(B_SetAllOwned);
             Controls.Add(TC_Features);
             Controls.Add(B_Save);
             Controls.Add(B_Cancel);
             Icon = Properties.Resources.Icon;
-            Margin = new Majorsilence.Forms.Padding(4, 3, 4, 3);
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             MaximizeBox = false;
             MaximumSize = new System.Drawing.Size(779, 917);
             MinimizeBox = false;
             MinimumSize = new System.Drawing.Size(546, 456);
             Name = "SAV_Fashion9";
-            StartPosition = Majorsilence.Forms.FormStartPosition.CenterParent;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             Text = "Fashion Editor";
             ResumeLayout(false);
         }
 
         #endregion
-        private Majorsilence.Forms.Button B_Cancel;
-        private Majorsilence.Forms.Button B_Save;
-        private Majorsilence.Forms.TabControl TC_Features;
-        private Majorsilence.Forms.Button B_SetAllOwned;
+        private System.Windows.Forms.Button B_Cancel;
+        private System.Windows.Forms.Button B_Save;
+        private System.Windows.Forms.TabControl TC_Features;
+        private System.Windows.Forms.Button B_SetAllOwned;
     }
 }

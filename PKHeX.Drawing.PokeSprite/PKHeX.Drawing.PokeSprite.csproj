@@ -24,7 +24,14 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Majorsilence.Forms" Version="26.0.33" />
-    <PackageReference Include="Majorsilence.Forms.Avalonia" Version="26.0.33" />
+    <PackageReference Include="Majorsilence.Forms.WinFormsShims.Compat" Version="26.12.1" />
+    <PackageReference Include="Majorsilence.Forms.WinFormsShims.Compat.Avalonia" Version="26.12.1" />
+  </ItemGroup>
+  <PropertyGroup>
+    <!-- WinFormsShimResources.cs redeclares framework types on purpose. -->
+    <NoWarn>$(NoWarn);CS0436</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\WinFormsShimResources.cs" Link="WinFormsShimResources.cs" />
   </ItemGroup>
 </Project>
